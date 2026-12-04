@@ -1,0 +1,39 @@
+{
+  "execution": {
+    "complete": 66,
+    "partial replay": 3,
+    "excluded": 12
+  },
+  "reference": {
+    "differences need review": 50,
+    "all compared evidence matches": 14,
+    "execution incomplete": 3,
+    "no backup counterpart assessed": 2,
+    "prior reproduction": 12
+  },
+  "artifact_evidence": {
+    "identical pixels": 601,
+    "display differs": 37,
+    "identical display": 369,
+    "table values match": 220,
+    "binary or text differs": 17,
+    "PDF render differs": 330,
+    "visual differences": 479,
+    "reference output absent from rerun": 16,
+    "identical bytes": 81,
+    "table shape differs": 10,
+    "table values differ": 54,
+    "identical rendered PDF": 338,
+    "no counterpart": 129,
+    "workbook values differ": 2,
+    "no backup counterpart": 37,
+    "workbook values match": 10,
+    "display format differs": 1
+  },
+  "paired_generated_files": 1339,
+  "verified_generated_file_matches": 741,
+  "generated_files": 1376,
+  "active_attempts": [
+    "2021-12-31-rank-aggregation/2021-12-31-rank-aggregation.ipynb"
+  ]
+}
