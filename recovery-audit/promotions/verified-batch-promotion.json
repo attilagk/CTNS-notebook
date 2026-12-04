@@ -1,0 +1,806 @@
+[
+  {
+    "notebook": "2021-11-28-ad-de-genes-apoe/2021-11-28-ad-de-genes-apoe.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2021-11-28-ad-de-genes-apoe/20261126T024101717190Z",
+    "inputs": [
+      {
+        "path": "resources/AD-DE-genes-APOE/43587_2021_122_MOESM4_ESM.xlsx",
+        "source": "/home/attila/projects/CTNS/resources/AD-DE-genes-APOE/43587_2021_122_MOESM4_ESM.xlsx",
+        "sha256": "6c2e71fa864f85506b45644df129cc6b9e9766380db36221e28bb5a7449027ef",
+        "batch_sha256": "6c2e71fa864f85506b45644df129cc6b9e9766380db36221e28bb5a7449027ef",
+        "restore": false
+      },
+      {
+        "path": "resources/AD-DE-genes-APOE/43587_2021_122_MOESM3_ESM.xlsx",
+        "source": "/home/attila/projects/CTNS/resources/AD-DE-genes-APOE/43587_2021_122_MOESM3_ESM.xlsx",
+        "sha256": "d850adba440134c5f900c89c21b415086c867dae45d997b78a3ffc0e08c7f32e",
+        "batch_sha256": "d850adba440134c5f900c89c21b415086c867dae45d997b78a3ffc0e08c7f32e",
+        "restore": false
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-de-genes-apoe3-apoe3",
+        "comparison": "identical bytes",
+        "sha256": "42913eea0620f7634152f0d44af40e348d71bddd063e855084ad15d853e2b748",
+        "installed_sha256": "42913eea0620f7634152f0d44af40e348d71bddd063e855084ad15d853e2b748"
+      },
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-de-genes-apoe4-apoe4",
+        "comparison": "identical bytes",
+        "sha256": "6e35c9491acb17675bf031b0625bbc3ba45c381559cc6f4ae7093c8db949d83e",
+        "installed_sha256": "6e35c9491acb17675bf031b0625bbc3ba45c381559cc6f4ae7093c8db949d83e"
+      },
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-down-genes-apoe3-apoe3",
+        "comparison": "identical bytes",
+        "sha256": "fa03a77219c5fce3a72274c8a3dda68f336d8aa91c402af43829e36e56c002ac",
+        "installed_sha256": "fa03a77219c5fce3a72274c8a3dda68f336d8aa91c402af43829e36e56c002ac"
+      },
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-down-genes-apoe4-apoe4",
+        "comparison": "identical bytes",
+        "sha256": "2b91d1bef7accafccb9f6ce909fd8d1e59d14d4b9deee19ba1c9bf1a195c77a0",
+        "installed_sha256": "2b91d1bef7accafccb9f6ce909fd8d1e59d14d4b9deee19ba1c9bf1a195c77a0"
+      },
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-up-genes-apoe3-apoe3",
+        "comparison": "identical bytes",
+        "sha256": "3be0312f89785388753548b7e9abcb6744a3f32c479ed1b288b549135e1d7f09",
+        "installed_sha256": "3be0312f89785388753548b7e9abcb6744a3f32c479ed1b288b549135e1d7f09"
+      },
+      {
+        "path": "results/2021-11-28-ad-de-genes-apoe/ad-up-genes-apoe4-apoe4",
+        "comparison": "identical bytes",
+        "sha256": "6575f6f967a557cfa2646283ebd2ebedd5e82dcbbd665f048673a80cbea9939d",
+        "installed_sha256": "6575f6f967a557cfa2646283ebd2ebedd5e82dcbbd665f048673a80cbea9939d"
+      }
+    ],
+    "source_change": "Use the byte-identical publisher workbooks already present locally for the two executed genotypes.",
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "f25dd3f82532b611c116eea08d92646972397771ed1feb7fe6e41273a7f5a413",
+    "cells": 2,
+    "status": "validated",
+    "installed_notebook_sha256": "2a572aae1ca218ec49e853b0fddd74a6f7bb4d463048fdd70d85c2e6077d5374"
+  },
+  {
+    "notebook": "2021-12-04-ad-subtypes/2021-12-04-ad-subtypes.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2021-12-04-ad-subtypes/20261126T024105643825Z",
+    "inputs": [
+      {
+        "path": "resources/AD-subtypes-bin-zhang/abb5398_Data_file_S1.xlsx",
+        "source": "/home/attila/projects/CTNS/resources/AD-subtypes-bin-zhang/abb5398_Data_file_S1.xlsx",
+        "sha256": "bd9c3102413ae42ee465463e6fd718d6302dc1af9b93614f175d62f2c4c87781",
+        "batch_sha256": "bd9c3102413ae42ee465463e6fd718d6302dc1af9b93614f175d62f2c4c87781",
+        "restore": false
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-A-de",
+        "comparison": "identical bytes",
+        "sha256": "0ccfacd717d869cc9b0fc280e4875bd46a177bb9477f49cd7012cfb403676fb9",
+        "installed_sha256": "0ccfacd717d869cc9b0fc280e4875bd46a177bb9477f49cd7012cfb403676fb9"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-A-down",
+        "comparison": "identical bytes",
+        "sha256": "1335253d483effce1b68c5ace742c11050e69d751adfa7c67d89f500830321a0",
+        "installed_sha256": "1335253d483effce1b68c5ace742c11050e69d751adfa7c67d89f500830321a0"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-A-up",
+        "comparison": "identical bytes",
+        "sha256": "78aa052038b40c773f594c8d9a5701e6e26d6671a2ddff93b61b3a269be31fa2",
+        "installed_sha256": "78aa052038b40c773f594c8d9a5701e6e26d6671a2ddff93b61b3a269be31fa2"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B1-de",
+        "comparison": "identical bytes",
+        "sha256": "5af09410f8d5a0daca7a5ad12f715323e78e8526605dcafc9a2ef776e480e208",
+        "installed_sha256": "5af09410f8d5a0daca7a5ad12f715323e78e8526605dcafc9a2ef776e480e208"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B1-down",
+        "comparison": "identical bytes",
+        "sha256": "34b34f9cd7f9406222937c6687b871471f8e9e51a81e38221bbde4885d6a01de",
+        "installed_sha256": "34b34f9cd7f9406222937c6687b871471f8e9e51a81e38221bbde4885d6a01de"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B1-up",
+        "comparison": "identical bytes",
+        "sha256": "0d105d38cd65907dd33c56d85b3e2c2cb083e80499f569912fb0ae53450b200d",
+        "installed_sha256": "0d105d38cd65907dd33c56d85b3e2c2cb083e80499f569912fb0ae53450b200d"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B2-de",
+        "comparison": "identical bytes",
+        "sha256": "177307324d016f788090274b4f919d22a8de98f86ebb8f978994f41e8468a259",
+        "installed_sha256": "177307324d016f788090274b4f919d22a8de98f86ebb8f978994f41e8468a259"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B2-down",
+        "comparison": "identical bytes",
+        "sha256": "74076522bc286edf0ad065dabbe30aad574edaf101a9a7610017f322b090abd9",
+        "installed_sha256": "74076522bc286edf0ad065dabbe30aad574edaf101a9a7610017f322b090abd9"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-B2-up",
+        "comparison": "identical bytes",
+        "sha256": "b98c99c490672f24caa099cc60804c2a65f133161a0d2e31669346ed360c8bfe",
+        "installed_sha256": "b98c99c490672f24caa099cc60804c2a65f133161a0d2e31669346ed360c8bfe"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C1-de",
+        "comparison": "identical bytes",
+        "sha256": "5d9a0c010e497910dccdaed33c5e03da7701017510f56380f647876eac2846bb",
+        "installed_sha256": "5d9a0c010e497910dccdaed33c5e03da7701017510f56380f647876eac2846bb"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C1-down",
+        "comparison": "identical bytes",
+        "sha256": "7ac1726c72284ac0e1bde2fd58af8b3592a6c3fcd4221b9630c3730e5d425088",
+        "installed_sha256": "7ac1726c72284ac0e1bde2fd58af8b3592a6c3fcd4221b9630c3730e5d425088"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C1-up",
+        "comparison": "identical bytes",
+        "sha256": "c046a7dc204965eabd0230236dfa9be19c1555694382002cc3cf5d7bfb31a2bd",
+        "installed_sha256": "c046a7dc204965eabd0230236dfa9be19c1555694382002cc3cf5d7bfb31a2bd"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C2-de",
+        "comparison": "identical bytes",
+        "sha256": "d6798016abf925970c4da06bfc53ac3895e2b9dc9d6ac6a888ff7a4479195b6b",
+        "installed_sha256": "d6798016abf925970c4da06bfc53ac3895e2b9dc9d6ac6a888ff7a4479195b6b"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C2-down",
+        "comparison": "identical bytes",
+        "sha256": "1ceea10f7c09fd8a79fbe7ec4cd7924fc857f680d1880413e7dad985c19831aa",
+        "installed_sha256": "1ceea10f7c09fd8a79fbe7ec4cd7924fc857f680d1880413e7dad985c19831aa"
+      },
+      {
+        "path": "results/2021-12-04-ad-subtypes/AD-genes-subtype-C2-up",
+        "comparison": "identical bytes",
+        "sha256": "e9d209524cef78ad032e8d6e77e13cea629ec570485c40a33e28fbdb5307913f",
+        "installed_sha256": "e9d209524cef78ad032e8d6e77e13cea629ec570485c40a33e28fbdb5307913f"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "38fcceab5c7eb06b067ae022c204f99f367cf4dc078b82baa0c531a68e5ede48",
+    "cells": 3,
+    "status": "validated",
+    "installed_notebook_sha256": "7f6ba01e16c948e0352974d2e7746b3243b13f5e8d76e6c903ab6b91d0439bfb"
+  },
+  {
+    "notebook": "2021-12-11-bbb-permeability/2021-12-11-bbb-permeability.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2021-12-11-bbb-permeability/20261126T024109476844Z",
+    "inputs": [
+      {
+        "path": "resources/B3DB/B3DB_classification.tsv",
+        "source": "/home/attila/projects/CTNS/resources/B3DB/B3DB_classification.tsv",
+        "sha256": "47a160aea1551423ead2aab70b301fb1646aea03cf151fd614eb37c78fa55b82",
+        "batch_sha256": "47a160aea1551423ead2aab70b301fb1646aea03cf151fd614eb37c78fa55b82",
+        "restore": false
+      },
+      {
+        "path": "resources/B3DB/B3DB-data-sources.xlsx",
+        "source": "/home/attila/projects/CTNS/resources/B3DB/B3DB-data-sources.xlsx",
+        "sha256": "ddffc8129853aad384448739a631fd7b2425046ff98e67e59827dd04cf114b4a",
+        "batch_sha256": "ddffc8129853aad384448739a631fd7b2425046ff98e67e59827dd04cf114b4a",
+        "restore": false
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2021-12-11-bbb-permeability/B3DB-data-sources.xlsx",
+        "comparison": "identical bytes",
+        "sha256": "ddffc8129853aad384448739a631fd7b2425046ff98e67e59827dd04cf114b4a",
+        "installed_sha256": "ddffc8129853aad384448739a631fd7b2425046ff98e67e59827dd04cf114b4a"
+      },
+      {
+        "path": "results/2021-12-11-bbb-permeability/query1.csv",
+        "comparison": "identical bytes",
+        "sha256": "39b86e1a6d99050741f7b64f4b6cfb0f07f41175b69421120ec966136fbca112",
+        "installed_sha256": "39b86e1a6d99050741f7b64f4b6cfb0f07f41175b69421120ec966136fbca112"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "9854b21b169b7dd6f0177d1a8d4a9e68f3ac8e871212dc500c7f179b2175fd2b",
+    "cells": 4,
+    "status": "validated",
+    "installed_notebook_sha256": "f89d56d9ca33e34eef98ab8eacfdf95284a3eb63e660f2afaed3ffcb224ffb9d"
+  },
+  {
+    "notebook": "2022-01-14-top-drugs/2022-01-14-top-drugs.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2022-01-14-top-drugs/20261126T024113156550Z",
+    "inputs": [
+      {
+        "path": "results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.csv",
+        "sha256": "bb30c105a9b57b859f51d4af96b71ce2c173bb57f3b8beae8db817830bdad2bf",
+        "batch_sha256": "bb30c105a9b57b859f51d4af96b71ce2c173bb57f3b8beae8db817830bdad2bf",
+        "restore": true
+      },
+      {
+        "path": "results/2021-12-13-chembl-drug-info/drug-indication.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-13-chembl-drug-info/drug-indication.csv",
+        "sha256": "0d2c74e5000b2c100e69e97d2cc1694a827432baed450931b1100b47d8a36a71",
+        "batch_sha256": "0d2c74e5000b2c100e69e97d2cc1694a827432baed450931b1100b47d8a36a71",
+        "restore": true
+      },
+      {
+        "path": "results/2021-12-13-chembl-drug-info/drug-info-bbb.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-13-chembl-drug-info/drug-info-bbb.csv",
+        "sha256": "e90fc47e6bfb8468ceb4c2a4c877531d854fd26b5e80fa25a2f5138e744b51fe",
+        "batch_sha256": "e90fc47e6bfb8468ceb4c2a4c877531d854fd26b5e80fa25a2f5138e744b51fe",
+        "restore": true
+      },
+      {
+        "path": "results/2022-01-14-rank-aggregation/aggregated-ranks.csv",
+        "source": "/home/attila/CTNS~/results/2022-01-14-rank-aggregation/aggregated-ranks.csv",
+        "sha256": "068b247fc6859dd83a64b2bc80b7a76f7b668456f3c8b19a81b31a47927b739f",
+        "batch_sha256": "068b247fc6859dd83a64b2bc80b7a76f7b668456f3c8b19a81b31a47927b739f",
+        "restore": true
+      },
+      {
+        "path": "results/2021-12-13-chembl-drug-info/drug-mesh.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-13-chembl-drug-info/drug-mesh.csv",
+        "sha256": "d2aa1ded23e53979207cf71d7e67bc06b9fc73b2ef5e27f1a476f85cc1e2cd82",
+        "batch_sha256": "d2aa1ded23e53979207cf71d7e67bc06b9fc73b2ef5e27f1a476f85cc1e2cd82",
+        "restore": true
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2022-01-14-top-drugs/ranked-drugs-top-200.csv",
+        "comparison": "identical bytes",
+        "sha256": "b5b78fffcf06049f92edd6ea7386b71e4ad51ffc0dd0cd4c3a84a2b51b1eea5c",
+        "installed_sha256": "b5b78fffcf06049f92edd6ea7386b71e4ad51ffc0dd0cd4c3a84a2b51b1eea5c"
+      },
+      {
+        "path": "results/2022-01-14-top-drugs/ranked-drugs-top-developed4AD.csv",
+        "comparison": "identical bytes",
+        "sha256": "eda4877abe27733be5458213782b97705a7ffe6dc7d4e46cad0b620c2f843ce7",
+        "installed_sha256": "eda4877abe27733be5458213782b97705a7ffe6dc7d4e46cad0b620c2f843ce7"
+      },
+      {
+        "path": "results/2022-01-14-top-drugs/ranked-drugs.csv",
+        "comparison": "identical bytes",
+        "sha256": "fe5d9c498ab01218d3a9a4b052ed07bc6c639189f11d117c5da3ddff303a0c4d",
+        "installed_sha256": "fe5d9c498ab01218d3a9a4b052ed07bc6c639189f11d117c5da3ddff303a0c4d"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/avg-rel-rediscovery-rate-all-inputs-200.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "f32eb7779aacfd759514387431af2ddcc435e8b9a4d6619bf699f53153cf8d39",
+        "installed_sha256": "dd05bc99c17df5db5cfbb08bdfceef7007db9a82089f9a8d213a599e05b04658"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/avg-rel-rediscovery-rate-all-inputs-200.png",
+        "comparison": "identical bytes",
+        "sha256": "d0fdba6fcbf331fb7cb3ba1ffed73da590af863f793a5160851b29fefd320a77",
+        "installed_sha256": "d0fdba6fcbf331fb7cb3ba1ffed73da590af863f793a5160851b29fefd320a77"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/avg-rel-rediscovery-rate-all-inputs.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "557d1380e851c48ccec9872e41ce117a8282ebf34604216fcd888096660f52cb",
+        "installed_sha256": "c9cfd807dfef1372cbad2f3b4cfa65daac03265e5cdf60114a67410807dd7778"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/avg-rel-rediscovery-rate-all-inputs.png",
+        "comparison": "identical bytes",
+        "sha256": "37bbb07b2a22c7b600e5c2f500280f51adf6a52361610fc5a21a182ccf5dd277",
+        "installed_sha256": "37bbb07b2a22c7b600e5c2f500280f51adf6a52361610fc5a21a182ccf5dd277"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rank-diff-100.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "3b2a079ecb63d28ee7d28567fe762b42aecad758c90fd9b267678c6705165253",
+        "installed_sha256": "412deb44de4c4d8e44ad06296193c860e6ef74696e4c07aa1270a3929491955f"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rank-diff-100.png",
+        "comparison": "identical bytes",
+        "sha256": "1ec1262ef4c9c4d84261a31899277faf263c1388296f4ec4cd2360403e335999",
+        "installed_sha256": "1ec1262ef4c9c4d84261a31899277faf263c1388296f4ec4cd2360403e335999"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rank-diff.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "d78fb56b521b466745f284f5ee37365ee456d27a6d67af0f9865055418ede03b",
+        "installed_sha256": "7109bc81b5326849b97957c419ecd81980cb13036d6da340083c1c5e2d4a73c3"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rank-diff.png",
+        "comparison": "identical bytes",
+        "sha256": "20235407f909fbd3086464bbb990927da3a244a3906a0b3e77fde9400113f4dd",
+        "installed_sha256": "20235407f909fbd3086464bbb990927da3a244a3906a0b3e77fde9400113f4dd"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rel-rediscovery-rate-all-inputs.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "41045d262a8da872fa58d691de28d831e70f2ba3b62465f40bbc605607c0757c",
+        "installed_sha256": "038f0f35e6a797c30df5a34bb3fcb4ccb73a4041d73617edf24d319458f5867a"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/rel-rediscovery-rate-all-inputs.png",
+        "comparison": "identical bytes",
+        "sha256": "7fe547691c330d8c4af8018942f77a7580c0cc1e704a452ac2b55f0c466b8a32",
+        "installed_sha256": "7fe547691c330d8c4af8018942f77a7580c0cc1e704a452ac2b55f0c466b8a32"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/separate-aggregate-ranks-heatmap-topk.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "8f00cd2f82e8ebafb34c16177459143c1835fedac8b16704179ffeb1e985367f",
+        "installed_sha256": "fb7ef0a7fd7e24bf44cb694c88c58d6d47cf04d94972f1bf35b4f2592bc9d27b"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/separate-aggregate-ranks-heatmap-topk.png",
+        "comparison": "identical bytes",
+        "sha256": "07e74018b4f5cf57a298f9b202070b952f9ee6665fc6d2086252075f3e3a1f6f",
+        "installed_sha256": "07e74018b4f5cf57a298f9b202070b952f9ee6665fc6d2086252075f3e3a1f6f"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/separate-aggregate-ranks-heatmap.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "57783dffcaa3376c62b2e37a890c07588400f45148be41d42037f4f420be3731",
+        "installed_sha256": "b053728f03ba08ffda1399eb1fe05fdbe598be330c7b0215337974ed2734f945"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/separate-aggregate-ranks-heatmap.png",
+        "comparison": "identical bytes",
+        "sha256": "7c88611b6a0a93dfd8c358f3cff5571e3f2543e51ff48dfb7718ab5b6823901a",
+        "installed_sha256": "7c88611b6a0a93dfd8c358f3cff5571e3f2543e51ff48dfb7718ab5b6823901a"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k-multi-1.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "10d6ec9b50e0e846db8c8e84a79a40b986348c84191d7c5b8fde259546591821",
+        "installed_sha256": "9878022ee0f438535febdba742dd18b53c14ad13f0b46044fbf45e6df1c7d82f"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k-multi-1.png",
+        "comparison": "identical bytes",
+        "sha256": "e7071176479aceabf386325ef6208da12432a1be2326de9c20a5657112b783c2",
+        "installed_sha256": "e7071176479aceabf386325ef6208da12432a1be2326de9c20a5657112b783c2"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k-multi-3.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "f4327ea8b0d221f100e665a8b12011a2cc08d8c173213243a8cda2735c494237",
+        "installed_sha256": "864f936dd7cc9b4c14c9575ce35c539b15be4d734a0ecabfeccb8a3c11217061"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k-multi-3.png",
+        "comparison": "identical bytes",
+        "sha256": "f68b64a503cbfd173c78addd322628f4c7ed7a46e84be68b677171e553df599f",
+        "installed_sha256": "f68b64a503cbfd173c78addd322628f4c7ed7a46e84be68b677171e553df599f"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "b9c8a0fd9c73b29be376b83cf2f4f9d2825487064f20767bf2cb4837a19c93fe",
+        "installed_sha256": "dd0827b6c906d5ad5249a1aae27dfd0d0af56db6ef19d874d60a77c357cb57ca"
+      },
+      {
+        "path": "notebooks/2022-01-14-top-drugs/named-figure/top-bottom-ratio-top-k.png",
+        "comparison": "identical bytes",
+        "sha256": "83b8d438828c5861d23c65764abe30c3990052ccd45ded72add4eafe3b22a645",
+        "installed_sha256": "83b8d438828c5861d23c65764abe30c3990052ccd45ded72add4eafe3b22a645"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "19283f2add2f5d1147c9dbe06a92631a335e1df9be33af1e76ce0ec74e34e78b",
+    "cells": 21,
+    "status": "validated",
+    "installed_notebook_sha256": "f05d33c560165358db7afaf9dddc25b3a537ebb859d55f9fd582abaf3ecbbad2"
+  },
+  {
+    "notebook": "2022-02-28-rat-study/2022-02-28-rat-study.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2022-02-28-rat-study/20261126T024421130367Z",
+    "inputs": [
+      {
+        "path": "resources/rat-metabolites/Rat-study/0.raw.signal.txt",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat-study/0.raw.signal.txt",
+        "sha256": "56b9eb41cfb6b229d6e6861f9a49dac6aae329116a239e4c3becde623cf1078f",
+        "batch_sha256": "56b9eb41cfb6b229d6e6861f9a49dac6aae329116a239e4c3becde623cf1078f",
+        "restore": true
+      },
+      {
+        "path": "resources/rat-metabolites/Rat-study/1.signal.processed.txt",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat-study/1.signal.processed.txt",
+        "sha256": "56cdbe20bb81ba85256ff583a2ab0c8b15bf002adc2d7d5d6466cf71498a0eb3",
+        "batch_sha256": "56cdbe20bb81ba85256ff583a2ab0c8b15bf002adc2d7d5d6466cf71498a0eb3",
+        "restore": true
+      }
+    ],
+    "artifacts": [],
+    "source_change": "Point the two input reads to resources/rat-metabolites/Rat-study, the documented backup path.",
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "46d4aabe1d9051cda41fd34b7d354c7192791775573933f0a9720e60d5b36ad3",
+    "cells": 3,
+    "inline_comparisons": [
+      "table values match",
+      "table values match"
+    ],
+    "status": "validated",
+    "installed_notebook_sha256": "84a7ed61cd11f011e7eede812be29120c4a2576c3efe050e5fe2d7ae96152e0c"
+  },
+  {
+    "notebook": "2022-10-07-AD-subtypes-rMTA/2022-10-07-AD-subtypes-rMTA.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2022-10-07-AD-subtypes-rMTA/20261126T024154141212Z",
+    "inputs": [
+      {
+        "path": "resources/tunahan/AD-subtypes-rMTA/rMTA_gene_list.xlsx",
+        "source": "/home/attila/CTNS~/resources/tunahan/AD-subtypes-rMTA/rMTA_gene_list.xlsx",
+        "sha256": "f9b88eb1365444bd777f7cb40793b7e378bab3ef261dce02eeafc1557e415d4c",
+        "batch_sha256": "f9b88eb1365444bd777f7cb40793b7e378bab3ef261dce02eeafc1557e415d4c",
+        "restore": true
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "resources/tunahan/AD-subtypes-rMTA/rMTA-AD-subtype-A",
+        "comparison": "identical bytes",
+        "sha256": "ddd3ff2de08a772d957d8dee7770e466def3622773d0be0dd6cdba43456c6664",
+        "installed_sha256": "ddd3ff2de08a772d957d8dee7770e466def3622773d0be0dd6cdba43456c6664"
+      },
+      {
+        "path": "resources/tunahan/AD-subtypes-rMTA/rMTA-AD-subtype-B",
+        "comparison": "identical bytes",
+        "sha256": "bb5458009fd5280e8496199cb56324a8ddfb8e88b30df869dc81f885ba0cd594",
+        "installed_sha256": "bb5458009fd5280e8496199cb56324a8ddfb8e88b30df869dc81f885ba0cd594"
+      },
+      {
+        "path": "resources/tunahan/AD-subtypes-rMTA/rMTA-AD-subtype-C1",
+        "comparison": "identical bytes",
+        "sha256": "44ecb5a1ee9beb592b7fca41b3496717bcac1957564b9a4dfcda70cd50c3b572",
+        "installed_sha256": "44ecb5a1ee9beb592b7fca41b3496717bcac1957564b9a4dfcda70cd50c3b572"
+      },
+      {
+        "path": "resources/tunahan/AD-subtypes-rMTA/rMTA-AD-subtype-C2",
+        "comparison": "identical bytes",
+        "sha256": "065ccf31ff468b3a32dfea1143238d13b28cc51341d930be14ce4e9ac3e0fe8f",
+        "installed_sha256": "065ccf31ff468b3a32dfea1143238d13b28cc51341d930be14ce4e9ac3e0fe8f"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "6c9f2f3835fd0dc983a7ce6c7c9cd7e55f0d55e217dc0cce7b1f1ca1f53d855a",
+    "cells": 2,
+    "status": "validated",
+    "installed_notebook_sha256": "4179f5cbcf4ffb331859110662b1a75a00e88e833e3222dbb153b236c04c3dd8"
+  },
+  {
+    "notebook": "2023-04-14-AD-subtype-specificity/2023-04-14-AD-subtype-specificity.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2023-04-14-AD-subtype-specificity/20261126T024224048361Z",
+    "inputs": [
+      {
+        "path": "resources/human-GEM/v1.11.0/model/Human-GEM.xlsx",
+        "source": "/home/attila/projects/CTNS/resources/human-GEM/v1.11.0/model/Human-GEM.xlsx",
+        "sha256": "33e182161b47e6087e854e16b5afcacc79b0b5b561045381749af90ef581cd07",
+        "batch_sha256": "33e182161b47e6087e854e16b5afcacc79b0b5b561045381749af90ef581cd07",
+        "restore": false
+      },
+      {
+        "path": "resources/tunahan/lumped_pathways-busra.csv",
+        "source": "/home/attila/CTNS~/resources/tunahan/lumped_pathways-busra.csv",
+        "sha256": "98a46ab6405eb7a57b593eb8088a35ea251bbcbd0b2223310a0a427b0ff32ed0",
+        "batch_sha256": "98a46ab6405eb7a57b593eb8088a35ea251bbcbd0b2223310a0a427b0ff32ed0",
+        "restore": true
+      },
+      {
+        "path": "resources/tunahan/subsystems2drop.csv",
+        "source": "/home/attila/CTNS~/resources/tunahan/subsystems2drop.csv",
+        "sha256": "5dd4f7e14fcee1ab17e7019d5802f2c37a28a036562fbaee476ad5da70ad7675",
+        "batch_sha256": "5dd4f7e14fcee1ab17e7019d5802f2c37a28a036562fbaee476ad5da70ad7675",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-A_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-A_wrt_m-control.csv",
+        "sha256": "62bb3fbcd6aebc78552d22e74af811c5e947bc811526f92fad930bd9a5ce527c",
+        "batch_sha256": "62bb3fbcd6aebc78552d22e74af811c5e947bc811526f92fad930bd9a5ce527c",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-B1_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-B1_wrt_m-control.csv",
+        "sha256": "f49f43d99af03235ce682abcf4956d3bff2375c70eec0b6200bf9acb3c0c0e46",
+        "batch_sha256": "f49f43d99af03235ce682abcf4956d3bff2375c70eec0b6200bf9acb3c0c0e46",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-B2_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-B2_wrt_m-control.csv",
+        "sha256": "0e1688060e4ff2fb82132cde9209305412050a30b4b3bfc3262b6763937565fc",
+        "batch_sha256": "0e1688060e4ff2fb82132cde9209305412050a30b4b3bfc3262b6763937565fc",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-C1_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-C1_wrt_m-control.csv",
+        "sha256": "3d5f85b93d0209237a63df938d9a9c57f173e4cca940585a9fba1f574018516b",
+        "batch_sha256": "3d5f85b93d0209237a63df938d9a9c57f173e4cca940585a9fba1f574018516b",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-C2_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD-C2_wrt_m-control.csv",
+        "sha256": "84bb77f7b9842ef57e76c3b856daff7ca654629df0d2185a086e98ddeaa81cfc",
+        "batch_sha256": "84bb77f7b9842ef57e76c3b856daff7ca654629df0d2185a086e98ddeaa81cfc",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD_wrt_m-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-m-AD_wrt_m-control.csv",
+        "sha256": "6e168ce1f52eccf123b445018e66acfb86594037422f53d80484b529918c4625",
+        "batch_sha256": "6e168ce1f52eccf123b445018e66acfb86594037422f53d80484b529918c4625",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-A_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-A_wrt_r-control.csv",
+        "sha256": "ac6457cbb834845b008f51b44e77bda452ddf308863844fbf16940e46d6d1dc8",
+        "batch_sha256": "ac6457cbb834845b008f51b44e77bda452ddf308863844fbf16940e46d6d1dc8",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-B_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-B_wrt_r-control.csv",
+        "sha256": "a770e7cdd8dc36af4a287665e9edd829beb44f70e0ea891dc76cc47ef95a45f6",
+        "batch_sha256": "a770e7cdd8dc36af4a287665e9edd829beb44f70e0ea891dc76cc47ef95a45f6",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-C1_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-C1_wrt_r-control.csv",
+        "sha256": "e3b927708a738bd92cc4b40c902492e49b002e89434b41dcb8b7d489371c2167",
+        "batch_sha256": "e3b927708a738bd92cc4b40c902492e49b002e89434b41dcb8b7d489371c2167",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-C2_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-C2_wrt_r-control.csv",
+        "sha256": "744d12008bbe383f10f8fe4579255d187202fb9fd82b024bd82001104ef1b97a",
+        "batch_sha256": "744d12008bbe383f10f8fe4579255d187202fb9fd82b024bd82001104ef1b97a",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-other_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD-other_wrt_r-control.csv",
+        "sha256": "f2ee221bde87353cd8571985509816ec9f853c5b935df434564efac1fd4a70b0",
+        "batch_sha256": "f2ee221bde87353cd8571985509816ec9f853c5b935df434564efac1fd4a70b0",
+        "restore": true
+      },
+      {
+        "path": "results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD_wrt_r-control.csv",
+        "source": "/home/attila/CTNS~/results/2023-02-06-AD-subtypes-active-reactions/fisher-exact-r-AD_wrt_r-control.csv",
+        "sha256": "9d1a32199d2cc2d7d462ab21523c7cc1c55a7a9f031fb858e52016a046f28a37",
+        "batch_sha256": "9d1a32199d2cc2d7d462ab21523c7cc1c55a7a9f031fb858e52016a046f28a37",
+        "restore": true
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2023-04-14-AD-subtype-specificity/specificity.csv",
+        "comparison": "identical bytes",
+        "sha256": "eec8de3c8e93b7c1cb5973e773ae2252d83170e7afdc75baebdc6acebae2f11b",
+        "installed_sha256": "eec8de3c8e93b7c1cb5973e773ae2252d83170e7afdc75baebdc6acebae2f11b"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/m-OR-subtype-FDR-None.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "64a6f88e20819b3b5e5d40abbf471a53fba4113850789bac06e62a23f01bb1a9",
+        "installed_sha256": "d16c7a5b1812da7fb6959e5761156968ccb448a9cae4482f98c69a21e063cec1"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/m-OR-subtype-FDR-None.png",
+        "comparison": "identical bytes",
+        "sha256": "55558f88d8cd48c08c8e51373ba5f08ae92aab646f16a0930763f2cdbb899b56",
+        "installed_sha256": "55558f88d8cd48c08c8e51373ba5f08ae92aab646f16a0930763f2cdbb899b56"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/m-OR-subtype.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "30b9e30519059d1348ffa98d2e5c167a2e52d9229eeec167ad136a1e54583332",
+        "installed_sha256": "7a91e14c3c677bd7d0ee36a23fefd23c8811dec95e188038bd7fe4aa75d589f9"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/m-OR-subtype.png",
+        "comparison": "identical bytes",
+        "sha256": "f7969d8ec477327259b7ab2c4b6c0dfe1d4126950531950a6a7bc360edf219ac",
+        "installed_sha256": "f7969d8ec477327259b7ab2c4b6c0dfe1d4126950531950a6a7bc360edf219ac"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/r-OR-subtype-FDR-None.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "4612b81bee3a419fa594600ed096d00fa2aff9b3a7b120294153a6ec838ea85f",
+        "installed_sha256": "2bc438a5367415275201a954678ad53f9ff0e53605f39dc8624be38f9329e51b"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/r-OR-subtype-FDR-None.png",
+        "comparison": "identical bytes",
+        "sha256": "b81d92abca1400637b479aaa2d573ea3c8196c230922fa9bde3b4aaa477a78fc",
+        "installed_sha256": "b81d92abca1400637b479aaa2d573ea3c8196c230922fa9bde3b4aaa477a78fc"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/r-OR-subtype.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "3b9b555ccd661c06607b169ecfe94b4b281b2623e26a0e146c41d08085e62b2a",
+        "installed_sha256": "d68998e399fa284aed4ba6273618d6b0d0db45ec34000ea3802ef5faecc7305c"
+      },
+      {
+        "path": "notebooks/2023-04-14-AD-subtype-specificity/named-figure/r-OR-subtype.png",
+        "comparison": "identical bytes",
+        "sha256": "45656d24b113365955b4139fd00beef45a363f5b745af8c44ab7e8b584831310",
+        "installed_sha256": "45656d24b113365955b4139fd00beef45a363f5b745af8c44ab7e8b584831310"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "d6b05207a0e68f5faae79209d1bb2b063ff7b2a7f2daf3517250ae98b6ec44e7",
+    "cells": 16,
+    "status": "validated",
+    "installed_notebook_sha256": "63512154e06ee1018f7bd72acf0a738b465c72d6b1b888a635a9f9c74322f834"
+  },
+  {
+    "notebook": "2023-04-20-cell-based-assays/2023-04-20-cell-based-assays.ipynb",
+    "run": "recovery-audit/reproductions/backup-ctns-20261125/runs/2023-04-20-cell-based-assays/20261126T024224263374Z",
+    "inputs": [
+      {
+        "path": "resources/cell-based-assays/CO28151_outcome summary.xlsx",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/CO28151_outcome summary.xlsx",
+        "sha256": "21206ce7f5fc83c1831b3fcb6b816c1a2ba45e8ad4d40b61aef2147921442eb5",
+        "batch_sha256": "21206ce7f5fc83c1831b3fcb6b816c1a2ba45e8ad4d40b61aef2147921442eb5",
+        "restore": true
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "results/2023-04-20-cell-based-assays/CO28151-results.csv",
+        "comparison": "identical bytes",
+        "sha256": "fffdc3da5ff3f41f839b8ca71923869190d5be534f758970a122d98956abc81c",
+        "installed_sha256": "fffdc3da5ff3f41f839b8ca71923869190d5be534f758970a122d98956abc81c"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-celarance-intracellular.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "014303740c740ec2c5cd1ebb309976f53cb7a15762ad1419dfab4689848efa71",
+        "installed_sha256": "2c0b822809cc6f39bd56a840ba82582f952ce4927d9e5f54949ddd77b9830279"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-celarance-intracellular.png",
+        "comparison": "identical bytes",
+        "sha256": "cb02de3aac52896fcad09b234e3bb09cedb42422f82c78c266b3abeafa0d477b",
+        "installed_sha256": "cb02de3aac52896fcad09b234e3bb09cedb42422f82c78c266b3abeafa0d477b"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-celarance-supernatant.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "5f01ab070700590b4e3ab8a43ad8f1edf9adec97b7b5920774304157d646f6c1",
+        "installed_sha256": "25da0a825930b4c92e142b7553875925f25acb2cc90ea168ee486c6547f0ca11"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-celarance-supernatant.png",
+        "comparison": "identical bytes",
+        "sha256": "abfa352220dfad2d13a01baa76e8809912aad701b905e8eb74a966cd0371bfca",
+        "installed_sha256": "abfa352220dfad2d13a01baa76e8809912aad701b905e8eb74a966cd0371bfca"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-secretion-1-40.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "b921f13da1e739474755e1b8c675d4ac0d39e90fdccf7609ff796b2fbc6217a7",
+        "installed_sha256": "b08b9497e1c00ba6a32711ad4c8b9d181c4febef3fcd9c0612493e44b06eb6ea"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-secretion-1-40.png",
+        "comparison": "identical bytes",
+        "sha256": "5f9776a1563c28ed3c51ea23e7aea5b9690ed0649bdf0b6032c457a09ce810b3",
+        "installed_sha256": "5f9776a1563c28ed3c51ea23e7aea5b9690ed0649bdf0b6032c457a09ce810b3"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-secretion-1-42.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "eeaa6e37baf0d62ecdea8abff0f23822ccf5084dea4c9364238f5e87c4a849c0",
+        "installed_sha256": "31b307c29d90736fd3fa6958892642d445773e28a52a246a05219ed3d243f36a"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/Abeta-secretion-1-42.png",
+        "comparison": "identical bytes",
+        "sha256": "080daa424e67ea6c91b963990bbfb5e94e61f01d65691fd06713cbd9bcb5e860",
+        "installed_sha256": "080daa424e67ea6c91b963990bbfb5e94e61f01d65691fd06713cbd9bcb5e860"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-IL1b.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "bdc3bc914b658621f11e140b997a975c25d29211baac2a62a64fe283fc8681e0",
+        "installed_sha256": "b2f7d8843b8334ece32ef7e6dffbf5491a5180424ee6ec22bc4cef0fe30e9af5"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-IL1b.png",
+        "comparison": "identical bytes",
+        "sha256": "3552ad8eb3eb816dd8a4e6507511ffec994cf88f1eaef0ded6bca5dd7ca92f64",
+        "installed_sha256": "3552ad8eb3eb816dd8a4e6507511ffec994cf88f1eaef0ded6bca5dd7ca92f64"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-IL6.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "238cbef46d340377954d39085348237cd4e02cd0a639adb78f8639aa7afcefc1",
+        "installed_sha256": "42c55194b67ac4dd95c70e51ae1e93590b8909fecd437f8137ab5fa5cc5720ec"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-IL6.png",
+        "comparison": "identical bytes",
+        "sha256": "ddbfe5808ee10540a157e8444ffe1ecef158327075b5485b9d443590a2e206f3",
+        "installed_sha256": "ddbfe5808ee10540a157e8444ffe1ecef158327075b5485b9d443590a2e206f3"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-KC-GRO.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "b0f30f57f284eb46d9dce71eb129fe4c85217b50bf71f05b9ee282100d75d0f5",
+        "installed_sha256": "201a8de82353ac0d78a3bfa31ddc9a0b182deabaf26de28383bcc13f7d1f94d2"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-KC-GRO.png",
+        "comparison": "identical bytes",
+        "sha256": "85bcc6b236e58a4171c7c486d05358718614358d424a269457afc45aee10cdc4",
+        "installed_sha256": "85bcc6b236e58a4171c7c486d05358718614358d424a269457afc45aee10cdc4"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-MTT.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "1307dcfe18d684e945a4f19c7748c87484d16c35e3606157ba5404c93bc8c92e",
+        "installed_sha256": "8249001ba9ea1b718b1499b659b3bcc93c4e998ebfd98606df519dd4a6acd7c7"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-MTT.png",
+        "comparison": "identical bytes",
+        "sha256": "facc3f3a3b3f4f3059d70b9ce7cb369d312b44790b74ef653ec06ff3b4231b4d",
+        "installed_sha256": "facc3f3a3b3f4f3059d70b9ce7cb369d312b44790b74ef653ec06ff3b4231b4d"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-TNFa.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "b9923d192eb759fc16494404c336f4e46700fd56a0c842c0235b688504bfe5b7",
+        "installed_sha256": "c5e3f6e0660775cdafb07961405a55d24cacede8986f16d07d477c5ebc78dac6"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/LPS-inflammation-TNFa.png",
+        "comparison": "identical bytes",
+        "sha256": "5f8ab602f75a49cce595c02763de729eb365aab7e6aac5c76d621490c985320f",
+        "installed_sha256": "5f8ab602f75a49cce595c02763de729eb365aab7e6aac5c76d621490c985320f"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/growth-factor-removal-LDH.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "42ee8120116bb2821edcf5878a7a31829609d92647c2e233608e9c304a213ae9",
+        "installed_sha256": "fa85ff844fc0cc24b6c0a0406a5c9d931b76a478a2ed9c83236c210c5d657c51"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/growth-factor-removal-LDH.png",
+        "comparison": "identical bytes",
+        "sha256": "a609b4add5b84fc2f25051195e905c4986ff4a498d61df5ccaed73b08137b5c6",
+        "installed_sha256": "a609b4add5b84fc2f25051195e905c4986ff4a498d61df5ccaed73b08137b5c6"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/growth-factor-removal-MTT.pdf",
+        "comparison": "identical rendered PDF",
+        "sha256": "c9fc13dedd56dfea4ebc4a25df2a5a5d169f025dbd13fce201e7498b2277a804",
+        "installed_sha256": "d899d8bbca540e31034fcfd09868fd6474391e209d278244d0899d9f26cb8a12"
+      },
+      {
+        "path": "notebooks/2023-04-20-cell-based-assays/named-figure/growth-factor-removal-MTT.png",
+        "comparison": "identical bytes",
+        "sha256": "a0b2cd7288ff4df5039c50deb5301e30a977d637f55a9eeed2878b39fc82f523",
+        "installed_sha256": "a0b2cd7288ff4df5039c50deb5301e30a977d637f55a9eeed2878b39fc82f523"
+      }
+    ],
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "source_sha256": "6c9510edbbb8191f9001af6d92347ee5e2cae0f8a03eeee5449f3ed3108a7ee6",
+    "cells": 4,
+    "status": "validated",
+    "installed_notebook_sha256": "e64c41a39aae15f9cd0a3daa02d13ea64deacd5588e210f9a881a62a99d9635b"
+  }
+]
