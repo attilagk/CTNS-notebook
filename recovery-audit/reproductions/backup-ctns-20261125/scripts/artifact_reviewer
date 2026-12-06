@@ -1,0 +1,346 @@
+#!/usr/bin/env python3
+"""Open the two sides of one CTNS artifact comparison."""
+
+import argparse
+import codecs
+import csv
+import fcntl
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import stat
+import subprocess
+import sys
+import time
+from urllib.error import URLError
+from urllib.parse import quote, urlencode, urlsplit
+from urllib.request import Request, build_opener, ProxyHandler
+from uuid import uuid4
+
+
+BATCH = Path(__file__).resolve().parent.parent
+CONDA = Path.home() / "miniconda3"
+VIEWER_SUFFIXES = {".csv", ".tsv", ".xlsx", ".pdf", ".png", ".nc"}
+HTTP = build_opener(ProxyHandler({}))
+
+
+def comparison_at(line):
+    with (BATCH / "artifact-comparisons.csv").open(newline="", encoding="utf-8") as source:
+        reader = csv.reader(source, strict=True)
+        columns = next(reader)
+        if line <= reader.line_num:
+            raise ValueError("Specify a data line. Line 1 is the CSV header.")
+        while (start := reader.line_num + 1) <= line:
+            values = next(reader, None)
+            if values is None:
+                break
+            if start == line:
+                return dict(zip(columns, values, strict=True))
+            if reader.line_num >= line:
+                raise ValueError(f"Line {line} continues the CSV record on line {start}.")
+    raise ValueError(f"Line {line} is outside artifact-comparisons.csv.")
+
+
+def note(message):
+    print(message, file=sys.stderr)
+
+
+def text_file(path):
+    with path.open("rb") as source:
+        sample = source.read(8192)
+    if b"\0" in sample:
+        return False
+    try:
+        codecs.getincrementaldecoder("utf-8")().decode(sample, final=len(sample) < 8192)
+    except UnicodeDecodeError:
+        return False
+    return True
+
+
+def launch(*command):
+    process = subprocess.Popen(
+        command, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL, start_new_session=True,
+    )
+    try:
+        status = process.wait(timeout=1)
+    except subprocess.TimeoutExpired:
+        return
+    if status:
+        raise ValueError(f"{command[0]} exited with status {status}.")
+
+
+def review_files(paths):
+    if len(paths) == 2 and all(
+        path.suffix.lower() not in VIEWER_SUFFIXES and text_file(path)
+        for _, path in paths
+    ):
+        status = subprocess.run(["diff", "-u", "--", *(str(path) for _, path in paths)]).returncode
+        return 0 if status == 1 else status
+    for _, path in paths:
+        launch("xdg-open", str(path))
+    return 0
+
+
+def environment_python(environment):
+    if environment in {"base", "r"}:
+        return CONDA / "bin" / "python"
+    if environment and re.fullmatch(r"[\w-][\w.-]*", environment):
+        return CONDA / "envs" / environment / "bin" / "python"
+    return None
+
+
+def has_lab(python):
+    return python.is_file() and subprocess.run(
+        [str(python), "-B", "-c", "import jupyterlab"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10,
+    ).returncode == 0
+
+
+def use_python(candidates, side):
+    unique = list(dict.fromkeys(path for path in candidates if path))
+    for python in unique:
+        if has_lab(python):
+            if python != unique[0]:
+                note(f"{side.capitalize()} viewer uses {python} because JupyterLab is unavailable in {unique[0]}.")
+            return python
+    raise ValueError(f"No JupyterLab interpreter available for the {side} notebook.")
+
+
+def notebook_interpreters(row, paths):
+    scope = json.loads((BATCH / "scope.json").read_text(encoding="utf-8"))
+    declared = next(
+        (record.get("environment") for record in scope if record["notebook"] == row["notebook"]),
+        None,
+    )
+    for side, path in paths:
+        recorded = None
+        if side == "reproduced":
+            manifest_path = path.with_name("manifest.json")
+            if manifest_path.is_file():
+                manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+                recorded = manifest.get("interpreter")
+                declared = manifest.get("environment") or declared
+        yield side, path, use_python(
+            [Path(recorded) if recorded else None, environment_python(declared), environment_python("base")],
+            side,
+        )
+
+
+def cache_directory():
+    runtime = os.environ.get("XDG_RUNTIME_DIR")
+    base = Path(runtime) if runtime else Path.home() / ".cache"
+    root = base / "ctns-artifact-reviewer"
+    root.mkdir(mode=0o700, parents=True, exist_ok=True)
+    info = root.lstat()
+    if not stat.S_ISDIR(info.st_mode) or info.st_uid != os.getuid() or info.st_mode & 0o077:
+        raise ValueError(f"Reviewer cache must be a private directory owned by you: {root}")
+    return root
+
+
+def server_request(server, route, method="GET"):
+    url = urlsplit(server["url"])
+    if url.scheme != "http" or url.hostname != "127.0.0.1" or url.port is None:
+        raise ValueError("Reviewer server address is not a loopback HTTP URL.")
+    request = Request(
+        server["url"] + route, method=method,
+        headers={"Authorization": "token " + server["token"]},
+    )
+    with HTTP.open(request, timeout=1) as response:
+        return response.read()
+
+
+def server_alive(server):
+    try:
+        server_request(server, "/api/status")
+    except (URLError, TimeoutError):
+        return False
+    return True
+
+
+def server_start(root, python):
+    folder = root / uuid4().hex
+    folder.mkdir(mode=0o700)
+    notebooks = folder / "notebooks"
+    notebooks.mkdir()
+    token = uuid4().hex + uuid4().hex
+    config = folder / "jupyter.json"
+    config.write_text(json.dumps({
+        "ServerApp": {
+            "ip": "127.0.0.1", "open_browser": False,
+            "root_dir": str(notebooks), "base_url": "/" + folder.name + "/",
+        },
+        "IdentityProvider": {"token": token},
+    }), encoding="utf-8")
+    with (folder / "jupyter.log").open("wb") as log:
+        process = subprocess.Popen(
+            [str(python), "-m", "jupyterlab", f"--config={config}"],
+            cwd=notebooks, start_new_session=True, stdin=subprocess.DEVNULL,
+            stdout=log, stderr=subprocess.STDOUT,
+            env={
+                **os.environ,
+                "JUPYTER_RUNTIME_DIR": str(folder),
+                "JUPYTERLAB_WORKSPACES_DIR": str(folder / "workspaces"),
+                "JUPYTERLAB_SETTINGS_DIR": str(folder / "settings"),
+            },
+        )
+    try:
+        info_path = folder / f"jpserver-{process.pid}.json"
+        deadline = time.monotonic() + 30
+        while time.monotonic() < deadline and process.poll() is None:
+            if info_path.is_file():
+                try:
+                    info = json.loads(info_path.read_text(encoding="utf-8"))
+                except json.JSONDecodeError:
+                    time.sleep(0.1)
+                    continue
+                server = {
+                    "url": f"http://127.0.0.1:{int(info['port'])}/{folder.name}",
+                    "token": token, "folder": folder.name,
+                }
+                if server_alive(server):
+                    return server
+            time.sleep(0.1)
+        raise ValueError(f"JupyterLab did not start. See {folder / 'jupyter.log'}.")
+    except BaseException:
+        if process.poll() is None:
+            process.terminate()
+            try:
+                process.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+        raise
+
+
+def notebook_url(root, server, path, cell):
+    workspace = uuid4().hex
+    name = f"{path.parent.name}-{path.stem}-{workspace[:8]}.ipynb"
+    snapshot = root / server["folder"] / "notebooks" / name
+    shutil.copyfile(path, snapshot)
+    query = urlencode({"token": server["token"]})
+    url = f"{server['url']}/lab/workspaces/{workspace}/tree/{quote(name)}?{query}"
+    if cell is not None:
+        cells = json.loads(snapshot.read_text(encoding="utf-8"))["cells"]
+        cell_id = cells[cell - 1].get("id") if 1 <= cell <= len(cells) else None
+        if cell_id:
+            return f"{url}#cell-id={quote(cell_id, safe='')}"
+        note(f"{path}: open cell {cell} manually. No usable cell ID was found.")
+    return url
+
+
+def default_firefox():
+    if not shutil.which("firefox") or not shutil.which("xdg-settings"):
+        return False
+    setting = subprocess.run(
+        ["xdg-settings", "get", "default-web-browser"], capture_output=True, text=True,
+    )
+    return setting.returncode == 0 and "firefox" in setting.stdout.lower()
+
+
+def save_session(root, session):
+    pending = root / "session.tmp"
+    pending.write_text(json.dumps(session), encoding="utf-8")
+    pending.replace(root / "session.json")
+
+
+def review_notebooks(root, session, row, paths, reopen):
+    inline = re.fullmatch(r"inline cell (\d+) output \d+", row["artifact"])
+    cell = int(inline[1]) if inline else None
+    pair = json.dumps([row["path"], row["reference"]])
+    opened = session["opened"].setdefault(pair, {}) if not reopen else {}
+    servers = {server["folder"]: server for server in session["servers"].values()}
+    paths = [
+        (side, path) for side, path in paths
+        if opened.get(side) not in servers or not server_alive(servers[opened[side]])
+    ]
+    if not paths:
+        return
+    firefox = default_firefox()
+
+    for side, path, python in notebook_interpreters(row, paths):
+        key = str(python)
+        server = session["servers"].get(key)
+        if not server or not server_alive(server):
+            server = server_start(root, python)
+            session["servers"][key] = server
+            save_session(root, session)
+        url = notebook_url(root, server, path, cell)
+        if firefox:
+            launch("firefox", "--new-tab" if side == "reproduced" else "--new-window", url)
+        else:
+            launch("xdg-open", url)
+        session["opened"].setdefault(pair, {})[side] = server["folder"]
+        save_session(root, session)
+
+
+def stop_servers(root, session):
+    failed = False
+    for key, server in list(session["servers"].items()):
+        try:
+            if server_alive(server):
+                server_request(server, "/api/shutdown", method="POST")
+                deadline = time.monotonic() + 5
+                while server_alive(server) and time.monotonic() < deadline:
+                    time.sleep(0.1)
+                if server_alive(server):
+                    raise ValueError("server is still responding")
+        except (URLError, TimeoutError, ValueError) as error:
+            note(f"Could not stop the reviewer server for {key}: {error}")
+            failed = True
+            continue
+        del session["servers"][key]
+    session["opened"].clear()
+    save_session(root, session)
+    return int(failed)
+
+
+def notebook_session(args, row=None, paths=None):
+    root = cache_directory()
+    with (root / "lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        state = root / "session.json"
+        session = json.loads(state.read_text(encoding="utf-8")) if state.is_file() else {
+            "servers": {}, "opened": {},
+        }
+        if args.stop:
+            return stop_servers(root, session)
+        review_notebooks(root, session, row, paths, args.reopen)
+    return 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("line", nargs="?", type=int, help="physical line in artifact-comparisons.csv")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--reopen", action="store_true", help="open a fresh notebook pair")
+    mode.add_argument("--stop", action="store_true", help="stop the reviewer's JupyterLab servers")
+    args = parser.parse_args()
+    if (args.stop and args.line is not None) or (not args.stop and args.line is None):
+        parser.error("specify a CSV line or use --stop")
+    try:
+        if args.stop:
+            return notebook_session(args)
+        row = comparison_at(args.line)
+        print(row["comparison"], flush=True)
+        paths = []
+        for side, column in (("reproduced", "path"), ("reference", "reference")):
+            filename = row[column]
+            if filename and Path(filename).is_file():
+                paths.append((side, Path(filename)))
+            else:
+                note(f"{side.capitalize()} file unavailable: {filename or 'no path recorded'}.")
+        if not paths:
+            return 1
+        if all(path.suffix.lower() == ".ipynb" for _, path in paths):
+            return notebook_session(args, row, paths)
+        return review_files(paths)
+    except (OSError, ValueError, csv.Error, subprocess.SubprocessError) as error:
+        note(f"artifact_reviewer: {error}")
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

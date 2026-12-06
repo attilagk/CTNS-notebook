@@ -28,7 +28,20 @@ The recorded snapshot shows **66 complete executions and 3 partial replays**. Of
 
 For each selected attempt, inspect `manifest.json`, `environment.json`, `execution.log`, `execution.json`, and `comparison.json` where present. `source.ipynb` snapshots the regular project notebook at the start of that attempt. The historical notebook is the separate `backup_notebook` entry in the CSV. Compare source to executed for changes made during the run, and historical to executed for review against the reference. Use artifact comparisons to assess actual exports.
 
+### Open a comparison by line number
+
+From the repository root, add the batch scripts to your shell's search path:
+
+```sh
+export PATH="$PWD/recovery-audit/reproductions/backup-ctns-20261125/scripts:$PATH"
+artifact_reviewer 3
+```
+
+Use the original physical line number in `artifact-comparisons.csv`, counting the header as line 1. The reviewer prints the comparison and opens the two artifacts. For inline results, it opens disposable notebook copies in JupyterLab and jumps to the cell when an ID is available. It remembers notebook pairs it has opened during the session. Run `artifact_reviewer --reopen 3` to open a fresh pair or jump to a different cell by supplying its comparison line. Run `artifact_reviewer --stop` to stop the reviewer's servers.
+
 ## Review priorities
+
+Use the `reproduction_scope` column in [notebook-coverage.csv](notebook-coverage.csv) to exclude retired notebooks from follow-up. The bibliography notebook is out of scope as a one-off BibTeX cleanup utility. Its prior batch result remains part of the historical counts.
 
 1. **Trace sigmoid-4 first.** In `2023-09-26-cell-bayes-assays`, there are two distinct pieces of evidence. The focused rerun regenerated `named-figure/prior-posterior-curves-sigmoid-4.png`. The vault reconciliation identifies the preserved fresh and older versions under `/home/attila/projects/CTNS/recovered-figures/2026-11-25/`. It records qualitative agreement, a pixel difference, and 27 divergences in the fresh fit. The later broader batch also exported a sigmoid-4 PNG and PDF, both with render differences in its CSV. Check fit provenance separately for each. The broader report also lists a posterior curve unavailable because there was no archived fit for the BV2/MTT combination.
 2. **Check the partial runs.** Rank aggregation reached cell 42 in the selected replay. The separate [full-run log](reproductions/backup-ctns-20261125/rank-full-run.log) points to the later attempt. At handoff its execution log ends at cell 43, with no completion established. The two g:Profiler notebooks replayed local exports from archived enrichment tables. Live queries and some plots remain unverified.
