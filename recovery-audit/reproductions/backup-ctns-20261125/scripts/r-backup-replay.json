@@ -1,0 +1,73 @@
+{
+  "2022-08-31-dream-modules-gprofiler": {
+    "keep": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "replacement_cells": {
+      "5": "termVarNames <- c(\"term_id\", \"source\", \"term_size\", \"term_name\")\nresults <- read.csv(\"../../results/2022-08-31-dream-modules-gprofiler/results.csv\",\n                    row.names = 1, check.names = FALSE, stringsAsFactors = FALSE)\nstopifnot(identical(colnames(results), c(termVarNames, as.character(modules$moduleName))))"
+    },
+    "limitation": "Regenerated the workbook from the archived results table. The g:Profiler service query and plot were outside this partial replay."
+  },
+  "2022-05-23-functional-enrichment": {
+    "keep": [
+      1,
+      21,
+      39
+    ],
+    "replacement_cells": {
+      "19": "enrich.ADdrugs <- list(result = read.csv(\"../../results/2022-05-23-functional-enrichment/enrich-ADdrugs.csv\",\n  row.names = 1, check.names = FALSE, stringsAsFactors = FALSE))\nenrich.top100drugs.ADdrugs <- list(result = read.csv(\"../../results/2022-05-23-functional-enrichment/enrich-top100drugs-ADdrugs.csv\",\n  row.names = 1, check.names = FALSE, stringsAsFactors = FALSE))\nstopifnot(all(c(\"term_id\",\"term_name\",\"p_value\",\"intersection\") %in% names(enrich.ADdrugs$result)))\nstopifnot(all(c(\"term_id\",\"term_name\",\"p_value\",\"intersection\") %in% names(enrich.top100drugs.ADdrugs$result)))"
+    },
+    "limitation": "Regenerated local enrichment-map exports from archived g:Profiler result tables. Live enrichment queries and plots remain unverified."
+  },
+  "2021-12-31-rank-aggregation": {
+    "keep": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "replacement_cells": {},
+    "limitation": "Reproduced the local stages through cell 42. The archived notebook records roughly 10 and 6.5 hours for the two CEMC fits in cell 43. Those fits and downstream comparisons need the full run."
+  }
+}

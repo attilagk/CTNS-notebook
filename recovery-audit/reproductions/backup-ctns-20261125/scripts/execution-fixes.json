@@ -1,0 +1,173 @@
+{
+  "2022-02-28-rat-study": [
+    [
+      "../../resources/rat-study/",
+      "../../resources/rat-metabolites/Rat-study/",
+      "Both input filenames match the historical Rat-study directory in the backup."
+    ]
+  ],
+  "2023-09-05-ipsc-results": [
+    [
+      "/Ordinary one-way ANOVA of ",
+      "/Ordinary-one-way-ANOVA-of-",
+      "Backup ANOVA exports use hyphens in the filenames."
+    ]
+  ],
+  "2022-11-09-rat-metabolites": [
+    [
+      "if os.getlogin() == 'jonesa7':",
+      "if True:  # Historical project paths mapped to the backup in this run",
+      "Use the historical project-input branch rather than the placeholder paths."
+    ]
+  ],
+  "2022-12-13-rat-metabolites": [
+    [
+      "if os.getlogin() == 'jonesa7':\n    import attila_utils",
+      "import attila_utils",
+      "The project figure exporter is available in the isolated kernel."
+    ]
+  ],
+  "2023-01-06-mixed-model-metab": [
+    [
+      "dropna=Fals|e",
+      "dropna=False",
+      "Correct an embedded pipe in the boolean literal."
+    ],
+    [
+      "    fmod = smf.mixedlm(formula, data=df, groups='Metabolite').fit()",
+      "    model = smf.mixedlm(formula, data=df, groups='Metabolite')\n    try:\n        fmod = model.fit()\n    except np.linalg.LinAlgError:\n        if np.linalg.matrix_rank(model.exog) < model.exog.shape[1]:\n            raise\n        print(f'Optimizer retry for {aclass} with the same mixed model and REML objective')\n        fmod = model.fit(method='powell')\n        if not fmod.converged:\n            raise RuntimeError(f'Mixed model did not converge for {aclass}')",
+      "Retry the unchanged REML objective with a derivative-free optimizer only after a singular update and a full-rank fixed-effects design."
+    ]
+  ],
+  "2022-21-10-mathys-iMAT": [
+    [
+      "dtype=pd.Categorical",
+      "dtype=\"category\"",
+      "Use pandas categorical dtype rather than its array constructor."
+    ]
+  ],
+  "2023-03-03-Y-AU-AI-boxplots": [
+    [
+      "g.axes.get_legend().remove()",
+      "if g.axes.get_legend() is not None:\n    g.axes.get_legend().remove()",
+      "The separate figure legend is retained when Seaborn has already suppressed the axes legend."
+    ],
+    [
+      "if os.getlogin() == 'jonesa7':\n    import attila_utils",
+      "import attila_utils",
+      "The project figure exporter is available in the isolated kernel."
+    ],
+    [
+      "ax=axi, labels=None",
+      "ax=axi",
+      "Remove obsolete labels=None passed through to bxp. Existing Group data labels are preserved."
+    ],
+    [
+      "if os.getlogin() == 'jonesa7':",
+      "if True:  # Historical figure-export branch",
+      "Preserve original labels and exports."
+    ]
+  ],
+  "2022-09-21-cell-based-assays": [
+    [
+      "df = pd.DataFrame([pd.Categorical(df[n], categories=d.keys()).rename_categories(d) for n in df], index=df.index, columns=df.columns)",
+      "df = df.apply(lambda col: col.astype(pd.CategoricalDtype(list(d))).cat.rename_categories(d))",
+      "Apply the original category mapping independently to each column, preserving the workbook row and column axes."
+    ],
+    [
+      ".transpose().to_clipboard()",
+      ".transpose().to_csv('assay-completeness.csv', sep='\\t')",
+      "Record the original clipboard output as a local table."
+    ]
+  ],
+  "2021-11-09-chembl-screen-v1": [
+    [
+      "fig.colorbar(plt.cm.ScalarMappable(cmap=plt.cm.cool), label=",
+      "fig.colorbar(plt.cm.ScalarMappable(cmap=plt.cm.cool), ax=ax, label=",
+      "Pass the existing figure axes explicitly to Matplotlib."
+    ]
+  ],
+  "2023-11-19-cell-based-assays": [
+    [
+      "df = df[['Batch', 'Plate', 'TI', 'conc', 'A\u03b242 SN', 'A\u03b242 Lys']]",
+      "df = df.rename(columns={'A\u03b242 Ly': 'A\u03b242 Lys'})\ndf = df[['Batch', 'Plate', 'TI', 'conc', 'A\u03b242 SN', 'A\u03b242 Lys']]",
+      "Backup workbook labels raw lysate A\u03b242 as A\u03b242 Ly. Its five last values (3023, 1492, 456, 195, 574) and 305 rows agree with the backup notebook's displayed lysate rows. The separately normalized lysate column is preserved."
+    ],
+    [
+      "key = 'GF withdrawal'\ndf = pd.read_excel(fpath, sheet_name=key)",
+      "key = 'GF withdrawal 1'\ndf = pd.read_excel(fpath, sheet_name=key).drop(columns='LDH').rename(columns={'MTT':'Activity'})",
+      "Use the 732-row backup sheet already reshaped by assay. Its Activity values and displayed rows match the saved reference."
+    ],
+    [
+      "'Tau  [pg/ml]'",
+      "'Tau [pg/ml]'",
+      "Use the workbook\u2019s actual column header for extracellular Tau."
+    ],
+    [
+      "'Tau  [pg/\u00b5g]'",
+      "'Tau [pg/\u00b5g]'",
+      "Use the archived header for the separately normalized Tau quantity."
+    ]
+  ],
+  "2022-09-30-tutorial": [
+    [
+      "scores = pd.read_csv(fpath, header=[0, 1])",
+      "fpath = '../../results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.csv'\nscores = pd.read_csv(fpath, header=[0, 1])",
+      "Restore the missing input declaration. The saved display's two header rows, 2,413 rows, first and last drug IDs, and first rows' values match this backup CSV."
+    ]
+  ],
+  "2021-09-25-parallel": [
+    [
+      "~/CTNS/notebooks/src/proximity.py knowledge-test.cfg",
+      "python \"$CTNS_HISTORICAL_PROXIMITY/proximity.py\" knowledge-test.cfg",
+      "Use the helper from Git commit 25d268a, which introduced this command and accepts the archived configuration."
+    ]
+  ],
+  "2021-10-04-CMap-discussion": [
+    [
+      "pd.read_csv('../../resources/CMap/SmallMolecule_1633383104307.csv')",
+      "pd.read_csv('../../resources/CMap/SmallMolecule_1633383104307.csv', encoding='latin1')",
+      "Use reversible byte-to-text decoding for a descriptive CSV with two isolated non-UTF-8 bytes. The notebook only displays the ASCII head."
+    ]
+  ],
+  "2022-09-26-selected-drugs": [
+    [
+      "annot = counts.map(",
+      "annot = counts.applymap(",
+      "Use the elementwise DataFrame API supported by the historical pandas environment."
+    ]
+  ],
+  "2021-12-31-rank-aggregation": [
+    [
+      "write.csv(breast1.inputs$input, file =",
+      "breast1.inputs <- make.breast.inputs(breast1, res1)\nwrite.csv(breast1.inputs$input, file =",
+      "Initialize the same object before the first export. It was defined in the following cell in the notebook."
+    ]
+  ],
+  "2023-09-26-cell-bayes-assays": [
+    [
+      "    exper, assay = ix\n    fname = 'posterior-curves-' + exper + '-' + assay",
+      "    exper, assay = ix\n    if ix not in idatadf.index:\n        print(f'Posterior curve unavailable: {ix!r} has no archived fit')\n        continue\n    fname = 'posterior-curves-' + exper + '-' + assay",
+      "The original loop handles null fit cells but throws on an absent fit row. Preserve available exports and explicitly report absent pairs. The archived BV2 MTT pair has neither a fit nor an exported curve."
+    ],
+    [
+      "dunnett_bayes.to_clipboard()",
+      "dunnett_bayes.to_csv('dunnett-bayes-comparison.tsv', sep='\\t')",
+      "Retain the same comparison table as a TSV in the isolated run, where desktop clipboard access is unavailable."
+    ]
+  ],
+  "2025-05-25-ad-subtype-random-fx": [
+    [
+      "results.to_csv('../../results/2025-05-25-ad-subtype-random-fx/AD-subtype-variance.xlsx')",
+      "results.to_excel('../../results/2025-05-25-ad-subtype-random-fx/AD-subtype-variance.xlsx')",
+      "The original call serialized CSV bytes to an .xlsx path. Write the same result table as the workbook advertised by its filename."
+    ]
+  ],
+  "2021-10-18-py4cytoscape": [
+    [
+      "import py4cytoscape as p4c\np4c.cytoscape_ping()",
+      "import py4cytoscape as p4c\np4c.sandbox_set('ctns_reproduction', copy_samples=False, reinitialize=False)\np4c.cytoscape_ping()",
+      "The archived client defaults to copying an optional, unused sample library. Initialize a private project sandbox without it."
+    ]
+  ]
+}
