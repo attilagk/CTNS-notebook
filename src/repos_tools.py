@@ -170,7 +170,7 @@ def extend_with_entrez_id(protein_df,
     '''
     usecols = ['hgnc_id', 'entrez_id', 'symbol']
     entrez = pd.read_csv(hgnc_fpath, sep='\t', usecols=usecols,
-                         index_col='hgnc_id', dtype={'entrez_id': np.str})
+                         index_col='hgnc_id', dtype={'entrez_id': str})
     l = protein_df.columns.to_list()
     l.remove('name')
     columns = ['symbol', 'name'] + l + ['entrez_id']

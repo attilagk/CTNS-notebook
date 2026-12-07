@@ -11,7 +11,7 @@ def read_data(datapath, codebookpath, liberal_filter=True, return_m2exclude=Fals
     codebook = pd.read_csv(codebookpath, index_col='metabolite')
     if return_m2exclude:
         metabolites2exclude_in_codebook = set(metabolites2exclude).intersection(set(codebook.index))
-        excluded_metabolites = codebook.loc[metabolites2exclude_in_codebook, 'MetaboliteName'].to_list()
+        excluded_metabolites = codebook.loc[codebook.index.isin(metabolites2exclude_in_codebook), 'MetaboliteName'].to_list()
         return(excluded_metabolites)
     data = data.drop(metabolites2exclude, axis=1)
     data = data.rename(columns=dict(zip(codebook.index, codebook.MetaboliteName)))

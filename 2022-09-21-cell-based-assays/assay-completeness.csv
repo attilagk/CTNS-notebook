@@ -1,0 +1,41 @@
+	EA)  A$\beta$ induced toxicity, primary neurons MTT (viability)	EB)  A$\beta$ clearance, BV2 Abeta in Lysate	EB)  A$\beta$ clearance, BV2 Abeta in SN	EB)  A$\beta$ clearance, BV2 ratio	EC)  A$\beta$ clearance, iPSC pHrodo-number-4h	EC)  A$\beta$ clearance, iPSC supernatant	ED)  A$\beta$ secretion, H4 Ab1-40	ED)  A$\beta$ secretion, H4 Ab1-42	EE)  Tau phosphorylation pTau231	EE)  Tau phosphorylation ratio	EF)  LPS neuroinflammation, BV2 IL-10	EF)  LPS neuroinflammation, BV2 IL-1b	EF)  LPS neuroinflammation, BV2 IL-6	EF)  LPS neuroinflammation, BV2 KC/GRO	EF)  LPS neuroinflammation, BV2 MTT	EF)  LPS neuroinflammation, BV2 TNF-a	EG)  LPS neuroinflammation, iPSC IL-1b	EG)  LPS neuroinflammation, iPSC IL-6	EG)  LPS neuroinflammation, iPSC IL-8	EG)  LPS neuroinflammation, iPSC MTT	EG)  LPS neuroinflammation, iPSC TNF	EH)  Neurogenesis, neurite growth, primary neurons BrdU positive neurons	EH)  Neurogenesis, neurite growth, primary neurons average longest neurite	EH)  Neurogenesis, neurite growth, primary neurons number of branches	EH)  Neurogenesis, neurite growth, primary neurons total neurite area	EI)  Trophic factor withdrawal, primary neurons LDH (cell death)	EI)  Trophic factor withdrawal, primary neurons MTT (viability)	EI)  Trophic factor withdrawal, primary neurons PI (cell death)	EI)  Trophic factor withdrawal, primary neurons YOPRO (apoptosis)	EJ)  Tau aggregation Tau aggregation ΔRFU
+Valproic acid					NA	NA											NA	NA	NA	NA	NA									
+Salbutamol					NA	NA											NA	NA	NA	NA	NA									
+Sildenafil					NA	NA											NA	NA	NA	NA	NA									
+Probenecid					NA	NA											NA	NA	NA	NA	NA									
+Montelukast					NA	NA											NA	NA	NA	NA	NA									
+Felodipine					NA	NA											NA	NA	NA	NA	NA									
+Levetiracetam					NA	NA											NA	NA	NA	NA	NA									
+Nifedipine					NA	NA											NA	NA	NA	NA	NA									
+Acitretin					NA	NA											NA	NA	NA	NA	NA									
+Dasatinib					NA	NA											NA	NA	NA	NA	NA									
+Fluticasone					NA	NA											NA	NA	NA	NA	NA									
+Methotrexate					NA	NA											NA	NA	NA	NA	NA									
+Hydroxychloroquine					NA	NA											NA	NA	NA	NA	NA									
+Roflumilast					NA	NA											NA	NA	NA	NA	NA									
+Napabucasin					NA	NA											NA	NA	NA	NA	NA									
+Crizotinib					NA	NA											NA	NA	NA	NA	NA									
+C188-9					NA	NA											NA	NA	NA	NA	NA									
+NAP					NA	NA											NA	NA	NA	NA	NA									NA
+MTS-V-50					NA	NA											NA	NA	NA	NA	NA									NA
+MTS-III-25					NA	NA											NA	NA	NA	NA	NA									NA
+Chenodiol					NA	NA											NA	NA	NA	NA	NA									NA
+Cysteamine HCl					NA	NA											NA	NA	NA	NA	NA									NA
+Rifampicin					NA	NA											NA	NA	NA	NA	NA									NA
+Mebendazole					NA	NA											NA	NA	NA	NA	NA									NA
+Pyrimethamine					NA	NA											NA	NA	NA	NA	NA									NA
+Arundine																														NA
+HCQ/Chenodiol					NA	NA											NA	NA	NA	NA	NA									NA
+5-(N,N-Dimethyl)amiloride hydrochloride	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+5-(N,N-Hexamethylene)amiloride	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+5-(N-Ethyl-N-isopropyl)amiloride	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+5-(N-Methyl-N-isobutyl)amiloride	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+A-317567	NA		NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA		NA	NA	NA	NA
+Amiloride	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+Benzamil hydrochloride hydrate	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+C-DIM12	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+DIM-C-pPhOCH3	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+Liraglutide	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+NS 383	NA		NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA		NA	NA	NA	NA
+Phenamil methanesulfonate salt	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA
+Semaglutide	NA			NA	NA	NA			NA	NA	NA						NA	NA	NA	NA	NA	NA	NA	NA	NA			NA	NA	NA

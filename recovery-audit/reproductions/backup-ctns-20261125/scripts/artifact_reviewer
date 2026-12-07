@@ -21,6 +21,8 @@ from uuid import uuid4
 
 
 BATCH = Path(__file__).resolve().parent.parent
+AUDIT = BATCH.parent.parent
+REPEATABILITY_REPORT = AUDIT / "promotions" / "canonical-repeatability.json"
 CONDA = Path.home() / "miniconda3"
 VIEWER_SUFFIXES = {".csv", ".tsv", ".xlsx", ".pdf", ".png", ".nc"}
 HTTP = build_opener(ProxyHandler({}))
@@ -45,6 +47,83 @@ def comparison_at(line):
 
 def note(message):
     print(message, file=sys.stderr)
+
+
+def read_report(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        raise ValueError(f"Cannot read {path}: {error}") from error
+
+
+def repeatability_review(args):
+    report = read_report(REPEATABILITY_REPORT)
+    project = AUDIT.parent.parent
+    remaining = project / report["external_audit_directory"] / "remaining"
+    notebooks = {}
+    for record in report["notebooks"]:
+        slug = Path(record["notebook"]).stem
+        if record["status"] != "held after complete verification":
+            continue
+        # The QPS discrepancy was confined to generated display indices.
+        if slug == "2024-04-09-qps-results-summary":
+            continue
+        exports, inline = record["differing_exports"], record["differing_inline"]
+        if exports or inline:
+            notebooks[slug] = (exports, inline)
+
+    if args.target is None:
+        for slug, (exports, inline) in notebooks.items():
+            print(f"{slug}\t{len(exports)} exports\t{len(inline)} inline\t"
+                  f"{remaining / slug / 'comparison.json'}")
+        return 0
+    if args.target not in notebooks:
+        raise ValueError(f"Unknown repeatability notebook {args.target!r}. Use --repeatability to list notebooks.")
+
+    folder = remaining / args.target
+    report_path = folder / "comparison.json"
+    exports, inline = notebooks[args.target]
+    items = {
+        f"{prefix}{index}": (section, item)
+        for prefix, section, entries in (("E", "exports", exports), ("I", "inline", inline))
+        for index, item in enumerate(entries, 1)
+    }
+    if args.item is None:
+        print(report_path)
+        for identifier, (_, item) in items.items():
+            print(f"{identifier}\t{item['verdict']}\t{item.get('artifact') or item['path']}")
+        return 0
+    if args.item not in items:
+        raise ValueError(f"Unknown item {args.item!r}. Use --repeatability {args.target} to list items.")
+
+    section, item = items[args.item]
+    comparison = read_report(report_path)
+    if item not in comparison.get(section, []):
+        raise ValueError(f"{args.item} does not match the recorded evidence in {report_path}.")
+    print(item["verdict"], flush=True)
+    print("Fresh run and reviewed candidate", flush=True)
+    print(json.dumps(item, ensure_ascii=False, indent=2), flush=True)
+    if section == "exports":
+        relative = Path(item["path"])
+        if relative.is_absolute() or ".." in relative.parts:
+            raise ValueError(f"Invalid export path in {report_path}: {relative}")
+        return open_comparison(args, {
+            "path": str(folder / "fresh-exports" / relative), "reference": item["source"],
+        })
+
+    row = {
+        "path": str(folder / "fresh.ipynb"), "reference": str(folder / "candidate.ipynb"),
+        "artifact": item["artifact"],
+    }
+    if item["verdict"] == "no counterpart":
+        cell, output = map(int, re.fullmatch(r"inline cell (\d+) output (\d+)", item["artifact"]).groups())
+        for label, key in (("Fresh run", "path"), ("Reviewed candidate", "reference")):
+            path = Path(row[key])
+            if path.is_file():
+                cells = read_report(path)["cells"]
+                if cell > len(cells) or output > len(cells[cell - 1].get("outputs", [])):
+                    note(f"{label} lacks output {output} in cell {cell}.")
+    return open_comparison(args, row)
 
 
 def text_file(path):
@@ -249,7 +328,8 @@ def save_session(root, session):
 def review_notebooks(root, session, row, paths, reopen):
     inline = re.fullmatch(r"inline cell (\d+) output \d+", row["artifact"])
     cell = int(inline[1]) if inline else None
-    pair = json.dumps([row["path"], row["reference"]])
+    pair_paths = [row["path"], row["reference"]]
+    pair = json.dumps([*pair_paths, cell] if row.get("repeatability") else pair_paths)
     opened = session["opened"].setdefault(pair, {}) if not reopen else {}
     servers = {server["folder"]: server for server in session["servers"].values()}
     paths = [
@@ -260,7 +340,12 @@ def review_notebooks(root, session, row, paths, reopen):
         return
     firefox = default_firefox()
 
-    for side, path, python in notebook_interpreters(row, paths):
+    if row.get("repeatability"):
+        python = use_python([environment_python("base"), Path(sys.executable)], "repeatability")
+        interpreters = ((side, path, python) for side, path in paths)
+    else:
+        interpreters = notebook_interpreters(row, paths)
+    for side, path, python in interpreters:
         key = str(python)
         server = session["servers"].get(key)
         if not server or not server_alive(server):
@@ -311,33 +396,48 @@ def notebook_session(args, row=None, paths=None):
     return 0
 
 
+def open_comparison(args, row):
+    paths = []
+    labels = ("Fresh run", "Reviewed candidate") if args.repeatability else ("Reproduced", "Reference")
+    for label, side, column in zip(labels, ("reproduced", "reference"), ("path", "reference")):
+        filename = row[column]
+        if filename and Path(filename).is_file():
+            paths.append((side, Path(filename)))
+        else:
+            note(f"{label} file unavailable: {filename or 'no path recorded'}.")
+    if not paths:
+        return 1
+    if all(path.suffix.lower() == ".ipynb" for _, path in paths):
+        return notebook_session(args, {**row, "repeatability": args.repeatability}, paths)
+    return review_files(paths)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("line", nargs="?", type=int, help="physical line in artifact-comparisons.csv")
+    parser.add_argument("target", nargs="?", help="historical CSV line or repeatability notebook name")
+    parser.add_argument("item", nargs="?", help="repeatability item ID, such as E1 or I1")
+    parser.add_argument("--repeatability", action="store_true", help="review canonical repeatability differences")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--reopen", action="store_true", help="open a fresh notebook pair")
     mode.add_argument("--stop", action="store_true", help="stop the reviewer's JupyterLab servers")
     args = parser.parse_args()
-    if (args.stop and args.line is not None) or (not args.stop and args.line is None):
-        parser.error("specify a CSV line or use --stop")
+    if args.stop:
+        if args.target is not None or args.repeatability:
+            parser.error("--stop takes no notebook, CSV line, or repeatability flag")
+    elif args.repeatability:
+        if args.reopen and args.item is None:
+            parser.error("--reopen requires a repeatability item")
+    elif args.target is None or args.item is not None:
+        parser.error("specify a CSV line, use --repeatability, or use --stop")
     try:
         if args.stop:
             return notebook_session(args)
-        row = comparison_at(args.line)
+        if args.repeatability:
+            return repeatability_review(args)
+        row = comparison_at(int(args.target))
         print(row["comparison"], flush=True)
-        paths = []
-        for side, column in (("reproduced", "path"), ("reference", "reference")):
-            filename = row[column]
-            if filename and Path(filename).is_file():
-                paths.append((side, Path(filename)))
-            else:
-                note(f"{side.capitalize()} file unavailable: {filename or 'no path recorded'}.")
-        if not paths:
-            return 1
-        if all(path.suffix.lower() == ".ipynb" for _, path in paths):
-            return notebook_session(args, row, paths)
-        return review_files(paths)
-    except (OSError, ValueError, csv.Error, subprocess.SubprocessError) as error:
+        return open_comparison(args, row)
+    except (KeyError, OSError, ValueError, csv.Error, subprocess.SubprocessError) as error:
         note(f"artifact_reviewer: {error}")
         return 1
 
