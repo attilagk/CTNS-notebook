@@ -1,0 +1,2540 @@
+[
+  {
+    "notebook": "2021-09-15-proximity-summary/2021-09-15-proximity-summary.ipynb",
+    "reference_run": "runs/2021-09-15-proximity-summary/20261126T024644337610Z",
+    "verification_check": 4,
+    "interpreter": "/home/attila/projects/CTNS/resources/ctns-reproduction-dependencies/backup-20261125/compat311/bin/python",
+    "fresh_sha256": "bd6e8283e1a479576a9a8ead49e86ba294400784e349aa5fb9fba854ae352e54",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-09-02-asthma-drugs/proximity-results.csv",
+        "source": "/home/attila/CTNS~/results/2021-09-02-asthma-drugs/proximity-results.csv",
+        "sha256": "211a91f2bda3dc325fd900aae0575bfd7cc1f058f370675ce33dd275ab5d815a",
+        "bytes": 2247
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-08-04-guney-tools/proximity-results.csv",
+        "source": "/home/attila/CTNS~/results/2021-08-04-guney-tools/proximity-results.csv",
+        "sha256": "110f8b2589e932d52ec2a64826d1607f22c8b9e606d8bcee69486ec5fe9f9c43",
+        "bytes": 1608
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "sha256": "dec34a4c280d0178a83b7bd67e98a345b667dadbf038cb351041de1045a59db0",
+        "bytes": 148
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus",
+        "sha256": "71087cb89933a1ebc9b7fcb4a5db55c0db0c8b5dc9db3d9f6ff6fb427a59b0c1",
+        "bytes": 439
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus-IAPS",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus-IAPS",
+        "sha256": "6da5e96ebbb4aa82c9094de5f11eb587ddfc9d0c68a8fa26c81aaf26c8c8ddb5",
+        "bytes": 588
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS",
+        "sha256": "e9c758aa82d7c8bca5b5edeea46939fffe57450035825297a8b8877e4461cc54",
+        "bytes": 1031
+      }
+    ],
+    "versioned_inputs": [
+      "results/2021-09-02-asthma-drugs/proximity-results-backup-20261125.csv"
+    ],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-all-v2.pdf",
+        "sha256": "c2f51641ea2f2219d7d3f720392dfb96b0062522c31415cfdb7644dae37a43bd"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-all-v2.png",
+        "sha256": "85e903d2d3bcb5ece81238cbe0dd38a99c46756ff76aff6162204e1e3c8686b2"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-all.pdf",
+        "sha256": "9efe43883e9d85b5732b302f507c7e75ef3edc6dd7f288a8f9f6777fe80d30d9"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-all.png",
+        "sha256": "d822a57d26540dae27849d926b5ad70acada5176cf09b780d4230e239006d5b5"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-TWAS2plus-IAPS-v2.pdf",
+        "sha256": "b523f74fcdf17afd07a0d352014076770830741c16e2d852d27c10c34bb4d957"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-TWAS2plus-IAPS-v2.png",
+        "sha256": "8ef1a59af9e4f975a07409e7519ea2b117212348a681e5497f6a448a4deb1abe"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-TWAS2plus-IAPS.pdf",
+        "sha256": "a433353a040194ee4cd72d6056525a46e2e8a9aeb18ad801d452bf196046fd57"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-TWAS2plus-IAPS.png",
+        "sha256": "3d74d6cd3eedf321399cb125e0f7280c6bc1939883a502faf5ae00a5826fc088"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-v2.pdf",
+        "sha256": "41d6bb7f8dfc4fbb0c320fd8d0903e3f0b492031f8ddce08d08d53de84b72c32"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge-v2.png",
+        "sha256": "40bb4c9a62aa482c97e725cb2476e05436853e0fbbfdbd48b4b06605ea670047"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge.pdf",
+        "sha256": "5b1dc611eedd061e89a9a64e145295fc2b539b0141af959e0d31979eee7ca3d5"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/proximity-knowledge.png",
+        "sha256": "bb865f2c1763a4c97264bc700d936074229427186443ef37b0622f01ac507e1a"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/rmsd-barchart.pdf",
+        "sha256": "6acbc3d056c311aacf94cfb0f2c60e4c52c2e85721b20ce2d33fb5ea92d0c221"
+      },
+      {
+        "path": "notebooks/2021-09-15-proximity-summary/named-figure/rmsd-barchart.png",
+        "sha256": "f3b69065ebbaaa5c71b65f4b8e64883eef031634a68ddb15358b267260e75ce7"
+      }
+    ],
+    "differing_exports": 4,
+    "differing_inline": 2,
+    "promoted_sha256": "52d372a86e98798fef1d152bd10f9d18328f66aa3cec4706c284d1a9725b30fe"
+  },
+  {
+    "notebook": "2021-09-25-parallel/2021-09-25-parallel.ipynb",
+    "reference_run": "runs/2021-09-25-parallel/20261126T025125212021Z",
+    "verification_check": 3,
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "fresh_sha256": "4bd15947a9c39b9bd8697ee79b65127b61a9d39c924ae4449e0ba39f614abe0c",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-08-11-drugbank/drugbank-filtered-proteins.csv",
+        "source": "/home/attila/CTNS~/results/2021-08-11-drugbank/drugbank-filtered-proteins.csv",
+        "sha256": "d81cd22894fc269035ad4d6bf80ff6117f02e9b97794a374e580add02ff77365",
+        "bytes": 1344812
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/PPI/Cheng2019/network.sif",
+        "source": "/home/attila/CTNS~/resources/PPI/Cheng2019/network.sif",
+        "sha256": "cc1decb6f18687dcf9150fad2c70190d57f4d257049392a7c7913128f533570e",
+        "bytes": 2758830
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "sha256": "dec34a4c280d0178a83b7bd67e98a345b667dadbf038cb351041de1045a59db0",
+        "bytes": 148
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/PPI/geneid_to_symbol.txt",
+        "source": "/home/attila/CTNS~/resources/PPI/geneid_to_symbol.txt",
+        "sha256": "e3917aa879a52b43795b0b94054b6ea24fee4753548f633ac5195553aaea6b44",
+        "bytes": 1124505
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-08-11-drugbank/drugbank-all-drugs.csv",
+        "source": "/home/attila/CTNS~/results/2021-08-11-drugbank/drugbank-all-drugs.csv",
+        "sha256": "2809caedb46786b42ec2673ef88c34d743251161a16d59b21b98b7f87278f876",
+        "bytes": 8684378
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus-IAPS",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge-TWAS2plus-IAPS",
+        "sha256": "6da5e96ebbb4aa82c9094de5f11eb587ddfc9d0c68a8fa26c81aaf26c8c8ddb5",
+        "bytes": 588
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-09-25-parallel/knowledge-test.cfg",
+        "source": "/home/attila/CTNS~/results/2021-09-25-parallel/knowledge-test.cfg",
+        "sha256": "f570d636cffd0a5d3fbf4cdbba1e3aac774c47e4b17f751bb257f990cc5e7c27",
+        "evidence": "archived shell input"
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2021-09-25-parallel/knowledge-test.csv",
+        "sha256": "c0b925c2061fc781184ab5fa481aa5e78ead856abc2c464c3a9b55ad74539213"
+      }
+    ],
+    "differing_exports": 1,
+    "differing_inline": 1,
+    "promoted_sha256": "0a89a7fa4745e5486202f2b334d2062debb4b36b1d7c55fba9fb6aae2d737a60"
+  },
+  {
+    "notebook": "2021-10-04-CMap-discussion/2021-10-04-CMap-discussion.ipynb",
+    "reference_run": "runs/2021-10-04-CMap-discussion/20261126T025125212339Z",
+    "verification_check": 4,
+    "interpreter": "/home/attila/projects/CTNS/resources/ctns-reproduction-dependencies/backup-20261125/compat311/bin/python",
+    "fresh_sha256": "341a90409a66afa7053c43d9286380112e0f6f0351fff5cba7b19c3a07e7f6d9",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/sudhir-varma/up.genes.txt",
+        "source": "/home/attila/CTNS~/resources/CMap/sudhir-varma/up.genes.txt",
+        "sha256": "2d3d67253fd1458a50100283aeaf5e6da0abd76a35822a408a0e6365dfda96a3",
+        "bytes": 1179
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/sudhir-varma/down.genes.txt",
+        "source": "/home/attila/CTNS~/resources/CMap/sudhir-varma/down.genes.txt",
+        "sha256": "7aac551a16f2e2e33740dd779fec58a16626764b1bc9a1a0b81a4a42e4c6af89",
+        "bytes": 1091
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "source": "/home/attila/CTNS~/results/2021-07-01-high-conf-ADgenes/AD-genes-knowledge",
+        "sha256": "dec34a4c280d0178a83b7bd67e98a345b667dadbf038cb351041de1045a59db0",
+        "bytes": 148
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/sudhir-varma/LINCS1000.results.xlsx",
+        "source": "/home/attila/CTNS~/resources/CMap/sudhir-varma/LINCS1000.results.xlsx",
+        "sha256": "5fff37ea027cc643d0d2ea42997f12b35e9635d7a5c175494923b4f98fda34a6",
+        "bytes": 1076762
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-09-28-drugbank-screen-v1/knowledge-approved-sorted-extended.csv",
+        "source": "/home/attila/CTNS~/results/2021-09-28-drugbank-screen-v1/knowledge-approved-sorted-extended.csv",
+        "sha256": "629e914b7bc0bec008097972e6d04793b1cc18b368c6cbbff6ec906e157e3b4e",
+        "bytes": 400433
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-10-04-CMap-discussion/query-1/arfs/TAG/query_result.gct",
+        "source": "/home/attila/CTNS~/results/2021-10-04-CMap-discussion/query-1/arfs/TAG/query_result.gct",
+        "sha256": "49ecfe602ff2c48b0837736ee1cac0b06b1cd031539bfa00064484aa22e5893b",
+        "bytes": 61162085
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/L1000CDS2/drugs-mimicking-signature.csv",
+        "source": "/home/attila/CTNS~/resources/CMap/L1000CDS2/drugs-mimicking-signature.csv",
+        "sha256": "47f4c7af5ad8cadc88443c7407ea8187e95b0572fd271abf00bff840c3553c01",
+        "bytes": 13443
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/L1000CDS2/drugs-reversing-signature.csv",
+        "source": "/home/attila/CTNS~/resources/CMap/L1000CDS2/drugs-reversing-signature.csv",
+        "sha256": "5756f5dd2e91cbbf666a39d3f64f85d29f06dc8dd8817634606ffde951fb6a41",
+        "bytes": 14320
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-10-04-CMap-discussion/query-1/gsea/TAG/arfs/NORM_CS/gsea_result.gct",
+        "source": "/home/attila/CTNS~/results/2021-10-04-CMap-discussion/query-1/gsea/TAG/arfs/NORM_CS/gsea_result.gct",
+        "sha256": "996d94e50fa63b3cd2dc8f1aa4a541d6e06692f702e48b944fced711b24070bd",
+        "bytes": 2430936
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/CMap/SmallMolecule_1633383104307.csv",
+        "source": "/home/attila/CTNS~/resources/CMap/SmallMolecule_1633383104307.csv",
+        "sha256": "493d822ee7a9d74d4a6f4bd72d51a9b781e1a4dc47523bbc2096813e78ca4dff",
+        "bytes": 13754862
+      }
+    ],
+    "versioned_inputs": [
+      "results/2021-09-28-drugbank-screen-v1/knowledge-approved-sorted-extended-backup-20261125.csv"
+    ],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2021-10-04-CMap-discussion/dbscreen-clue__lincs.csv",
+        "sha256": "399bf9dd629d0eaec358357e541e240640f73e22cb8afc29d0e5f3b4fc96a113"
+      },
+      {
+        "path": "results/2021-10-04-CMap-discussion/dbscreen-lincs_sudhir.csv",
+        "sha256": "b11e3ec0e7beddbd24071d4c91e80919b7cb279e87a0a585fcbb0949409316f6"
+      },
+      {
+        "path": "results/2021-10-04-CMap-discussion/dbscreen-lincs_sudhir_avg.csv",
+        "sha256": "e15c4a5c48ca1ea5d9bfb393ffbf392ec6db6c2a405343f851bbc3230912edfd"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-hist-norm_cs.pdf",
+        "sha256": "474c0c9e30392f33bb8325d752510eaac5f8b30fc8185bd6e7526bd14d2555c3"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-hist-norm_cs.png",
+        "sha256": "b1d2809fe66e61eae94088d5f8d53d43024888db9f32d23ab3c4b13e03e70e3b"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-hist-raw_cs.pdf",
+        "sha256": "95345db7eb80e4edc7e9cbd309b78f21956c20ccd313ed34591b286c8b9eb046"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-hist-raw_cs.png",
+        "sha256": "d857c5cb9ad03e4027a7b6d626afb4b3b69d36cd345d4259184f202eb007fd6b"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-perturbations-replicates.pdf",
+        "sha256": "9950942e535a43bc3613a48893f19f7aaf5fd590de1f327a5ddbf94fe44ebada"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-perturbations-replicates.png",
+        "sha256": "c0f0476d913da37c87ee83f6fb32de1d94df505cc3304e833e4c0bd0bddaa8a9"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank-barplot.pdf",
+        "sha256": "ee4fc1ce93e2bde8b77c81a2dd2ff50b599df3174b6f8e4a219caa2ed0d6ee56"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank-barplot.png",
+        "sha256": "e4eb9e9bf0e4fa6273ebf770dec021f65b98d0b5e065060deecd0f36e7908191"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank-boxplot.pdf",
+        "sha256": "070bf29dccf16041e9fb1633d480331425713f31bdc43fa87d95530a16ca16b9"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank-boxplot.png",
+        "sha256": "c01935fbd27ef7f3f6ef0711d36c64e8ae0d3e6c803539de11426b7e084574aa"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank.pdf",
+        "sha256": "442ae43e53cffb8d9b7dabfce4fe9caa8e4aacc8e427ed8d9b772519f3203234"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/clue-rank.png",
+        "sha256": "694102756fcc828548795fbee1f398908aeaab51520e008eb753b35da859b5de"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/cmap-tools-consistency.pdf",
+        "sha256": "e148f811150b7b42cfc94102df3b90cee0e4aff5a85740d7a6893b7efa0bd9d4"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/cmap-tools-consistency.png",
+        "sha256": "74dc32f5624fbda5fb5ba0cf95aa7aed45ba6d165a670a0920b75fb8ec85e107"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-avglincs-rank.pdf",
+        "sha256": "c4b3ffe935301cb92743e9b548af075e731d0c21f55ce9f56121ee8e48600f16"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-avglincs-rank.png",
+        "sha256": "d0b0cd73336ce055d37d80f0103135d37e157ebd4c17fd9a989fb2fa2954ebb3"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-hist-summary.pdf",
+        "sha256": "f7c00f28a4236a58ca961d5b98b8456eb7be459964f27968f61e7252e3871df7"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-hist-summary.png",
+        "sha256": "257473101a9942880598e753ddd78529f208f5508bb72780392b5e2492075a76"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-lincs-rank.pdf",
+        "sha256": "f02e9effa5b71316bbb2073e39dc7748e349bc68c1c4eaf6b884289064ff0c68"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-lincs-rank.png",
+        "sha256": "b0a2e1fe33db38e4b87df61e992c0bf17953af0d88ee541f87c040aaee57985b"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-perturbations-replicates.pdf",
+        "sha256": "7972550de4ef12efd7a68633942210f50f1f3ab5a93cd8fcf231bac550b5b22d"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-perturbations-replicates.png",
+        "sha256": "fb177cd98c54c551b9c6ffa62304bc7a2844554ef97653f371c7a32204defd54"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-rank-lincs.pdf",
+        "sha256": "5f7c806aa0dd8d2ea4b26bd76338c27b40c15ba198289ef1be8d560cc0e8399e"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-rank-lincs.png",
+        "sha256": "73380ea221cf14e0415dbabba62a103b910ef4ee24f148aa8efc6872d5dbc2a1"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-up-down-ADknowledge.pdf",
+        "sha256": "84b8686660208c69697d7540a842c98dcd23c5809fd4d594ecf6915c19158783"
+      },
+      {
+        "path": "notebooks/2021-10-04-CMap-discussion/named-figure/sudhir-up-down-ADknowledge.png",
+        "sha256": "46a18fd08ddd6b9b32645f63ab4cec35f737232686fc0032ce6d9d749e95138e"
+      }
+    ],
+    "differing_exports": 8,
+    "differing_inline": 5,
+    "promoted_sha256": "0cfa2687601ec32fd2e07b80a3826da69df916a9e2297c42f64a2e989b3e3f21"
+  },
+  {
+    "notebook": "2021-10-18-py4cytoscape/2021-10-18-py4cytoscape.ipynb",
+    "reference_run": "runs/2021-10-18-py4cytoscape/20261126T031750695477Z",
+    "verification_check": 2,
+    "interpreter": "/home/attila/projects/CTNS/resources/ctns-reproduction-dependencies/backup-20261125/compat311/bin/python",
+    "fresh_sha256": "feeee50f435b2c31041b25797ba156d7f5631f2abea2c6b01476dd371b6955c8",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/PPI/Cheng2019/network.sif",
+        "source": "/home/attila/CTNS~/resources/PPI/Cheng2019/network.sif",
+        "sha256": "cc1decb6f18687dcf9150fad2c70190d57f4d257049392a7c7913128f533570e",
+        "bytes": 2758830
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/PPI/geneid_to_symbol.txt",
+        "source": "/home/attila/CTNS~/resources/PPI/geneid_to_symbol.txt",
+        "sha256": "e3917aa879a52b43795b0b94054b6ea24fee4753548f633ac5195553aaea6b44",
+        "bytes": 1124505
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "notebooks/2021-10-18-py4cytoscape/Universe.png",
+        "sha256": "159f3859de1afd3dd30da302552e9bbdc1db161232b3250c3f369aefbf2ff299"
+      },
+      {
+        "path": "notebooks/2021-10-18-py4cytoscape/default.png",
+        "sha256": "f68fc6b53316aa6b371e712111d1185d29547877c56a6d41908cdfea12eaa4e1"
+      },
+      {
+        "path": "notebooks/2021-10-18-py4cytoscape/interactome.png",
+        "sha256": "75c9236189a71753ce921be79520c856890490e1174eee2577d946e6763d9372"
+      }
+    ],
+    "differing_exports": 1,
+    "differing_inline": 2,
+    "promoted_sha256": "276af91d204530b943d6cd7dccba7a13d8f6d146c399236ab07c350569ade47d"
+  },
+  {
+    "notebook": "2022-04-04-dilara-drug-rediscovery/2022-04-04-dilara-drug-rediscovery.ipynb",
+    "reference_run": "runs/2022-04-04-dilara-drug-rediscovery/20261126T024732953522Z",
+    "verification_check": 5,
+    "interpreter": "/home/attila/projects/CTNS/resources/ctns-reproduction-dependencies/backup-20261125/compat311/bin/python",
+    "fresh_sha256": "b09e230f2774b1ad801d4d4bb906e98242a64d589587621094e8afb26a05bba3",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.csv",
+        "sha256": "bb30c105a9b57b859f51d4af96b71ce2c173bb57f3b8beae8db817830bdad2bf",
+        "bytes": 2185494
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-12-13-chembl-drug-info/drug-indication.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-13-chembl-drug-info/drug-indication.csv",
+        "sha256": "0d2c74e5000b2c100e69e97d2cc1694a827432baed450931b1100b47d8a36a71",
+        "bytes": 3614474
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-12-13-chembl-drug-info/drug-info-bbb.csv",
+        "source": "/home/attila/CTNS~/results/2021-12-13-chembl-drug-info/drug-info-bbb.csv",
+        "sha256": "e90fc47e6bfb8468ceb4c2a4c877531d854fd26b5e80fa25a2f5138e744b51fe",
+        "bytes": 969112
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-01-14-rank-aggregation/aggregated-ranks.csv",
+        "source": "/home/attila/CTNS~/results/2022-01-14-rank-aggregation/aggregated-ranks.csv",
+        "sha256": "068b247fc6859dd83a64b2bc80b7a76f7b668456f3c8b19a81b31a47927b739f",
+        "bytes": 62574
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/proximity-runs/rmta-apoe3-apoe4/rmta-apoe3-apoe4.csv",
+        "source": "/home/attila/CTNS~/results/proximity-runs/rmta-apoe3-apoe4/rmta-apoe3-apoe4.csv",
+        "sha256": "38c0d2316c813565710ee9f3666ab7526c47daedeb5773e71e3ed460fd551361",
+        "bytes": 1243956
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Drug_Target_GeneList_rMTA_APOE.xlsx",
+        "source": "/home/attila/CTNS~/resources/tunahan/Drug_Target_GeneList_rMTA_APOE.xlsx",
+        "sha256": "c8bed0d261b39cfa319dff1a21e3a27a7690dfd9a4ec7cd0440840d4aaa7a2ac",
+        "bytes": 28566
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/UniChem/chembl2drugbank-backup-20261125.tsv",
+        "source": "/home/attila/CTNS~/resources/UniChem/chembl2drugbank.tsv",
+        "sha256": "2f07b6410ffd498235087b31deefac6e8a52528ff747f541e8114b55007f8310",
+        "bytes": 165584
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "notebooks/2022-04-04-dilara-drug-rediscovery/named-figure/rel-rediscovery-rate-rmta-aggregated.pdf",
+        "sha256": "220bf96adec7e562fdc0394cf6b229e112ac40947f9a43b68cda746ddfe2f969"
+      },
+      {
+        "path": "notebooks/2022-04-04-dilara-drug-rediscovery/named-figure/rel-rediscovery-rate-rmta-aggregated.png",
+        "sha256": "781e7f732d2b40c7fec00af5e50d8c1af71d64ef1eee18e14136a5b85885270a"
+      }
+    ],
+    "differing_exports": 0,
+    "differing_inline": 1,
+    "promoted_sha256": "82db9809970731fe51427db838457d7fcdfbbb26c5e387747f2f109a8591216a"
+  },
+  {
+    "notebook": "2022-09-26-selected-drugs/2022-09-26-selected-drugs.ipynb",
+    "reference_run": "runs/2022-09-26-selected-drugs/20261126T025524847908Z",
+    "verification_check": 3,
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "fresh_sha256": "c6b372cc9ddafddbc279a59eaa6e74a75855a5b92c9b744088ec6dc0c941516d",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/PPI/Cheng2019/network.sif",
+        "source": "/home/attila/CTNS~/resources/PPI/Cheng2019/network.sif",
+        "sha256": "cc1decb6f18687dcf9150fad2c70190d57f4d257049392a7c7913128f533570e",
+        "bytes": 2758830
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/hgnc/hgnc_complete_set.txt",
+        "source": "/home/attila/CTNS~/resources/hgnc/hgnc_complete_set.txt",
+        "sha256": "7917f2f13bc9202b17f94222b45305fe2b866d1a90863d8d069857a3d1fa9e1f",
+        "bytes": 15952806
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.xlsx",
+        "source": "/home/attila/CTNS~/results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl.xlsx",
+        "sha256": "eddba3563f0c5862b74672eca25f86ccf17b01df943ee37adeac23ab09f14725",
+        "bytes": 1015447
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2021-10-24-chembl-query/chembl-avg_p_activities-phase_3_4-avg_p_act_5plus.csv",
+        "source": "/home/attila/CTNS~/results/2021-10-24-chembl-query/chembl-avg_p_activities-phase_3_4-avg_p_act_5plus.csv",
+        "sha256": "b110a3ac817da88b9ead136fb0cd39e47940bd90a0f229bec0d9ea95181d485d",
+        "bytes": 4040763
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/knowledge-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/knowledge-shortest_paths.csv",
+        "sha256": "27e141c6a5883f0413998d57bea34d0fafa7ee4fd02f2a63a0a54901487abaa1",
+        "bytes": 1472
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/TWAS2+-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/TWAS2+-shortest_paths.csv",
+        "sha256": "593236010a9838759dbda8d6056febc7bf6d2e8a0b45845b3191ef9990fc754c",
+        "bytes": 1135
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/agora2+-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/agora2+-shortest_paths.csv",
+        "sha256": "2b2be02c0095e7e84910efa51f573f3bd14891f68866db323a1f6ec19b02f1a3",
+        "bytes": 2373
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/AD DE APOE3-APOE3-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/AD DE APOE3-APOE3-shortest_paths.csv",
+        "sha256": "dfac4521f4d8429ca48d877d9613ecbdca6146fb237537466a8902c21027ad7a",
+        "bytes": 12695
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/AD DE APOE4-APOE4-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/AD DE APOE4-APOE4-shortest_paths.csv",
+        "sha256": "3e978211ec0865266f77e0a572f971ff91aa232119a01768e6e12de28ab3ca58",
+        "bytes": 13194
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/APOE3-4 DE neuron-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/APOE3-4 DE neuron-shortest_paths.csv",
+        "sha256": "2b25c60b20a2884a4ef23aada96b37182631c269217a7873a57d99aa8e0e0ec2",
+        "bytes": 2697
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/APOE3-4 DE astrocyte-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/APOE3-4 DE astrocyte-shortest_paths.csv",
+        "sha256": "33579c33ffb1aa5e46a33689e7c5955bd5d9687dd7ac82607bd4285e584a7a8d",
+        "bytes": 5814
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/APOE3-4 DE microglia-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/APOE3-4 DE microglia-shortest_paths.csv",
+        "sha256": "88adeace4a415063a94d1f149b31468f0ec497dfd57b6b8c32001d0fa101c00f",
+        "bytes": 8435
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/knowledge-TWAS2+-agora2+-shortest_paths.csv",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/knowledge-TWAS2+-agora2+-shortest_paths.csv",
+        "sha256": "23c2191c9d4af46f7126a324c312c102d1ea97ce89e9f930a0511191b42357a9",
+        "bytes": 4908
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-09-26-selected-drugs/nearest-ADgenes.tex",
+        "source": "/home/attila/CTNS~/results/2022-09-26-selected-drugs/nearest-ADgenes.tex",
+        "sha256": "42de7f3a0c34efced3c72cadee16ba838530a3845d21f09835e1353b794f03a4",
+        "evidence": "declared batch input"
+      }
+    ],
+    "versioned_inputs": [
+      "results/2021-12-02-proximity-various-ADgenesets/merged-proximity-chembl-backup-20261125.xlsx"
+    ],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2022-09-26-selected-drugs/all-path-lengths.csv",
+        "sha256": "16d5686d0cc7d7f0ca34df19baeb0d298889682d4323a7231f07eb0e8caacc15"
+      },
+      {
+        "path": "results/2022-09-26-selected-drugs/all-path-lengths_noHCl.csv",
+        "sha256": "155ce079e6b21127967318e2adb1357103efe2788cac721c827e6e8b1bf0464c"
+      },
+      {
+        "path": "results/2022-09-26-selected-drugs/nearest-ADgenes.tex",
+        "sha256": "42de7f3a0c34efced3c72cadee16ba838530a3845d21f09835e1353b794f03a4"
+      },
+      {
+        "path": "results/2022-09-26-selected-drugs/knowledge.sif",
+        "sha256": "b9905f5d8d75042a045a9f15e573db21d7000d918ac7e8aa48c316f0f648fd8a"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/AD-gene-set-size.pdf",
+        "sha256": "40e59952fa3f2cb3f02789ad528ff77e7244d42b955ed53fe5cb8d4e31e01de2"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/AD-gene-set-size.png",
+        "sha256": "847fbe6b5914a5e1b8aea526da45319c2465c34ded72e160b964e3745d383314"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/drug-target-mediator-AD_gene-heatmap.pdf",
+        "sha256": "c6fa37b724d117c1b573a70e0582b25735e04c1c064ccaa5ade8023708561dde"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/drug-target-mediator-AD_gene-heatmap.png",
+        "sha256": "413d8066bce8da74e2c52605a1626b33ab32f85a452313641acf6d180abd977f"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-gsets-hist.pdf",
+        "sha256": "4acaf8e8b9246620a9bc7ab078bae668898dfd3982e4f6c3559a69cb3cc33947"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-gsets-hist.png",
+        "sha256": "18d2cc1730bf2a072ef6a358ed485d4f80c84f4b16cc38e79e960781f8bf070c"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-gsets-hist_noHCl.pdf",
+        "sha256": "55b8ac8fafa636f1d2f2f84c6285d5fc99167fc437ad58f8b124746ce4d7dc89"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-gsets-hist_noHCl.png",
+        "sha256": "f5ab47c54fe1a5c1edfdad82dde611daa6581bfe535cfd94dd4fe3f1c9ee930b"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-hist.pdf",
+        "sha256": "23c27d7ba73ba0f8f773cf8b41a238b5d10dbc80dca00f9334d7c4a403fea5d3"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-hist.png",
+        "sha256": "08967aade1d70cc84c587b8a44dd69bc085381e142287f4958f95146c6e628c3"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-hist_noHCl.pdf",
+        "sha256": "7b2a433f55d68fca7fa0763d39507f4ec0bbe793385309f700ece14d98f182d9"
+      },
+      {
+        "path": "notebooks/2022-09-26-selected-drugs/named-figure/shortest-path-lengths-hist_noHCl.png",
+        "sha256": "f2fcb8e0e32d562584075e0926d4cb352f08a38fd419754b996860717db41b29"
+      }
+    ],
+    "differing_exports": 8,
+    "differing_inline": 11,
+    "promoted_sha256": "a6daccf25c5074906aa1942c4cb0fa412a5fe0bfa0d6cb0291e00182905038a3"
+  },
+  {
+    "notebook": "2022-11-09-rat-metabolites/2022-11-09-rat-metabolites.ipynb",
+    "reference_run": "runs/2022-11-09-rat-metabolites/20261126T025524848063Z",
+    "verification_check": 3,
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "fresh_sha256": "6fe78cfc36d626b3bc54c75dc191575f7d2d33e8f7d77b9399b3a8d1a7b2c611",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "sha256": "3778e575fa3ed979168d7a66bdd02e83fbc97619dc2d17599c651ee9a80b833e",
+        "bytes": 67376
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "sha256": "bfaa574dc0180decb6c9b4179231e6420ac5ad14a311103ed63f955a56f983c6",
+        "bytes": 63029
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "sha256": "1ec8e1418102854516ce91cd81c7e2eb75421387e6065c156931d4bcd429bd37",
+        "bytes": 56016
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "sha256": "b88bb8d8488450cb4f56b3fd914b9db227d7cfd67d17a6ec307e0a34ebc81794",
+        "bytes": 91106
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "sha256": "0f59473e6c1e4bdc9791ebb9c04008dc0f8c076cddea0d92ef859e3e30bedc6f",
+        "bytes": 75697
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Classification-Sadhana-Bile_Acids.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Classification-Sadhana-Bile_Acids.csv",
+        "sha256": "4913797dfd426487c73a2c198d87cdbaccc70c4b6530ccfc0bbad239d387731e",
+        "bytes": 3616
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Classification-Sadhana-Free_Oxysterols.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Classification-Sadhana-Free_Oxysterols.csv",
+        "sha256": "da82a79c56fb5cbbdeacd59f098fad95216ae7492e21200500da6b189d6b5b14",
+        "bytes": 3104
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2022-11-09-rat-metabolites/summary.csv",
+        "sha256": "1273a6cf5ad92a64c47b0edefe0573b4f64677835c937cbe8449d7b0e4b134fd"
+      },
+      {
+        "path": "results/2022-11-09-rat-metabolites/summary_bileoxy.csv",
+        "sha256": "6869b77965ab28d127996d8902cd818e864d0f37a02eee3f39bedaf4583f1d83"
+      },
+      {
+        "path": "results/2022-11-09-rat-metabolites/summary_bileoxy3.csv",
+        "sha256": "b5ca014cec0d526dbb64758c3061f5145403b561b796dbcb97445e98d19fc886"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/avg-metab-brain-vs-brain-old-Y.pdf",
+        "sha256": "d74f2cc9885549e2022ce872ed6e3a18b76106aef31cf4a346b199c6835a42cc"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/avg-metab-brain-vs-brain-old-Y.png",
+        "sha256": "402e45910e304379e26312c7a718c4c0e0336c3e1f950150e6e511ab70395c9a"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency-AUvsY.pdf",
+        "sha256": "e2dfb7db91b5330a50d34cbab26c280273e400b8b3957bcf8837920f417accf1"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency-AUvsY.png",
+        "sha256": "ebd25870f81385e0c355680c7d5825d14b768f9d79e6e4a49fad710d817e3e21"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency.pdf",
+        "sha256": "bf1b55fc062bf27ecc1eaced04f7ed675919a353d6c01dcbe0f57ef95a0b661d"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency.png",
+        "sha256": "f0835486aab4a652617f15489730c5492ab010b611e2fdf2912a488c4c4aabf2"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency_AIvsY.pdf",
+        "sha256": "770cf1ffe72a1e315f27afbfdad7fe7a120e8177084099b5af4dfa71e2f120ca"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-blood_old-consistency_AIvsY.png",
+        "sha256": "17c2a844ba523e12124d1cbb739b2a2f9f08690802fade715bb82c6a0e9e264d"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-brain_new-consistency-AIvsY.pdf",
+        "sha256": "a70ff90788412920e01d43f7f8763f949db773e548afeeeb43073d09b9c739f9"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/blood_new-brain_new-consistency-AIvsY.png",
+        "sha256": "5c4014ecf23404de3d016ce08526346f057da5b4d0de83e9e707523f1f435187"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency.pdf",
+        "sha256": "b1636a237f198fc0562ccec15c8617126b0432b0a54422533d22c6884483a04a"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency.png",
+        "sha256": "fedcf06aa6642b1ea0d45d1c56125da21cc227012d544c8ec324dacfb9122b92"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency_AIvsY.pdf",
+        "sha256": "c648c3c914cc5fb34c9947a1028a79949232d76c99e3a6f10daabb3f9a0d21f4"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency_AIvsY.png",
+        "sha256": "d2b480425606f6619762d6c9074d3588853c0dea4f18e8c1a51c249d93aa4318"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency_AUvsY.pdf",
+        "sha256": "075609a32fc57d300052f9c5cdacde325ea3e6b6932195936e80df5bf5111bf0"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/brain_new-brain_old-consistency_AUvsY.png",
+        "sha256": "020ae2f3519929d7a3665a04048650e50725d0204c12e510b8ef74103151d560"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_AU-subclass.pdf",
+        "sha256": "47d5f90c3c4295e4252f9c4f8cb2488e8a7a4ef55c0a90d9708b82b5acb1e868"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_AU-subclass.png",
+        "sha256": "48582bb274a281569df836ba5d8958fec097d4819819da01ecbdfde4a58a7883"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_AU.pdf",
+        "sha256": "026c2b69d9bfb6cb48f6ac9ef8830fc7cd62af5f456389980fd28ae5418a189c"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_AU.png",
+        "sha256": "8c9fbbfa6e1c056de27e2f62f97d6f07502f8918e39ff2b2658bc4f864ffa38a"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_Y-subclass.pdf",
+        "sha256": "ac94359598340e510e11f5e2678abd2f484910715a9fb96126caec56325fe741"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_Y-subclass.png",
+        "sha256": "3822a2678b49ababce560e3ead81e1ec5dbb2e47ba5be6b78d11f8283a9af5ca"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_Y.pdf",
+        "sha256": "07504d594b0a808c23a8c223bf7352806d500d6ab248df0d7ceba5792af7aa39"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AI_vs_Y.png",
+        "sha256": "84a841b59a828df86cd638f91cb897e76cd0173a6aaa4d34e890e6d7b589a9a5"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AU_vs_Y.pdf",
+        "sha256": "ee2280af82028343235261affe2e1547aa1770657e27575839a6235a49739371"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/effect_size-violinplot-blood-AU_vs_Y.png",
+        "sha256": "982026c1d0bc3fc41158431956ae117ee788ecfce4eb936a68766f21f9ef284c"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged-oxybile.pdf",
+        "sha256": "bdf972fad72a4153a3314c0077a578354cc67f56a01c6fa61584935eb66c3914"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged-oxybile.png",
+        "sha256": "a74265b1a34bfe75ed23ef7aee1b944b436fb9fe4033da33cf4a370e3aeb5a68"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged.pdf",
+        "sha256": "65c3b06a2fc82586ccafaa294cd872b0fb1aed4dbff37585f70239228af9f634"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged.png",
+        "sha256": "59ddc9d56c113b968fc0bf9e2f2f292809a228b1ea0272b00bcfb6a0abf2aaa4"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged_lib_only.pdf",
+        "sha256": "720ed03f189ad050687bf4ef1a7f07e8146462fd3af6531025dac6c23b6b0cde"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-aged_lib_only.png",
+        "sha256": "002804cfa14e4cebbfe0fb12ebbb05f6e5512a594b144ee6a746ceb72e30f649"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-oxybile-3-2panel.pdf",
+        "sha256": "e94f76c036f9c4a5218efb709212897c32eaa4f0be399df1beb2f3e1c9b2cb58"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-oxybile-3-2panel.png",
+        "sha256": "6042412ba4be545918c32bc5985d6a687e41e14ea926084490940efe79d29d0c"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-oxybile-3.pdf",
+        "sha256": "879c30afbf9a68c7a3bba3687dc83f34de6e9d5272c69e622848bfb3a48c8b13"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots-oxybile-3.png",
+        "sha256": "a54258d474b0e9d6319b348d64aa5be2735f8b3bf2a156d1164b6151c68f6c14"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots.pdf",
+        "sha256": "ffc41e99900aedefae7c561bb378bb71ec81794d10aaf929753948f1c6104c96"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots.png",
+        "sha256": "6eb884fe355bb112d534df17c2dc9dfd1f72dd0d36b37a3e51ce8e1807876bd5"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots_lib_only.pdf",
+        "sha256": "11a1a2f4e89d9c81f0086b8927e2b260fc1882673e085cfce693d305becbb2bc"
+      },
+      {
+        "path": "notebooks/2022-11-09-rat-metabolites/named-figure/volcano-plots_lib_only.png",
+        "sha256": "0b30ac844f93b6b843386ecb99c5b0788819327d2d678ae27df6c1b294b8d7bf"
+      }
+    ],
+    "differing_exports": 27,
+    "differing_inline": 24,
+    "promoted_sha256": "9bb53d45ee9e5ec5276cfda88bb5467a9175a36e7f848d1429d9108c3c1c45b6"
+  },
+  {
+    "notebook": "2022-12-13-rat-metabolites/2022-12-13-rat-metabolites.ipynb",
+    "reference_run": "runs/2022-12-13-rat-metabolites/20261126T025125713127Z",
+    "verification_check": 1,
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "fresh_sha256": "085756d50b8d348213fe38ee54d1e98f7e1e873cd267d6ffcff724e72348d8e1",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-11-09-rat-metabolites/summary.csv",
+        "source": "/home/attila/CTNS~/results/2022-11-09-rat-metabolites/summary.csv",
+        "sha256": "6701eaa4bd7956ae4e7f32e25b75cb4f07776ff2b1a00c6bfd888c5e70595b83",
+        "bytes": 1085151
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "sha256": "bfaa574dc0180decb6c9b4179231e6420ac5ad14a311103ed63f955a56f983c6",
+        "bytes": 63029
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "sha256": "3778e575fa3ed979168d7a66bdd02e83fbc97619dc2d17599c651ee9a80b833e",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "sha256": "1ec8e1418102854516ce91cd81c7e2eb75421387e6065c156931d4bcd429bd37",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "sha256": "b88bb8d8488450cb4f56b3fd914b9db227d7cfd67d17a6ec307e0a34ebc81794",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "sha256": "0f59473e6c1e4bdc9791ebb9c04008dc0f8c076cddea0d92ef859e3e30bedc6f",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-12-13-rat-metabolites/summary-M4.csv",
+        "source": "/home/attila/CTNS~/results/2022-12-13-rat-metabolites/summary-M4.csv",
+        "sha256": "9fb94a871c83bbfe6728cfeaa3787d2fbc3af7f91c637bbcb29c86060e947098",
+        "evidence": "declared batch input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2022-12-13-rat-metabolites/summary-M5.csv",
+        "source": "/home/attila/CTNS~/results/2022-12-13-rat-metabolites/summary-M5.csv",
+        "sha256": "c33c6bfb9ba6aafde5755fc43c44edf42c7f1149d944ad2369f23a8090a719ca",
+        "evidence": "declared batch input"
+      }
+    ],
+    "versioned_inputs": [
+      "results/2022-11-09-rat-metabolites/summary-backup-20261125.csv"
+    ],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2022-12-13-rat-metabolites/summary-M4.csv",
+        "sha256": "f120ff995d91cce00d728e100e4274eaa383550c7e15b6897e4f15999d46a7a4"
+      },
+      {
+        "path": "results/2022-12-13-rat-metabolites/summary-M5.csv",
+        "sha256": "0bf96d8ecc1dda1e32d76f17a9f92a48c078a0fc8d4491f62da1c32f717be0f3"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-aged.pdf",
+        "sha256": "f4d386b7eb226ac166174222fdedc4226a972a697e1b052f8b23f1cb25d93c41"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-aged.png",
+        "sha256": "8f4a25f04a6830321f4a329b8c691f9d63eac05bc89b737a99e219cf5961a6da"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-young-aged.pdf",
+        "sha256": "75ab7b1687ee3a7429d012e74647b93d6aeafdab84eeef7f05b35ac4f0c9e5b9"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-young-aged.png",
+        "sha256": "c46b8d3e3f802627a9dd70fd812b767fbaf1c20b1ba41fab7224aeb9a075c5fb"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-young.pdf",
+        "sha256": "449cea55c2cd3d5ef9837100dbedebd31b7e3e74fa02767b410fcccc4c089905"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M4-LIscore-young.png",
+        "sha256": "bcf57b85c0bb91bd39df758e2bd50abf3f4d73be1a843ccb128beab9ed87e5fe"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M5-age-LIscore-interaction.pdf",
+        "sha256": "119204b203dababc385610a025109fd946398bc417596f86fc6de2c4497fb66e"
+      },
+      {
+        "path": "notebooks/2022-12-13-rat-metabolites/named-figure/volcano-M5-age-LIscore-interaction.png",
+        "sha256": "20392483142e0d2d61b42aaea22e1e0e1286a170e167309e011b1484ce7497e2"
+      }
+    ],
+    "differing_exports": 0,
+    "differing_inline": 21,
+    "promoted_sha256": "b63c710a9f7942b3727c0efec8abe81704d0666eee23674af33c3e718e23d5ac"
+  },
+  {
+    "notebook": "2022-21-10-mathys-iMAT/2022-21-10-mathys-iMAT.ipynb",
+    "reference_run": "runs/2022-21-10-mathys-iMAT/20261126T025125713559Z",
+    "verification_check": 1,
+    "interpreter": "/home/attila/miniconda3/envs/old-base/bin/python",
+    "fresh_sha256": "fd466fc736289276964d38ea0bba2b16688d486a995c2771edf8c27c47c8530c",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_astrocyte_iMAT_binary_models_10.04.22.txt",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_astrocyte_iMAT_binary_models_10.04.22.txt",
+        "sha256": "a100e6ace66f331b02bab98acf65bc883aeb21c546cca5590afeab845f810e65",
+        "bytes": 86065950
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_astrocyte_metadata_10.04.22.xlsx",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_astrocyte_metadata_10.04.22.xlsx",
+        "sha256": "31f71229a8e8bffb48085a09bd9bd1c1312932be1675b6608eef67f92e51960c",
+        "bytes": 281118
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_exneuron_metadata_10.04.22.xlsx",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_exneuron_metadata_10.04.22.xlsx",
+        "sha256": "4a14c299d3ded6a1f2863f590dfbe2fbc9098405353cbc2570f95d4f9f19b5d7",
+        "bytes": 1318801
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_exneuron_iMAT_binary_models_10.04.22.txt",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_exneuron_iMAT_binary_models_10.04.22.txt",
+        "sha256": "444ca9eba75620521ac84351701b566642eed96bbadd7886704eb99ca30c92f3",
+        "bytes": 871389970
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_microglia_metadata_10.04.22.xlsx",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_microglia_metadata_10.04.22.xlsx",
+        "sha256": "edce549e4ce25c83732a67b10e332021c427440f1071385f3f1c2c502ad33050",
+        "bytes": 238014
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/tunahan/Mathys_SC_iMAT/SC_microglia_iMAT_binary_models_10.04.22.txt",
+        "source": "/home/attila/CTNS~/resources/tunahan/Mathys_SC_iMAT/SC_microglia_iMAT_binary_models_10.04.22.txt",
+        "sha256": "fb74fb5f2a693a4c82cc061b6fc9edaa5bf4e1a0ec0ec973316ecc273cf47807",
+        "bytes": 48215230
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "notebooks/2022-21-10-mathys-iMAT/named-figure/imat-std-within-across-subjects.pdf",
+        "sha256": "987a647cf1d3d7aad3f94f6d8255c49c546d446615f575ec99eaf27d4f5162b7"
+      },
+      {
+        "path": "notebooks/2022-21-10-mathys-iMAT/named-figure/imat-std-within-across-subjects.png",
+        "sha256": "a3ebcb8a7c3f9d9e2cb6a0bdd51213c8a04a599ed5914dd0bbf550004c782b5a"
+      }
+    ],
+    "differing_exports": 2,
+    "differing_inline": 1,
+    "promoted_sha256": "9828324fac328f7d12d6c3e94d99c7e5333f3d9d18ce3b26f8e778b850e63516"
+  },
+  {
+    "notebook": "2023-01-06-mixed-model-metab/2023-01-06-mixed-model-metab.ipynb",
+    "reference_run": "runs/2023-01-06-mixed-model-metab/20261126T025850006731Z",
+    "verification_check": 4,
+    "interpreter": "/home/attila/projects/CTNS/resources/ctns-reproduction-dependencies/backup-20261125/compat311/bin/python",
+    "fresh_sha256": "f4d7779e7a99417632cd665b1109c5a1d1f7fc8d47ca8310d8cb6f74eec34418",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_codebook_27_Oct_2022.csv",
+        "sha256": "bfaa574dc0180decb6c9b4179231e6420ac5ad14a311103ed63f955a56f983c6",
+        "bytes": 63029
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Classification-Sadhana-Bile_Acids.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Classification-Sadhana-Bile_Acids.csv",
+        "sha256": "4913797dfd426487c73a2c198d87cdbaccc70c4b6530ccfc0bbad239d387731e",
+        "bytes": 3616
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Classification-Sadhana-Free_Oxysterols.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Classification-Sadhana-Free_Oxysterols.csv",
+        "sha256": "da82a79c56fb5cbbdeacd59f098fad95216ae7492e21200500da6b189d6b5b14",
+        "bytes": 3104
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_blood_27_Oct_2022.csv",
+        "sha256": "3778e575fa3ed979168d7a66bdd02e83fbc97619dc2d17599c651ee9a80b833e",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_brain_27_Oct_2022.csv",
+        "sha256": "1ec8e1418102854516ce91cd81c7e2eb75421387e6065c156931d4bcd429bd37",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_blood_17_Nov_2022.csv",
+        "sha256": "b88bb8d8488450cb4f56b3fd914b9db227d7cfd67d17a6ec307e0a34ebc81794",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "source": "/home/attila/CTNS~/resources/rat-metabolites/Rat_old_brain_17_Nov_2022.csv",
+        "sha256": "0f59473e6c1e4bdc9791ebb9c04008dc0f8c076cddea0d92ef859e3e30bedc6f",
+        "evidence": "recorded shared helper input"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2023-01-06-mixed-model-metab/results_m5_log_subcls.csv",
+        "source": "/home/attila/CTNS~/results/2023-01-06-mixed-model-metab/results_m5_log_subcls.csv",
+        "sha256": "1bca44d89bfe2672a49af0d5062afaf858379393a53806b89f0ef9041eed4756",
+        "evidence": "declared batch input"
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2023-01-06-mixed-model-metab/results_m4_log.csv",
+        "sha256": "ea6d83cf9bd7a9b4cfddc923451d7f3954fb786959d77aa2153618bb6e8ec172"
+      },
+      {
+        "path": "results/2023-01-06-mixed-model-metab/results_m4_log_subcls.csv",
+        "sha256": "7a69275992b26a35a601f670e6730fd5915f796dbb476caee1fc4cbc9654ff9a"
+      },
+      {
+        "path": "results/2023-01-06-mixed-model-metab/results_m5_log.csv",
+        "sha256": "c47f985ce9f8abe3f411bbb64cf43ccfd19763340a3025436493bd182d90bb48"
+      },
+      {
+        "path": "results/2023-01-06-mixed-model-metab/results_m5_log_subcls.csv",
+        "sha256": "fbec7cec467a32ff54f581d83811f17051be6d45982534d5e97c69748f80c663"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-Age_effect-M4_log.pdf",
+        "sha256": "dfabd9ea10957aafcb01658c0d0aba0cbe2c99a1e213ffbf87f6d6300b104918"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-Age_effect-M4_log.png",
+        "sha256": "9c411de8ab19e29bbbfa72246d84d833066ef48c0f22811ef6d7fad24cc1a76e"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-Age_effect-M4_log_subcls.pdf",
+        "sha256": "b3728dd6a0e9903f3e697c9f4077e396ee2581ec92ead66588b0b2dc9017ebd1"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-Age_effect-M4_log_subcls.png",
+        "sha256": "294cb552482291d6db6e387acd064c797032d24fd846446d951c2eb72d2dfefc"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-M4_log.pdf",
+        "sha256": "91af1d2dee3272d7922bef67b20e0f6e085f61462fb25b6b8b80bc3853831105"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-M4_log.png",
+        "sha256": "3a0d86de25fde40d3994f8027dddf95956e67c774d7c9cdce644ae310316d996"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-M4_log_subcls.pdf",
+        "sha256": "432985b1b32cb2bb69e5d661a5f319b04176ddda3350c7a22f4cdfdd4f2e3fa9"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-M4_log_subcls.png",
+        "sha256": "524b388fbc8b0138f6babf5b2b686ad15badb7e7c9fc00ef32311710983fbd14"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-vs-that_in_young-M5_log.pdf",
+        "sha256": "737eed5a0927c62fca1f71bd6445d2547af7fc050fbcc4dd8151273fa0dd968a"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-vs-that_in_young-M5_log.png",
+        "sha256": "42f83129601ec1c5beacb09c45225f57fcec49c86080c1471f8ff3cf1e7de33a"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-vs-that_in_young-M5_log_subcls.pdf",
+        "sha256": "2f09726e0c684b14accdb9c725213229eb72e20a09e88559ce1be0264b3e60ab"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_aged-vs-that_in_young-M5_log_subcls.png",
+        "sha256": "9448fee40b67c1c3a12bba97c7102f92892ef43c6baf414a74279d6294677959"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_young-M4_log.pdf",
+        "sha256": "3988b5fa20c073b937cf55458ce02fa5d18f5790576471f7a763d18e7da881c0"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_young-M4_log.png",
+        "sha256": "26c5f13312000737763d7723c230027e997074d43f7604ce752d079c7e3acbc7"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_young-M4_log_subcls.pdf",
+        "sha256": "db397c9b56f38760b0d4ebe0051631cc2064e5cc4fbf410d1d12b6404da2a33b"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/estimates-LIscore_effect_in_young-M4_log_subcls.png",
+        "sha256": "5e2265d208d47bdad4862a137b4402d37a1865736ac8760a0587d44570d30310"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/residuals-QQ-plot-M4-M4_log_subcls.pdf",
+        "sha256": "e23f4d733e4dcee0efe521b3fa7d828b88af83276cb370ac9e8fe992254ddeff"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/residuals-QQ-plot-M4-M4_log_subcls.png",
+        "sha256": "bb3f3e512c1a618a557dfa76c857452d8969182069f56e82dcedb1ebfba42e66"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Acylcarnitines.pdf",
+        "sha256": "2bd21e60a58fc0f4dbae2abfadeb9e030a84318f62b22e2996838ff5604df6c4"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Acylcarnitines.png",
+        "sha256": "8e8b1fdcce65786598434fad7f2512aa2d37a95a09dce8551ab0bedcf68139da"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Amino_Acids_and_Biogenic_Amines.pdf",
+        "sha256": "a0f119325c0faacf0b49ed6cfa41eebacbbac3932112f354c7638cecdb8067f8"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Amino_Acids_and_Biogenic_Amines.png",
+        "sha256": "6dfd75492f9105b619483a4e23030f960d10264b86da2df6e0f755fe8565f899"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Bile_Acids_Primary.pdf",
+        "sha256": "72c3922f6f33cf2b0516b8f1ea22df56e41ae0bc226f8ccbef0d00b04ccc1f7f"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Bile_Acids_Primary.png",
+        "sha256": "9bc72a618dcf8e7757d35511cf3a1dd14d338810200d0fd5736b8e27b70b44c3"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Bile_Acids_Secondary.pdf",
+        "sha256": "0468894e5846f9da2e078cb25db5da317ee97202e82e8664b690392ff33c67d1"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Bile_Acids_Secondary.png",
+        "sha256": "fac33d13d72355c2ca3e60b652558ecde95f1b18dba333c4274369ad92573b65"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Ceramides.pdf",
+        "sha256": "479dc8e0225de8fe0b6d47e9cae2d4b96b5f67d9b2eb216daa76e37923be702e"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Ceramides.png",
+        "sha256": "77ca9db663574fb2f5c694b02bf96bcdc37c75466a233600e16f5996b2b4b602"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Fatty_Acids.pdf",
+        "sha256": "f9514615f51103c3a2203884862e0da0d00ae81fa252e8180c79665bf91ae1e8"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Fatty_Acids.png",
+        "sha256": "d0d5eb866081db7874e13dacab82f349bcaf4b0fb8846a12b97d64b980460b37"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Oxysterols_Enzymatic.pdf",
+        "sha256": "d82c601d5904af460d0e0ed4d237cdcd7f045f30fa68fbaaeedb2763708011b0"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Oxysterols_Enzymatic.png",
+        "sha256": "c0c83b9b08d660678c6124300573b6989e7a3cd8531176bd8797fdd22ec66936"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Oxysterols_Non_Enzymatic.pdf",
+        "sha256": "1f6ab684e9afe9272844d785324b1ecd8f079d840a963fbaddf87cfd0d72759f"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Free_Oxysterols_Non_Enzymatic.png",
+        "sha256": "f80b2a138b0a9345a3ef0584c3ef5784e94daabe3396dc0735503449bde9adba"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Hexoses.pdf",
+        "sha256": "ea8867e601319873cc8fe1604508052bf2b5cb45f4c9ab837e161bbbc52c4462"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Hexoses.png",
+        "sha256": "4a10cf4467e32031777111af7bd166d0bc74265ef44dd937a6bb0087a55073ab"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Lysophosphatidylcholines.pdf",
+        "sha256": "ae1148e7d53e22ab06a75ec75e8e18cc7ca7c3dd95e13328ca61645e5b2f4e6e"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Lysophosphatidylcholines.png",
+        "sha256": "8b2aaaa7f83686e80867e29ee8118fbac9be65c92032e13f2239688fe714daea"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylcholines.pdf",
+        "sha256": "333d557d5511948989f45e165ce9ad1fc43e58827235c0a14353d52f3a0f86a3"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylcholines.png",
+        "sha256": "9883058329e34e567ea756cf0dc5578aa2ee9dcbcf89e190912943dadb907311"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylethanolamines.pdf",
+        "sha256": "d93959a93e26c3a5a3db6e5af79e04a21a78e2ccc528372016e6da6811d734c7"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylethanolamines.png",
+        "sha256": "79066643588711a29f6d732fb53fab7afd101b86c070b570a860262bba0f7642"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylglycerols.pdf",
+        "sha256": "aa091985c92a770f7f972b8930aeea105861e9f5eb16c6e9702618edb6eb107c"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylglycerols.png",
+        "sha256": "f9d9a08f843e6149e3aeace720af0f6d0431a4f4d86968d5c04c71b83db930e4"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylserines.pdf",
+        "sha256": "41b937c0a30f53a6321101be9e7c0369a984366394aff38ae109723a6bc13346"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Phosphatidylserines.png",
+        "sha256": "2821ae909e5cdbb3521415959ccdceb43bda4496d488069e681613965a4e79fc"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Sphingomyelins.pdf",
+        "sha256": "f69d6a0791e3780a9afc819fe4a6dc431f729fb0b292fc2e075ec2d8f4f076cb"
+      },
+      {
+        "path": "notebooks/2023-01-06-mixed-model-metab/named-figure/transformed-QQ-Sphingomyelins.png",
+        "sha256": "4f8dd60d9ec5035753058f2dd0a8d00fa800bba821c177ea66823133a51f4417"
+      }
+    ],
+    "differing_exports": 32,
+    "differing_inline": 0,
+    "promoted_sha256": "fe989a8a3048f2883ec7cfa657312ef7a45eb9d2b768752494b593c5ef745ad9"
+  },
+  {
+    "notebook": "2024-03-04-cell-bayes-vs-frequentist/2024-03-04-cell-bayes-vs-frequentist.ipynb",
+    "reference_run": "runs/2024-03-04-cell-bayes-vs-frequentist/20261126T024134636669Z",
+    "verification_check": 1,
+    "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+    "fresh_sha256": "6be9fe310e9c9ffdf604afeee0ddc38778b81e1a469858a0809bd633de4fd147",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/results/2023-09-26-cell-bayes-assays/H102_posteriors.csv",
+        "source": "/home/attila/CTNS~/results/2023-09-26-cell-bayes-assays/H102_posteriors.csv",
+        "sha256": "502922d72722f4f2bef241fcf349d43601f7df5d53b6120810bc04df79df81af",
+        "bytes": 3684
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-02-14-cell-bayes/H102_posteriors.csv",
+        "source": "/home/attila/CTNS~/results/2024-02-14-cell-bayes/H102_posteriors.csv",
+        "sha256": "1bd7b2e01ae8b6ddf10c6d0b47bb6c49c0b0ca9225bf91ac848cfa704f1d8e51",
+        "bytes": 6507
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/raw-data-cleaned-by-tina-CO28151-draft1.xlsx",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/raw-data-cleaned-by-tina-CO28151-draft1.xlsx",
+        "sha256": "f4e15465db7cf88c18adf8549db3979363fe9bc871b7d6d009d72cc651ca1a55",
+        "bytes": 73652
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/ideal-effects.csv",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/ideal-effects.csv",
+        "sha256": "913553761aea2194d112cc0cda31dac6c1a6660cfb1069415d66ce8a23d06231",
+        "bytes": 3988
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/TI21_22_26_rawdata_sum-edited.xlsx",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/TI21_22_26_rawdata_sum-edited.xlsx",
+        "sha256": "55505a3953d6897373ff6c4bf680d2d4774a732ab886d83a1aaa0448d3a8d438",
+        "bytes": 51221
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2023-04-20-cell-based-assays/CO28151-results.csv",
+        "source": "/home/attila/CTNS~/results/2023-04-20-cell-based-assays/CO28151-results.csv",
+        "sha256": "fffdc3da5ff3f41f839b8ca71923869190d5be534f758970a122d98956abc81c",
+        "bytes": 50909
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/BF-vs-dunnettscore-spearman-no-batch-corr.pdf",
+        "sha256": "dfd515ada1071c234579d1a42b00b80df4b6b2c7df93299445b6db7e9638273d"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/BF-vs-dunnettscore-spearman-no-batch-corr.png",
+        "sha256": "30bbde7b6a95bc2f9f4202978ecf224759f21ba58f2cf883c993c182e438c09b"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/BF-vs-dunnettscore-spearman.pdf",
+        "sha256": "a189848084a86aa67f298a5f248d6cbf396463acdb46afd6ecbd30ad363c92a1"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/BF-vs-dunnettscore-spearman.png",
+        "sha256": "51cf3da4c9221ba955e4d694bdfa2de5889ee5afdcd35802c5ea76f65830eec2"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/TI-BF-vs-dunnettscore-spearman-no-batch-corr.pdf",
+        "sha256": "ee842e86b474bec7c7f571722eacb0f47205dacc3c53e021eb8c12a83b88ba30"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/TI-BF-vs-dunnettscore-spearman-no-batch-corr.png",
+        "sha256": "91f13c6ba59b11bffc08432af97861e41c9b745f3cf5737ad99abdf45118b249"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/TI-BF-vs-dunnettscore-spearman.pdf",
+        "sha256": "211dd1b3c5563048e48481adb25d7145fb4994d1b5c87b4765a48fc7ee7743dc"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/TI-BF-vs-dunnettscore-spearman.png",
+        "sha256": "d6880f535a7aa1856142d706ab6f2a57cbf6d80f61bbe0625082c72ded8b5e70"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/posterior-vs-dunnettscore-spearman-no-batch-corr.pdf",
+        "sha256": "70d243d4b2f652979cc05ac579d59a36850c5a44e7179dcbf44fd06d7a635fb7"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/posterior-vs-dunnettscore-spearman-no-batch-corr.png",
+        "sha256": "e4f8212987d8f07e02e4817efa88be32df95af6e574f5f46b8e3dfe989febb5b"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/posterior-vs-dunnettscore-spearman.pdf",
+        "sha256": "80befdeb1831cdeeb1f1c5abe07d8e1d07d10c819a3bb7ca7190020634afa90d"
+      },
+      {
+        "path": "notebooks/2024-03-04-cell-bayes-vs-frequentist/named-figure/posterior-vs-dunnettscore-spearman.png",
+        "sha256": "c8639a22c0936b29aa2415997a1e06ba014d44f1265923d828990752fe69dcd9"
+      }
+    ],
+    "differing_exports": 11,
+    "differing_inline": 9,
+    "promoted_sha256": "16aa66c99803991d6f32314b948eb186e02196bd809e9123364da39e0beed38f"
+  },
+  {
+    "notebook": "2024-04-29-cell-bayes/2024-04-29-cell-bayes.ipynb",
+    "reference_run": "runs/2024-04-29-cell-bayes/20261126T024148213335Z",
+    "verification_check": 2,
+    "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+    "fresh_sha256": "2c19329ddb687c9dc619cd9ea6ef9525c4d8c50f1169bd76f38dfa4ed8646f37",
+    "inputs": [
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/data-format-specification.xlsx",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/data-format-specification.xlsx",
+        "sha256": "57956a97222509fe92af389429a4c259178cd891d979175657dc436ca13325f0",
+        "bytes": 192292
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/data-format-specification_NIA_AB-CO25360-cleaned.xlsx",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/data-format-specification_NIA_AB-CO25360-cleaned.xlsx",
+        "sha256": "57a36117f5e59944ef3d855bbc1cf9f7320f5173767a81bbab2273a5468dd32d",
+        "bytes": 284353
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/test-items3a.csv",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/test-items3a.csv",
+        "sha256": "ce5bbaf27e9dfd35aba41016a2f6ecac109b4490673259bcb7596f4aeaa4e907",
+        "bytes": 965
+      },
+      {
+        "path": "/home/attila/projects/CTNS/resources/cell-based-assays/test-items3b.csv",
+        "source": "/home/attila/CTNS~/resources/cell-based-assays/test-items3b.csv",
+        "sha256": "b02865d8c1aedf1693b49a36a7ebe94b9644f1bcc1eade556ae5b2de3dc3ee3f",
+        "bytes": 955
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/fpaths.csv",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/fpaths.csv",
+        "sha256": "c3605a73991081204438f41875547cf64df6171347b181dd42bcfe1fe1daf9bf",
+        "bytes": 13943
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/H102_posteriors.csv",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/H102_posteriors.csv",
+        "sha256": "93dcd46603daf270a75cfd204b41614a1504793c72a9368e8436a1d3ae157e18",
+        "bytes": 11023
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-0.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-0.nc",
+        "sha256": "3b1c002c8245d58dc7a677e927ea13443fc736fc94c2a4c81500c6097c7b083a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-1.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-1.nc",
+        "sha256": "e2bec32bb1866aeb0545b7f79fdd7937c2dbb2dc84ed7e219e6f5361b24b5bc5",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-2.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-2.nc",
+        "sha256": "e798b005f0cceebf609c462e557e3a57438a850e8bade5b2d54c3c623e820a03",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-3.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-3.nc",
+        "sha256": "88eecd13cf78a6c6e6422eace00cf841d2aeb971dc1c330b6635689743c4eaa6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-4.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-4.nc",
+        "sha256": "87ff205ee260f5caa8737aff217ba99dfda9ec29eb00178506450cc924ba490d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-5.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-5.nc",
+        "sha256": "57eb57feea15eea2cf7bb5d07ff3690e115cf99a6b7a1f4e3d8488bd90f46281",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-6.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-6.nc",
+        "sha256": "28f5de398e5a40855c3a7ef7e56bf52ad5ad6ba1e1489022a2bf8c1f776002d3",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-7.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-7.nc",
+        "sha256": "74a59269466045f4b6bbe45a077a4066f583288afea1343f24690d7ac5b37fbc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-8.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-8.nc",
+        "sha256": "fc38d39bdf9a837675757abfe875bf326c69029e8419ff3c766e3eb43b26b3f1",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-9.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-9.nc",
+        "sha256": "cb2457eb510225444c17deb190368a30a86777c9f92b444a108fbdcad8038468",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-10.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-10.nc",
+        "sha256": "190274b911c92a508ca1f8cd547b06809aa9bf06e4fdaf9556fd54fa6b014050",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-11.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-11.nc",
+        "sha256": "a50e96c93c2672dd4d9cabf1a52b214feeb4e271001599f0f23f9acef415487f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-12.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-12.nc",
+        "sha256": "e82cf222d82f878da328cc603a7bbf6ff9a2bc574671ccd8ce0889e41347cfed",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-13.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-13.nc",
+        "sha256": "40c1088ba15eb32c8a5a6351ddad6d68b5123b15ba2a025da0c84b8e4d12f2bb",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-14.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-14.nc",
+        "sha256": "9faba0471d4abde24ed23b81b33c7d218359b3c77708d6d30c418d53aeb10152",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-15.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-15.nc",
+        "sha256": "3a985595e472569896279de2c0ebd5c0c9511fe25bd247d25fa504fd8212f945",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-16.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-16.nc",
+        "sha256": "e3d70823033bf49d683b8aae2e6b94f6c9a3052b1c9fc81dfe89eedcc4f8294e",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-17.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-17.nc",
+        "sha256": "7e274432627dfd29d183f498497a4a38f79e8f57d0a17ded1bd648aca4228f41",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-18.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-18.nc",
+        "sha256": "948961aea55f7f4f508b1fff06a769d37e8ce927a29245a567ce9dcbdd05add6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-19.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-19.nc",
+        "sha256": "e35147415529694d921108f0e1665e26feb8dfc8e678627c44a7fdc636f80675",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-20.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-20.nc",
+        "sha256": "f0baa7b55b073b6df4910bbd11cb2f1ffd744aede1e4203d4ca1303b7ae284ba",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-21.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-21.nc",
+        "sha256": "c9cf3242e6809502a7c92d909bf886c054c69311b4017b1ea11eafbc1ce671f2",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-22.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-22.nc",
+        "sha256": "4aefd2878f2347ffb55a3f801a643ff2c293b7b89602b601c6a5adfe23bf2ad6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-23.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-23.nc",
+        "sha256": "b6755bf73a2888ef43312dce9ec6d375159628d637daa95b7912f53c3bf55bd4",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-24.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-24.nc",
+        "sha256": "8b8654537963cff6f73c8e15df3a0d8baf26c0fbbde29df91513ed8e46f05392",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-25.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-25.nc",
+        "sha256": "3ac8a791a9c39ce927a1a166828079ad96ec8c14b57a2dd1ad36f9cd318b5437",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-26.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-26.nc",
+        "sha256": "bfee424e4b31188e314d277b007e05a7cfa2f8e5775e1f927145c2dc7792c2a0",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-27.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-27.nc",
+        "sha256": "5046f4619a14d062ff74ffdb27a9c3cca6ffacb9d130729236bb42f66881c786",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-28.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-28.nc",
+        "sha256": "eac35a8ed68583bf449c6d05a86121e7e6d95e8e57d25bf349ec2ac391891dfa",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-29.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-29.nc",
+        "sha256": "375437200051f951f57a912509110fc7049c0f4155d7ee69e126ff8ec6087551",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-30.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-30.nc",
+        "sha256": "342fc7e2f58d1862cff2ce733201e1b01c751d0d1077fb53a9c70bf8a9e1c321",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-31.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-31.nc",
+        "sha256": "34bfec53815edcec13b7c4df5528a42d742b59de4e4446a844b4a313287aadfc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-32.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-32.nc",
+        "sha256": "eaa1595c5f6570b237ff83704ec772659e38e52842e57bd3f914cd16fb9ee071",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-33.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-33.nc",
+        "sha256": "3cffe936f265bf50484a9b4d4e1c8f2967d569956b0a916c58174bacfdf15101",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-34.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-34.nc",
+        "sha256": "7673cc62f680e73462f6115ed83ceef6436bc0571f5be797dc1bbbd907a03598",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-35.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-35.nc",
+        "sha256": "956bb025adb65cd08b309ac958d3cd5a1ba63bd5189ab222cbe1e07a4346107a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-36.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-36.nc",
+        "sha256": "0f400510ff4f08ec65549670467e6ad69dbeee1a3c8adb3faf3bb98885068fe3",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-37.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-37.nc",
+        "sha256": "9ce24ce1d322e35134a8c505900a311262001241db716659438080ec112b3268",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-38.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-38.nc",
+        "sha256": "f04f392081e16a309972a1e1b301aa52f3f0e3b9ad0e971047c5205a01881b54",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-39.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-39.nc",
+        "sha256": "adfd4f5dfc702c34024c3d887a31906e02cf30569f8d161d694b49e46f35dffc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-40.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-40.nc",
+        "sha256": "de5b05f25e64f74784043bb9c977db4c432521865ee4e1716557e2cd84cc7889",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-41.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-41.nc",
+        "sha256": "dbc32df9d22edcebac13f30bc21dc46fba9e5e200e41d5d7b0ffdc2f819c8ba2",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-42.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-42.nc",
+        "sha256": "2cb652f379525ba492df726608a3306c5367095ebed59826d5748d88bf3c4faa",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-43.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-43.nc",
+        "sha256": "386205c5ac1ee8c90955700f3841bfb015e3db4703ed64329d639b1d0a0851bd",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-44.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-44.nc",
+        "sha256": "b41f652d768b1e3ffc230b754d7f7be6865548833e0219488c0c4a2f9d40d3f0",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-45.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-45.nc",
+        "sha256": "2aabc4f11e2e9923f385bcb93f54fa9e802498846d9fa593eeef6f294d7deb41",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-46.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-46.nc",
+        "sha256": "ba981fa9933d93321d33f7cfba469a52b015fee86a73b2aad7ffdd58a532c2ad",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-47.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-47.nc",
+        "sha256": "7a768672c952f4f95a080b2edffc82c695344e7ba1a947ccefb19aedeb5d37e0",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-48.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-48.nc",
+        "sha256": "ea9a6f8a458df7d340a5366c754c7ec57f7fad5ad8b31ff9894a91ccb0ba0940",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-49.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-49.nc",
+        "sha256": "85659b49a166e2c2b2859b4a97563020f0c33a25d338246b65905bb4adcf5941",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-50.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-50.nc",
+        "sha256": "c10de7d8ff8aa446668c6c67579a69dbdd750c7109b33cb6e9b6434b13b25628",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-51.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-51.nc",
+        "sha256": "d5d9c26d746341edaffeff4faf1c71f71fbde42f248679e32d3b0e586e9e8b23",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-52.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-52.nc",
+        "sha256": "5f8b20a0b4303360a47708ebcc92cd22fe77b7963892e1e8640c9ee1672591c6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-53.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-53.nc",
+        "sha256": "adfc0dfff7a09f9b993c68e4198f25d1675591c2847c588dae57a4071a039e92",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-54.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-54.nc",
+        "sha256": "2f885f1ad5005d1e00bf6032f58d3b4eac183a4ed4ff05c4b12dc385882aafba",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-55.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-55.nc",
+        "sha256": "bdf2610fd3ec4aad2f9db4e471b83c024a6cb6283bdd8f05a40047ad2c1ec9c6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-56.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-56.nc",
+        "sha256": "01871918af1b41f802746e046a3998942353023e6be4f94badfde2964822fd3c",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-57.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-57.nc",
+        "sha256": "67f4b198bdf2fb8db21b4cddff48819aa71a5777ca61762fb4c325fb433fc6b4",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-58.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-58.nc",
+        "sha256": "abf55f5fb60f65f25ab265507159d383261632a56d51eb3fbed4536d3a92a126",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-59.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-59.nc",
+        "sha256": "8c91abfab75d379170165e10ce624573dada11d3984b2450a451e31684b2f0f8",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-60.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-60.nc",
+        "sha256": "4397248d2520479e9500a484df36b36bdb97d4d23b3d35036f2edc39485fcd8d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-61.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-61.nc",
+        "sha256": "04aa78b5142887e25b04e816ef5ddf052c19ff62188d23d3f0cf6161f52e1d1a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-62.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-62.nc",
+        "sha256": "3f60d478f0ed5aeb4ec7b21e88ae4485711c40c4d45320f9da8ab9f14ab2af8a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-63.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-63.nc",
+        "sha256": "8c9173e5f3d7a7189d84778d4266619bcf8c25173631de9469d79ca8373a47de",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-64.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-64.nc",
+        "sha256": "e59f7498241c1f553d8c52afc635b66ea25db7a118b2ae5c35945ec15ce0a8ea",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-65.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-65.nc",
+        "sha256": "5e40c8d2257e298309c135571fb566aec9dd8782ba7f60eca6c94af0028ee967",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-66.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-66.nc",
+        "sha256": "850fc10a497e1472879f66f3e7bc5e8a85111916802bc1e8e0bb6ac931a2f496",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-67.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-67.nc",
+        "sha256": "bcdd05dd5e567d2d20f45a6d9711ed82f903df230c77816fd41997202e5bcaa5",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-68.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-68.nc",
+        "sha256": "bd137a79c16432bcc61c6e0816387348fea8280572f1e5b58ef4f0987e939c33",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-69.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-69.nc",
+        "sha256": "37085baa48a6521774d394b25f4b7981280a89f906dbf46e5175c4e2907f7dcf",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-70.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-70.nc",
+        "sha256": "b566887387d2077a228ed147677108c915d4f755fad6d3c8d46b919cb393e46e",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-71.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-71.nc",
+        "sha256": "428b7d938acd9f36894dc4acb8b0c37a040c70d427fd40f827c93b74d9acb6c3",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-72.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-72.nc",
+        "sha256": "7683ff7941d83b553078dd8d4c1c0e7b30a9060d1cf447374a2c389bd2f20c46",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-73.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-73.nc",
+        "sha256": "a319213c99e62e8abe9df73203d75a5abef56036966d5f6d37fc78dab30b09dc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-74.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-74.nc",
+        "sha256": "a4705b2fa5addf414d177f62d87daae284383aee228d8ff141009eba971ab254",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-75.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-75.nc",
+        "sha256": "a05d78a69b5c04aedc8c7b1dad1d68ccfb7a8d143e8ebe2193937f1c0d31f283",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-76.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-76.nc",
+        "sha256": "6507ad60970476ba61642de7a7fa0355804fb277cb3d6d8bf4e5b46dbba7fa2e",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-77.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-77.nc",
+        "sha256": "d3549ab9e8ade67b8d8efce603605fea0369b666f6bfeeef574434ac5740b7f1",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-78.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-78.nc",
+        "sha256": "88d82a9c1bd6e18107a5d9ebde3187e80d5fde4c3dca7d0e717b7af9d80ed611",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-79.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-79.nc",
+        "sha256": "3048d4b54da629dbb5734da15630bb8a078346b6a416263d95cffc1e5686dd78",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-80.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-80.nc",
+        "sha256": "0c70b66448ebf1f73a8300d72be4eddcb666532717e5fa478e2aa8edb2c28bcc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-81.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-81.nc",
+        "sha256": "e730cb0c1150c671d61576be71c35fca02825aadbdbe46b624692351a0c9cd81",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-82.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-82.nc",
+        "sha256": "72efd716a59c2b7e91ba3a91bd135cdfbdf2ae01913874c4800a1a19afc89d37",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-83.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-83.nc",
+        "sha256": "6020220c2a0ba35fb028d732696bfca924ba06b13cc04ecfd6f6a6d8c761318f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-84.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-84.nc",
+        "sha256": "ac6a8c0fb4ce035762687f2b2a5f06fae9f55b8c3317d81e86ffad95e3c920f1",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-85.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-85.nc",
+        "sha256": "ff0a313d93881832dc3b85a6d069f629b5863c306bc9eba65ea37d9a35f6446c",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-86.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-86.nc",
+        "sha256": "9667fc535a16dc9dd33305c2035ac212bcba96041579b79e48972892b8b5b57f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-87.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-87.nc",
+        "sha256": "7790dea5a564863eb18f92b6d842147fc1947664639c8c42531e9fa0e28fcd28",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-88.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-88.nc",
+        "sha256": "9566ce0a66aaaf61dde3d424206aeaea453f4257c6ed47aabec6e08b2d5e7782",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-89.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-89.nc",
+        "sha256": "5573106c44faf07691e822a1c70182cadf82d4b87f0596f106ad0d344a601cc2",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-90.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-90.nc",
+        "sha256": "f509fd8e6a5a0110a380a12790c54fd1b8fe564e85922fee71165e0c9c7c183a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-91.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-91.nc",
+        "sha256": "f5fb757ec17d3d3ddaaf00f9ae57fe40b44525746c69571c764dccd26b22f7b1",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-92.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-92.nc",
+        "sha256": "a21e9adb06e06eaa354681a354de5e911ecabb76292f105361168ba03fc4b76f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-93.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-93.nc",
+        "sha256": "8f6e9e929038f693769cd6e41b01cd90eef77c3e7c447cdf74d9d86a3df87dc2",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-94.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-94.nc",
+        "sha256": "506daa67e6db104c3aa4dda71f4dbc869956e69befdc18ad1908ae98e263fac6",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-95.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-95.nc",
+        "sha256": "22c500b841787a6814fc9c6b761b93346724efe6f47dda4c0014e686520254bc",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-96.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-96.nc",
+        "sha256": "51d46d55e513d4e3616ea605150260d6e493dc8037865c7213e6922d52bbe904",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-97.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-97.nc",
+        "sha256": "8d7913ff0628cf0787b15b8b454908c8dc4457986548471c877e14cd641196a5",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-98.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-98.nc",
+        "sha256": "ab5166e495d4f18389a9d63a82f7687236d4c27feb7790123b46d4919d6347cb",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-99.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-99.nc",
+        "sha256": "e8d5c65e50c071ec1becd18887ee7d1d8dc1f634da87e4ff6484387c20a394b0",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-100.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-100.nc",
+        "sha256": "b485b6321d171632e005a5b2abf48c8b7a2c98c72cb6cbf0b6325c667c46703f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-101.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-101.nc",
+        "sha256": "3e275cafaa6a3d38259ff3768e703b25139aeb4c5f6771ea469ed7f0fbb40d8f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-102.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-102.nc",
+        "sha256": "4ba64489074c1b0fac5b79426d1f61fc0edc27a2e67f21e4beef16a83b4b4f33",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-103.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-103.nc",
+        "sha256": "7994a5c5552dcd765b1a645028d7181a6ef3a4d81677eae7b0a0b0aab462adc7",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-104.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-104.nc",
+        "sha256": "83db54d246a20f6921fb61256caf6f2de642a7bb2dc8be030f249060e4bddae8",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-105.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-105.nc",
+        "sha256": "6d68c963eccba5d21b03d31c4e0084cd6b620c045aa648638dd56e5a49c37c7f",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-106.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-106.nc",
+        "sha256": "50a25e8f183cff6e754d730941bfe1ed66cc035414f81914ce87884fb0eb92d0",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-107.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-107.nc",
+        "sha256": "e5fa94ffd5cebe90de1c72a4f342e532b2742a83248da7281719077a49ede900",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-108.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-108.nc",
+        "sha256": "82e27fddea259a5e1906f6bac9d7d8f2ed3d2651c32db6005b4fa2dd1ae2dc8d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-109.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-109.nc",
+        "sha256": "60cd12dd099e885006a6a0dfe15eda99fc0a4475f03da0bf847ffeb4601fcbeb",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-110.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-110.nc",
+        "sha256": "c72610df97b2bfcd8dd16e0cbef4fcad30f81f729c8345e8052b317025520ad1",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-111.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-111.nc",
+        "sha256": "aae52d336eac420115f84bc1569dbe2263b5aae7ca386a2e74dc32af4d4254ba",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-112.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-112.nc",
+        "sha256": "3009b86be799bef165802e4ae3dc1b056121a8453e3f3c19e54aa1ab19b7eaf3",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-113.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-113.nc",
+        "sha256": "678d840fdf152dafe8f4b66f5798d745c83a6a89c22367d3225a99e122002cb7",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-114.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-114.nc",
+        "sha256": "0f16d6b1ea5008986b797ecbde23e689d51797972b2218fee7892378b1ccb2d8",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-115.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-115.nc",
+        "sha256": "6aac0ece34dedc98871de15fd62770b2ec07f729e4eab0010c387c72cbf7f27d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-116.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-116.nc",
+        "sha256": "bb358e07d6b0c1efcfbd60803effb4584de366feccd6e796fe0c496483b4d323",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-117.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-117.nc",
+        "sha256": "c8098498826fad30fd1f491e8b307f34a6a87d9e863c36f43dfbf031e8485219",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-118.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-118.nc",
+        "sha256": "3f5d1bec4686e662181097e73041434193585b0a9027d2393d8b1a025c91aa9a",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-119.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-119.nc",
+        "sha256": "f559a92f2be8579b0ae8c8a17b4a343727d125ba527c7bff8c912f96db41b5ed",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-120.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-120.nc",
+        "sha256": "43680d3ffb861aec1a24f248f95c9d1993200aea189691f4a223930dd5a0932d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-121.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-121.nc",
+        "sha256": "4c4b3202b9490070b11f5c458354fe219baa520616f815ac89936cc3854012f4",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-122.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-122.nc",
+        "sha256": "4c3efbad7eb5d741dcd5998452c422d71c764ae09c057f26e79f3980017dcc96",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-123.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-123.nc",
+        "sha256": "2a3a5bdc23f81577f7da79cbc75cac75236c84276b9553a2ebc54b2e5133738e",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-124.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-124.nc",
+        "sha256": "d9ab445d4f6ebf771064ab6b9e7f459dd1527ffedc56c7778c2d0aaa21d8b1aa",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-125.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-125.nc",
+        "sha256": "36904bc0438b03dfd16fad6f6de9fc22b3d33ba046f6fc2f58a8566043060dec",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-126.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-126.nc",
+        "sha256": "b2c0119bb9a0a5cbf14aedce600304f759624c29b810f7286d8e5d53d347d0e8",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-127.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-127.nc",
+        "sha256": "c84201082d57d1a1d547a4d4e0d7dd1989369bbac7dbbdca44d49b069b542e15",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-128.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-128.nc",
+        "sha256": "a9a815c51428d51ec029647a4c43bed017fbaab0d01c251924cd2b1d88ae3f42",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-129.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-129.nc",
+        "sha256": "d178e07b4167ff20a86f0b9caeae4dabe4adbb5f089ddbbe1e1fffd0e854166d",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-130.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-130.nc",
+        "sha256": "cfc6be9142b116576aab2c6a78848857bbd65a40d5322cb993fa71823b780f4c",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-131.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-131.nc",
+        "sha256": "883fc0b54a622c00c0a3c1c5339073d900cfba23b5525cad22ee0bc21ac27be8",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-132.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-132.nc",
+        "sha256": "db9c12a696f3b017b8f56e1f219131b6c414d98c06a1a84321a3bc0c6f091dec",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-133.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-133.nc",
+        "sha256": "15c16b0db5388806cc66000a2f63e79ae2c708b3eb0a945d1570056df7bf02fa",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-134.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-134.nc",
+        "sha256": "50de8d1b1d6f5627888bdb1194713d378e9e50ad3ebeca6566162ceb5500e926",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-135.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-135.nc",
+        "sha256": "b47a84c9a0a0d6a5557943025b1f9bf2383afb23ef2e98737c72f955edf3dea9",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-136.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-136.nc",
+        "sha256": "fab10483bd0b230b58ca07801fd1f87af5c658c09ea043b7ec0646b1264bbd45",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-137.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-137.nc",
+        "sha256": "9f51295f869b885d696f7adb86ccd4ad7f33691c6854678f20409f16fe92fb99",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-138.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-138.nc",
+        "sha256": "a13c4cb553574dd17f063cf8efcf0e1a50082aeef91514e597a8dca2be03eb43",
+        "evidence": "archived fit index"
+      },
+      {
+        "path": "/home/attila/projects/CTNS/results/2024-04-29-cell-bayes/idatas/idata-139.nc",
+        "source": "/home/attila/CTNS~/results/2024-04-29-cell-bayes/idatas/idata-139.nc",
+        "sha256": "becf07b8f0711dd94847b6363c01917681a97ff438f959771b9e06f05d4cb6ea",
+        "evidence": "archived fit index"
+      }
+    ],
+    "versioned_inputs": [],
+    "helper_hashes": {
+      "/home/attila/projects/CTNS/notebooks/src/ratmetab.py": "3a51bd348152673bc6d9f7ea6e74d88f4d92a7ad7109bee9b44cd82dfde8399a",
+      "/home/attila/projects/CTNS/notebooks/src/mcmc_cache.py": "11ddb73ea4bb6b309841e5ea97b9e84cab2bd06cc2b3961b39b630d88fac644d",
+      "/home/attila/projects/CTNS/notebooks/src/mwm.py": "95efa9cfb9c766d1d9dd04cf3e3f0c0004428f5b3aa587f5048cfbe15021021a",
+      "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "5b1de448a867fd0b49f3b68072af1d554927fd5e98dc2ad2dad6a0e3388dbdc8",
+      "/home/attila/projects/CTNS/notebooks/src/gem_tools.py": "ed71ca12d9fcce6f05944133370d7eb4e53e5a6f4a79bc3dea0ec11e8127a2d3",
+      "/home/attila/projects/CTNS/notebooks/src/rediscovery_rate.py": "56e1085255221d584dce72fc588229831721b02302cd3b7477752cc786a78f9d",
+      "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "f087d3c8b7e5ccfede89052101779ccce658fd528a85337fc31edf0c2d070fbd",
+      "/home/attila/projects/CTNS/notebooks/src/proximity.py": "77503b037aaf183af5286fe27fb0da550f04b43a034af0882f0fcd9674e12f26",
+      "/home/attila/projects/CTNS/notebooks/src/nfl.py": "1179bf41554055322d7ed392d662dc4782bb60d91255c30115f547037d0b46b1",
+      "/home/attila/src/attila_utils.py": "1fca88c0c2c11368d0af3082a4fed336b1eecda417cb5b95ea32fc83f97c4857"
+    },
+    "exports": [
+      {
+        "path": "results/2024-04-29-cell-bayes/BF10.csv",
+        "sha256": "eee34ee544a1959d7c1992f9517d9938cd4b5fe913035e3d7903a848252db721"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-clearance-BV2-cells_A\u03b242-Ly.pdf",
+        "sha256": "bfe1af4953884acee9ebc011bbf1e545d1893ac1badeb665407cb4da33abf86a"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-clearance-BV2-cells_A\u03b242-Ly.png",
+        "sha256": "5f0ded7056dd15e7d6ad1cbfc2a3e2a51fe4e2b818d2cb9f876ce5f3fa632463"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-clearance-BV2-cells_A\u03b242-SN.pdf",
+        "sha256": "93b6a5135b82aaafd6802c0d72992da48f11224e992ad13c4b8f48cb83bd5d68"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-clearance-BV2-cells_A\u03b242-SN.png",
+        "sha256": "7ad64e81844ad4f5e1fbb10594b4b93726a13a55357c689ab0e167093d07a587"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b238.pdf",
+        "sha256": "0cbd6dccc75389708f2433011746d087946a838c946d8114891822bda213b5e3"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b238.png",
+        "sha256": "fdb63b949973246d332e5564ef65d75470934a9d234b25efc5d834b3df86f396"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b240.pdf",
+        "sha256": "ac93a6ba6d73cddd4407bdce1baf0c584e1882e6f252764a703bd7e1566cf36f"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b240.png",
+        "sha256": "3ffa1c5c9245a10436f786a8f65da9c3021886f72abd29d05cd50d7144a4f41d"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b242.pdf",
+        "sha256": "4335b39e2e0ce093968e8556fcb458d0625ac08ff6befc82e1b14ba77b34d51e"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/HCQ-TUDCA_A\u03b2-release-H4-cells_A\u03b242.png",
+        "sha256": "b25d825179a42062f2c11eb057b999e675e9689e9f71c0b6722bfd138b579977"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/ess.pdf",
+        "sha256": "ad87d1175294e7bc51beb80d0a3b945e14c0159cae910c8cc007295afc0cd08e"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/ess.png",
+        "sha256": "c29bba095872815ad16d116af7883f589742bb6a97751693b2e55d8400a204f4"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-clearance-BV2-cells-A\u03b242-Ly-no-curves.pdf",
+        "sha256": "4c15dbf27174696d67eba83cc92dfcb61f9e1c52b216b56c3acee94619ccd679"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-clearance-BV2-cells-A\u03b242-Ly-no-curves.png",
+        "sha256": "9c1bca198879a8bec459929ff785d5c0f0fde634a9b49ca90f4a4460038191db"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-clearance-BV2-cells-A\u03b242-SN-no-curves.pdf",
+        "sha256": "bf6c133c8b233caa9817dfe9e6e9505b37843bf53b09aa57c447c9063b3a06c5"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-clearance-BV2-cells-A\u03b242-SN-no-curves.png",
+        "sha256": "e10e06164b9dc2dbfda10980822c6a77645f03fbd3dbdbc75d99b86c2fcfebf1"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b238-no-curves.pdf",
+        "sha256": "2f3e7b76f1b1c0fea2cb534c1040614d30bd7323882e082618cfa4459a03c6f1"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b238-no-curves.png",
+        "sha256": "df3d3cd9b33d12765e64aa6a1c9a7ee27bffaf948c6072c6c9bda1a795303c8e"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b240-no-curves.pdf",
+        "sha256": "3b49a9472327aea9d32830cf515dbf8d84959eece69715dcf02c11001ff44a09"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b240-no-curves.png",
+        "sha256": "2cc18cbd59d9ba3aa4da8124b71c75d7bec95bd428c71bd00b5054397a13da70"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b242-no-curves.pdf",
+        "sha256": "56e6833ff1cdc1d5e90a2374e86e6be34e468a9012befb331a0ecb7bff605882"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/fitted-curves-A\u03b2-release-H4-cells-A\u03b242-no-curves.png",
+        "sha256": "5a26cf51e163bcffbbacf0f127c8579856be18da4c4a35f9faddf51b215f70fd"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/mcse.pdf",
+        "sha256": "dae6ef75fdc69aef9f706a59c228a9807cdec5e50c0e80c14244c1f08cc8b1db"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/mcse.png",
+        "sha256": "c7a57e3025d2ed22c6b3bcea7a320e5d8efd89926f71e1e5487eefafb566698c"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/rhat.pdf",
+        "sha256": "062f1b74fec5f8d4fca4b91c549b1bd125b70cebcac00d26b7ae4ec3ab077f34"
+      },
+      {
+        "path": "notebooks/2024-04-29-cell-bayes/named-figure/rhat.png",
+        "sha256": "3c837646c5b4ef3edf1ef6e1602568744e0bb518452c5f361de67b9827d7e090"
+      }
+    ],
+    "differing_exports": 10,
+    "differing_inline": 5,
+    "promoted_sha256": "a4b700c27e09d0ecadb3cba7ce6227b7ce1aaa1322802054891f0f0b9d7644d2"
+  }
+]

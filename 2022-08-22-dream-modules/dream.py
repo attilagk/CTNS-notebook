@@ -8,7 +8,7 @@ def module_memberships(module, enrichment, genes):
     module_members = set(enrichment.loc[module, 'Genes'])
     n = len(module_members) # module size
     M = len(genes) # number of genes in the genome
-    memberships = genes.loc[module_members.intersection(genes.index), gsets]
+    memberships = genes.loc[genes.index.isin(module_members), gsets]
     def helper(gset):
         is_part_of_gset = memberships[gset] == 1
         l = memberships.index[is_part_of_gset].to_list()
