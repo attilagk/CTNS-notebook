@@ -74,3 +74,16 @@ __pycache__/
 # Local recovered output versions and displaced files from canonical installation
 /*/recovered-results/
 /recovery-audit/promotions/20261125-displaced-local-files/
+
+# Canonical artifacts for the four reviewed Bayesian historical replays.
+!/2023-09-13-cell-based-assays-bayes/named-figure/*.pdf
+!/2023-09-13-cell-based-assays-bayes/named-figure/*.png
+!/2023-09-26-cell-bayes-assays/named-figure/*.pdf
+!/2023-09-26-cell-bayes-assays/named-figure/*.png
+!/2024-04-21-cell-bayes/named-figure/*.pdf
+!/2024-04-21-cell-bayes/named-figure/*.png
+!/2024-04-09-qps-results-summary/named-figure/*.pdf
+!/2024-04-09-qps-results-summary/named-figure/*.png
+# Keep two pre-existing, unlisted local graph previews ignored.
+/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-2.png
+/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-4.png

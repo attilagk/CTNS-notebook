@@ -1,0 +1,4197 @@
+[
+  {
+    "notebook": "2023-09-13-cell-based-assays-bayes",
+    "run": "20261126T025655895943Z",
+    "inputs": [
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_TNF.txt",
+        "sha256": "218c35665bf99d1a455175944bb850a0bd8e74381638ad9e0fcce16a51d465f0",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI1_pHrodo-number-4h.txt",
+        "sha256": "6976da8eb89d9961661ddd77ed9a89c1230c5d7f014021e9bdf6d3ee73fc2e4d",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI26_pHrodo-number-4h.txt",
+        "sha256": "447c027623c44a01f1a4a4157dbb7df7ea7c233b0b880856a9b5dee123c7b01e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-1b.txt",
+        "sha256": "94eca6c0532a8a31f3891800ea09be71d79ec1b40b3667f1c58417f7a7c1e20e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI21_pHrodo-number-4h.txt",
+        "sha256": "41e4a06c2b8e5c939c60fc4c331c63c8c8d0724c6032edc5f3b0382087bf2eed",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI1_supernatant.txt",
+        "sha256": "9203fc99929cf1bf68972a8b409b9b79c775f5cc4812a8845ec47ae8ed7d4ece",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI21_supernatant.txt",
+        "sha256": "84bd97e1ed6d01d831b12c45f20f33acb1ea4939ad3f46136629717f82306a8e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI26_supernatant.txt",
+        "sha256": "77b8d93a44e1595981c1a27bcd397ce9dc5c4534f6dd4e55d661871269a28444",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI1_IL-1b.txt",
+        "sha256": "c8ae5512b265defb89fc830299d5f5ae339e6c4cd44dad79d2d6075c09f32143",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-1b.txt",
+        "sha256": "cb9ae84566c52a630c48ed5c97f0f7f7dc834368b8ef8653147ed53f9dae7799",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI1_IL-6.txt",
+        "sha256": "36f4b31f06a96436254e2f087e6f961ad89020c8e0c3699e7d1c43bdbdb32356",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-6.txt",
+        "sha256": "76d1674027f9f33089222130b96beecb33374d70997fb7fd7a533d84c20bf2fa",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-6.txt",
+        "sha256": "c61b343a31bba951d1be10384b13de42b5c7ef1683d02eb8447b9f2678203d7f",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI1_IL-8.txt",
+        "sha256": "bb604b718ee760e7750304b2bcfa754b2f3817b3f76e1e61edf25803ce158ea4",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-8.txt",
+        "sha256": "71d591bd7273e5e4cac11b12214948c208b9d0a4b187f89e33c81e018ad9e5c1",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-8.txt",
+        "sha256": "28901647982fecd7e3bb15d041628b3b79d9d6df0ff8632c217827520b0a95c6",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI1_MTT.txt",
+        "sha256": "2234b4ff3e40d496630f307f5c7280f68585448336ccfb22401b91466d33c8b1",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_MTT.txt",
+        "sha256": "a00d873f113d7116d6791bf6c465ed42c33f53d23e1d6b9735755213a0af9ad9",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_MTT.txt",
+        "sha256": "6d339f75e42ff54bce737626a3d9f4217fe2e0fa2a0b82391d29922335786477",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI1_TNF.txt",
+        "sha256": "0266bb5d9ff13b69535e3e17bb10010c844c7597e3a73c1cb073a32df32a6a15",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_TNF.txt",
+        "sha256": "893b99fdd34d4982f2557b8809071b64aef6dd92adb4e265a82115f9d6c97007",
+        "installed": false
+      }
+    ],
+    "exports": [
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/experiments.csv",
+        "sha256": "6892a68455c58675e199e70429c31f4ff921e2531511a8e4bead205289d94540",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "identical bytes"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1-barchart.pdf",
+        "sha256": "eb295aae14f0a09ec72eb04bf0edc518e2eb5564aeb84ba3d71662bcc8f29992",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1-barchart.png",
+        "sha256": "dee56da3b5a4ec2ef520a5c8b0f71fc964918f12c0714b635f91f386589c4fe8",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1-heatmap.pdf",
+        "sha256": "bf93adf07d28dec8a5707976efcfeff234280975e45ebbc9b4ea864ef2828267",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1-heatmap.png",
+        "sha256": "db4c75b5d6948765657fe553595e738d84d241fc82bb33233acc122f79e53f22",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1_test-barchart.pdf",
+        "sha256": "efe8af9f73cdf8fafe55e22fbfa92104f15543674b795069c71c6818650971ae",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/P_H1_test-barchart.png",
+        "sha256": "91f2bde55bcc06b5366db71d75df60c18c42c1a5d175ef24de9789a5fd3d295b",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-TI26-TNF.pdf",
+        "sha256": "2f12efa8b3e46e8bb284669c5ef8f4c7d0487cdfc50fbab39193b81ef25481e8",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-TI26-TNF.png",
+        "sha256": "c3abfe22ef1990758c8fb0d4d2a700390d1c39bf07186a7d790bcfa753f219d4",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-IL-1b.pdf",
+        "sha256": "ffc9bde79acf68862985ebe87327ebfc664cbb35bf83aec34c3b73fb5e7aab57",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-IL-1b.png",
+        "sha256": "848325f5ac3fa81e8e34f441593ae290074b06c34be775e36a1e3ce13dd7f68e",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-MTT.pdf",
+        "sha256": "e609ac34053bf8bfa8f07a7454363aa804ac66147492a08b1b13d8017a7bf737",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-MTT.png",
+        "sha256": "11247b73df5e5a6e5f16839df116a628e9e23defd0b35d4c89ae0204ff06db8d",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-TNF.pdf",
+        "sha256": "08e972dab7d0da69ba656f218318b689c04d5ce8c7a740fba9a3e0589c311430",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI21-TNF.png",
+        "sha256": "7187fc236fc3ecd34a244e32da4bd11ae0dde0ddc4a1233116e0f7e6705f6662",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI26-MTT.pdf",
+        "sha256": "95373887017c31cf37e8af388fa838edfe3234277e8a653094622fa4fcaa3609",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/data-posterior-curve-TI26-MTT.png",
+        "sha256": "f40f7268150ed9dccb1e947ec6dd25cf6f52495fa990ec99ffc01bb66502f17e",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/forest-plot-sigmoid-4.pdf",
+        "sha256": "c4237cc1a676f6b645ac9876373089c4824a8adb6a85a1372c4421346f33249d",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/forest-plot-sigmoid-4.png",
+        "sha256": "a230eab2314e46c86749e19d56dc14d0f8821ba1e50a4e69d4d8f3d632243bbe",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/linear-1",
+        "sha256": "c4e17b79124c3c405bf7120f9aaa1e2c39c358b0168d1782ba3180641dba60ab",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "binary or text differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/mcmc-trace-sigmoid-2.pdf",
+        "sha256": "6a8fcff5d163af5103d5d79ccdfae6f34a45fb8e2d3848535a7f0058215bba00",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/mcmc-trace-sigmoid-2.png",
+        "sha256": "e8b6c017e3dbbbdc9e6b4dece00165a0a62da6abceb6cbc09f1dccb151a6599e",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/mcmc-trace-sigmoid-4.pdf",
+        "sha256": "26296564ced1643b087641f04561ef8057c803d7938c7f55b4fb97940cfe2aa1",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/mcmc-trace-sigmoid-4.png",
+        "sha256": "6d11bae14116f4ced295fe15b03e903ad689e9e381ed9c369ac14e008eacd797",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/model-comparison.pdf",
+        "sha256": "871418fefde927d8f440f3a8b2acd512dadd74f747536d6eeb97d0815f46e5fb",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/model-comparison.png",
+        "sha256": "ee7fc7cbf49708ad00aa84101b43ba1d67337d171cc89a85a8f7942ee95758b1",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior-curves-P-H1-sigmoid-2-vs-sigmoid-4.pdf",
+        "sha256": "51b529f6cbf59c2cd402fe22f49152157fe6650716a241b54f3c3f2b6ba95c36",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior-curves-P-H1-sigmoid-2-vs-sigmoid-4.png",
+        "sha256": "66c5154a5f40974afeb7a7921135815857e4e6166368d87dde989099752667a3",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior-predictive-sigmoid.pdf",
+        "sha256": "d3cb4d2f8c99012bc6601ccde225dba19400a12b9d70b762b79155dd5ad395f9",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior-predictive-sigmoid.png",
+        "sha256": "0911be5b5298e723da0ff2088d5510cd070921b19597329e0701de54c01bb7ca",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior_PH1_vs_spearman_rank.pdf",
+        "sha256": "51b8809b4604927fb9816138fd73c62640324725962711ff59e58569b4ba77c7",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/posterior_PH1_vs_spearman_rank.png",
+        "sha256": "a8b6eae70bb103c1e1688d433043ba0ae3b61b9fab8f80a4b17e34a0890dbd7b",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-linear-1-zoom.pdf",
+        "sha256": "8912fb885b9e446deb71e27575d0171e4369e625160b6c2a479b621de42209bf",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-linear-1-zoom.png",
+        "sha256": "7fa6c20b1742101b18a438a339b40bbd0b2e7629236ea234415aea95a95362af",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-linear-1.pdf",
+        "sha256": "394bc8770925d394046e0102652429c3174fcc8f14bd92efabb560dfc7d8ed02",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-linear-1.png",
+        "sha256": "8c875509a690c2b1a9bc7a076b88e2326106c60db8e51a82cebfdcff9874f381",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-1.pdf",
+        "sha256": "50d8a441e8f2760aaa8424ea3fef5d67ca2b07e5489ed0a26c6bff3943d25356",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-1.png",
+        "sha256": "c459a5760202157e29d2c78f8b6d21f61dde6bec1b5b2c4e5737dea6d045987f",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-2.pdf",
+        "sha256": "f56bad2cb03ad7e1583aa7a70811847d3fd55f20f838f74cac7c866398be9d58",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-2.png",
+        "sha256": "ba10b4185847406e057a2307112d9274bc3204ba2bcbd56130ca476b6ce810ed",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-3.pdf",
+        "sha256": "b9eb6691f8c85a54e14038ab2eba65932e314f20e134c34fd746820877d4cac5",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-3.png",
+        "sha256": "b66740b1c6631268fcb59a58d0e14c1f4f777807691eb209f86f9c386f7eefa0",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-4.pdf",
+        "sha256": "eb96c80bfd191061d8fbde51e8d2669829fe4b63add2787e941f5cfccb545d79",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-curves-sigmoid-4.png",
+        "sha256": "0a7c64cefc82e37d15c0b94a7f30e0195929bb132c435ddbb91998494919ada8",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-density-sigmoid-2.pdf",
+        "sha256": "174ab1f0f555f08766cc782538e00c14a67f3fc87c63a36035f62ce92b8854b8",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-density-sigmoid-2.png",
+        "sha256": "9034f7615aa7c9609bb3e0dbd2c25187f61b7af86f84c0d6e5a28b349666eedd",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-density-sigmoid-4.pdf",
+        "sha256": "558c645846a5044b396dce1ba8593430b353dee1000cbc44baf2c577443a10d3",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/prior-posterior-density-sigmoid-4.png",
+        "sha256": "6cfcc48064afbca82b26a5df2f5664ad056a9fbc14afe24b2072c49bb674455e",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-2-draw_y0_y1.pdf",
+        "sha256": "23f2b95fbcec7165590118a37d6b7277a5fbe5be21c2e6e9daf170fbd5b51f0b",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-2-draw_y0_y1.png",
+        "sha256": "c81c48b1ad812746a9cf512d815d163e9bb5012ee86f95e3aad053c77d839d7a",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-2.gv",
+        "sha256": "2f1ed39c0d8fe6d2db572714df006b609c34c88e9bfc02adec82567e793f04c9",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "binary or text differs"
+      },
+      {
+        "path": "notebooks/2023-09-13-cell-based-assays-bayes/named-figure/sigmoid-4.gv",
+        "sha256": "18bc5e2d21a111ad7be563116ee94ec7c72ee545f4d9a24b069a21a1d5a83c1a",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "binary or text differs"
+      }
+    ],
+    "fresh_fit_files": [
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-001.nc",
+        "sha256": "949531f2f8319c972ecb7a34b0f2714200c94b92ec0a54823a7d287a975259d6"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-002.nc",
+        "sha256": "2348b0ee786da1e05937ed78b7ef67314879f5d1af22853020053b9a8fd2fd35"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-003.nc",
+        "sha256": "b2a61a3d5821a8c0ce9c170c7658ca0071d2fb488081f2528402f405f11a10c5"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-004.nc",
+        "sha256": "3b0b0b92d5951614d2bf04ad8ae3c507a3830b17351c23d3ae3d1d2df048ad67"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-005.nc",
+        "sha256": "696ba855a6d447de075b96b136010679299c4f44cd1d4234da50afd9da458350"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-006.nc",
+        "sha256": "545c55890a9e3fc124cc5a41bfc28eb57f7fb5b055289c4490b21f9978a5795b"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-007.nc",
+        "sha256": "2bb92609f5179645db12a7768604de82c67c0264afdf72c8dd664b7975fe4915"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-008.nc",
+        "sha256": "3f56bada303c8af02834aaba49bd4f0d46988dbc9a18bfb4661f9f4e4e2d970f"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-009.nc",
+        "sha256": "fa2326e53f1852a99a12b188e3b331a4c40634596908b9cb40a4282026e68eba"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-010.nc",
+        "sha256": "1a35f40e2ece9357d22b9e079dd036db8a02d31c327143b8eb2f2cd3302bba33"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-011.nc",
+        "sha256": "2264a185d2d066baddbc87a92f2c609805af8f8cf14f9a164380f08834b7881b"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-012.nc",
+        "sha256": "bc8e44601c07f614cad379eaf46b66a303e84281958c98a46908b8a1d37a40f1"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-013.nc",
+        "sha256": "f2af2369e47f5e76e30a564232ec5b1f09653336d4e2de7b8de46ac2b7af1639"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-014.nc",
+        "sha256": "6f2eb1886f9e178ec50952ad188f4d51d09ee1a73ad151ec33431ff2691248db"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-015.nc",
+        "sha256": "5691740c2ab85d2840f1a4d4a79b6d6753de9c6a231c9ef89bfc3903632f8d18"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-016.nc",
+        "sha256": "9ae89b3b53447c1caa1bf7d4b0b35146c23e53e5cff2c3404afd01d70a657b3e"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-017.nc",
+        "sha256": "3211771eb20231ecc1ffb496514101b17d5ed70eed082d8d507c96606840b524"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-018.nc",
+        "sha256": "55aa411f9feed2de283a18a5ba026bf592ebe779c05d440e173a94d33b484501"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-019.nc",
+        "sha256": "413a249e8d273c7be9a94bb4d0404ae3639b62c1084ae847b889b038642984c8"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-020.nc",
+        "sha256": "cda04e82dc1df41723d146045eec73ce8a644e88889b11d190ea39ccb8d11a18"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-021.nc",
+        "sha256": "143e9302773efc1c552025b7491d59d4ae430303aded29343f34943294147331"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-022.nc",
+        "sha256": "99b32c6c6aa22722abfbc87653bf98745e386d9c1eef7e47b8135f2aa8bd3f0c"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-023.nc",
+        "sha256": "7fc781619c9b57959c33af152ef2332b49e68ff6a049efdd603e8e88484797b9"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-024.nc",
+        "sha256": "2d0a3459121698173334b6b811ab4e25f12b0a1ef207901429fac54ea7ef1b77"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-025.nc",
+        "sha256": "5fac1bae5ffc1a0789529047beba3366fe07c1c19750f79c701e4a7182fcda32"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-026.nc",
+        "sha256": "8bf2c7f052f4394cdeaa80059ffc422a5a339b7cc771e130f068a8f8d7802d11"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-027.nc",
+        "sha256": "e6eae1b348ce77f05ce8605bb3a340dfa3dff09a9bdb7bed04937ceb29a948a8"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-028.nc",
+        "sha256": "960eb4aca537e2725028a2386bc53ef388c4c48d1a8c9fdac1860c235c030ad0"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-029.nc",
+        "sha256": "be54cb9963b094b5c1bdbd4999a5e6ac7acaffd2ceaaa916bd1b3f620fead595"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-030.nc",
+        "sha256": "ad8e714a1113435b8d4af040675eb734b6231c2326ffd34768f79f899052f38e"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-031.nc",
+        "sha256": "b44c4f5104e58775e19d4d60cb3c73857c943d8a7254a6cb244e8a824e33e7b4"
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/reviewed-run-fits/fit-032.nc",
+        "sha256": "6bacbb246f3a704a55550e6b988926c291b3320a61df14e35b0cbaa2a393f697"
+      }
+    ],
+    "executed_sha256": "78f6b8d52a03c9101b98b44fa1a2c6fb3fa47f0125055838554130ff6160bc15",
+    "manifest_sha256": "e02e2e91593e915341ea7566eb871e27892cb5d12611c67f0272d716ca2a7473",
+    "promoted_sha256": "924b43bd2c1a33f412dbd5a759ad8ccf3e744fd7973d07affa4882cce977a271",
+    "connection_cells_cleared": [
+      "b53b821f",
+      "0be30890"
+    ],
+    "review_warning": "Reviewed historical replay. This notebook samples new posterior fits when run. The reviewed reproduction had divergent draws in 25 of 32 fits, with up to 335 divergences in a fit. Interpret the posterior summaries with that sampling warning.",
+    "canonical_fresh_run": {
+      "run_directory": "recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206/2023-09-13-cell-based-assays-bayes",
+      "execution": "completed",
+      "started_utc": "2026-12-07T02:29:24.399264+00:00",
+      "elapsed_seconds": 207.8,
+      "environment": "bayes (per the reproduction manifest; target-artifacts.md has no exact section for this notebook)",
+      "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+      "package_versions": {
+        "python": "3.12.13",
+        "pymc": "5.16.1",
+        "pytensor": "2.23.0",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.12.0",
+        "arviz": "0.17.1",
+        "matplotlib": "3.9.2",
+        "seaborn": "0.13.2",
+        "nbclient": "0.11.0"
+      },
+      "compatibility": "Installed bayes environment packages.",
+      "source_sha256": "924b43bd2c1a33f412dbd5a759ad8ccf3e744fd7973d07affa4882cce977a271",
+      "source_matches_promoted_notebook": true,
+      "helper_sha256": {
+        "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "845cc184b5dcfd0c157bccb215951b10fd08019af89fd2346f96542c52e991d2",
+        "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "c1a05830e6fdbb8dcc8a921c3e11303aac2e0af1942d72ade68907e560c557d9"
+      },
+      "input_hashes": {
+        "checked": 21,
+        "mismatches": []
+      },
+      "comparisons": {
+        "inline": {
+          "count": 99,
+          "differences": 14,
+          "verdict_counts": {
+            "table values match": 6,
+            "identical display": 60,
+            "display differs": 3,
+            "identical pixels": 19,
+            "visual differences": 9,
+            "table values differ": 2
+          }
+        },
+        "exports": {
+          "count": 52,
+          "differences": 17,
+          "verdict_counts": {
+            "identical bytes": 18,
+            "identical rendered PDF": 17,
+            "binary or text differs": 3,
+            "PDF render differs": 7,
+            "visual differences": 7
+          },
+          "not_regenerated": []
+        }
+      },
+      "fresh_fits": {
+        "directory": "recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206/2023-09-13-cell-based-assays-bayes/fresh-fits",
+        "file_count": 32,
+        "total_bytes": 67047337,
+        "divergent_fit_count": 25,
+        "total_divergences": 813,
+        "max_divergences_in_one_fit": 335,
+        "fit_files": [
+          {
+            "file": "fit-001.nc",
+            "sha256": "da39e46f0dbd95b00484ef372fd2262d490d818ad8b989335a68944bf442b4ad",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "β_0",
+              "β_1",
+              "σ",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-002.nc",
+            "sha256": "bb93d668d2a961b9d89eb893aaa784902432c92c5e84d3f0a7f5eea2e1ae946f",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-003.nc",
+            "sha256": "cdcd4a5d685e14eb5b9d5f01087e167c9e2c3bdafb5a969cefe0efaca2aaed9a",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 17,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-004.nc",
+            "sha256": "0cd3c30de3693e65588a9e625f66659ab0de7fa394a315fb115243d68d8481cb",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "α",
+              "β",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-005.nc",
+            "sha256": "2300ae6322dbbea0c1b74a654b25bd484d2db2750181f11d7e34ab192f07af1a",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 1,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "α",
+              "β",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-006.nc",
+            "sha256": "53674c1a54d25044e9acd23c1b9c3704969455cb54d595dbb52fb9de25c83c16",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 4,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-007.nc",
+            "sha256": "eda3908f5249c80bc5a980193a50bd75e16aef4b482bb39708f368a22428e8f6",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 2,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-008.nc",
+            "sha256": "dcbcab19e228721b1f5a792f586a8d8c7cc07dea5412b0da75dff00094061ccd",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 88,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-009.nc",
+            "sha256": "a48c399c79b657c97e4ebdbe53f623dcf5add232436cf8eff56b85b13fadbcae",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "α",
+              "β",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-010.nc",
+            "sha256": "ddb7e614b628415353f4d74b0bda15ba78ac57d82bd3eed7d2257ffc3b2352db",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 4,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "α",
+              "β",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-011.nc",
+            "sha256": "ae90955f8c0fb22e388465e29346e4e5e75c5923bf23f72389be70b0e46b30fe",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 1,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "α",
+              "β",
+              "y_1",
+              "μ"
+            ]
+          },
+          {
+            "file": "fit-012.nc",
+            "sha256": "8e6e426f03e58b259259dd86b788a9c63f26c72ad76c58a42c0ad9377e586d09",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 4,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-013.nc",
+            "sha256": "50d52639d088eff8c0cc30a5bec89f14973a1a4c8c8ae069c5fdd46af173bad9",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-014.nc",
+            "sha256": "630c4ce4872ed717b7a3ed680213ae7c7003556740ba7efd71bdfac6bd68488d",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 2,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-015.nc",
+            "sha256": "9d5a15896307a5e2a043eac68aad253c3c3a2b3274482e4acc2f3be21d78f3ba",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 1,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-016.nc",
+            "sha256": "55610a1f915bc43b6d9d46fcdcd7fdd4397672a90d083b84df7e663d22edaae2",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 2,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-017.nc",
+            "sha256": "004b9ced3c705ee9640f8f386a4355437cfd227a4b865d7621ea45a0ec1e9616",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 8,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-018.nc",
+            "sha256": "cfefbd5337ea76329abd0196dfd2495b4e0c0a67f0186ec7e248654574748686",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-019.nc",
+            "sha256": "604728f6867d6705c414c8630e2758e89d33bd238d2dafd57ac47e522e448878",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 4,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-020.nc",
+            "sha256": "f009a74df9a1c5e6440cb61a332f55342aa8f8749a02afe158542784561d2638",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 88,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-021.nc",
+            "sha256": "37ec06479b4a66504735eb2bd91c5938682db3285e6a8b424f5ec589a006fce8",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 0,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-022.nc",
+            "sha256": "0ad517dd6e76671346f8527e3f8f98ec24d7375844c7135eb8de064ef1c9e675",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 37,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-023.nc",
+            "sha256": "b43c7b459b8dd8047bef77b7577195caa4b9e9336f0f3e284f18365593ba237b",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 56,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-024.nc",
+            "sha256": "6f777c9198e6420040e17e2dbfdd64bf2c76447f86c400348a40d78d7703e2cb",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 5,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-025.nc",
+            "sha256": "37b47e98e3a734b9e3c473aedfd5c73f19fe0a8bb5e2ff7a0fa323c1d4a415ea",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 2,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-026.nc",
+            "sha256": "a9fe5ca028c9889246a6283e6ae335a67de97e74fd2ec459f894a585b6f0c188",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 62,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-027.nc",
+            "sha256": "c8fcce92f63904f66e1232f889b39909ef780c7acad55214a3f14950b1cdf9a3",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 335,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-028.nc",
+            "sha256": "fe79da07778dc667d119a8eafa42f48e2fbdba8ff3003684fcd2078af090f281",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 1,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-029.nc",
+            "sha256": "92bf46285faa3406ba5cdfd28d3787d004486021b92dc6a51d98391b9933e40a",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 53,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-030.nc",
+            "sha256": "e452028511ba45d984616c2d36d35cd24954f33daed3901c781652cc5439bdc5",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 3,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-031.nc",
+            "sha256": "7194b7da2f04a8ff3eddf6b1fe1960b8072464728f9334ec46034340c3cb5eb6",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 16,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          },
+          {
+            "file": "fit-032.nc",
+            "sha256": "e001bed345de11af3ad391f410dd0c13725ba96da0bf831e5dd9f85536e5d416",
+            "chains": 4,
+            "draws": 1000,
+            "divergences": 17,
+            "random_seed": [
+              1947,
+              1949,
+              1976,
+              2021
+            ],
+            "variables": [
+              "EC_50",
+              "y_0",
+              "FC_y",
+              "k",
+              "σ",
+              "y_1",
+              "μ",
+              "σ_y"
+            ]
+          }
+        ],
+        "committed": false
+      },
+      "comparison_note": "Inline posterior summaries and sampled-curve/diagnostic figures differ because this is a fresh stochastic replay. All 52 declared exports were regenerated. The known sampling warning remains: 25 of 32 fits diverged (813 divergences total; maximum 335 in one fit)."
+    }
+  },
+  {
+    "notebook": "2023-09-26-cell-bayes-assays",
+    "run": "20261126T030841702291Z",
+    "inputs": [
+      {
+        "path": "resources/cell-based-assays/TI21_22_26_rawdata_sum-edited.xlsx",
+        "sha256": "55505a3953d6897373ff6c4bf680d2d4774a732ab886d83a1aaa0448d3a8d438",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/TI21_22_26_rawdata_sum-controls.csv",
+        "sha256": "345679c68b8fe04eea22d2f9c830b1dd7dce51f39927c2b8b189a2c78006917c",
+        "installed": true
+      },
+      {
+        "path": "results/2023-09-13-cell-based-assays-bayes/experiments.csv",
+        "sha256": "6892a68455c58675e199e70429c31f4ff921e2531511a8e4bead205289d94540",
+        "installed": false
+      },
+      {
+        "path": "results/2023-09-26-cell-bayes-assays/idatadf/fpaths.csv",
+        "sha256": "1ce613db6ac8fe4b4520dc0378ab0eb4e6dc50cf424f44c545798c3b9f06a259",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/ideal-effects.csv",
+        "sha256": "913553761aea2194d112cc0cda31dac6c1a6660cfb1069415d66ce8a23d06231",
+        "installed": false
+      },
+      {
+        "path": "results/2023-09-26-cell-bayes-assays/H102_posteriors.csv",
+        "sha256": "502922d72722f4f2bef241fcf349d43601f7df5d53b6120810bc04df79df81af",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI21_pHrodo-number-4h.txt",
+        "sha256": "41e4a06c2b8e5c939c60fc4c331c63c8c8d0724c6032edc5f3b0382087bf2eed",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI26_pHrodo-number-4h.txt",
+        "sha256": "447c027623c44a01f1a4a4157dbb7df7ea7c233b0b880856a9b5dee123c7b01e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI21_supernatant.txt",
+        "sha256": "84bd97e1ed6d01d831b12c45f20f33acb1ea4939ad3f46136629717f82306a8e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-29/TI26_supernatant.txt",
+        "sha256": "77b8d93a44e1595981c1a27bcd397ce9dc5c4534f6dd4e55d661871269a28444",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-1b.txt",
+        "sha256": "cb9ae84566c52a630c48ed5c97f0f7f7dc834368b8ef8653147ed53f9dae7799",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-1b.txt",
+        "sha256": "94eca6c0532a8a31f3891800ea09be71d79ec1b40b3667f1c58417f7a7c1e20e",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-6.txt",
+        "sha256": "76d1674027f9f33089222130b96beecb33374d70997fb7fd7a533d84c20bf2fa",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-6.txt",
+        "sha256": "c61b343a31bba951d1be10384b13de42b5c7ef1683d02eb8447b9f2678203d7f",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_IL-8.txt",
+        "sha256": "71d591bd7273e5e4cac11b12214948c208b9d0a4b187f89e33c81e018ad9e5c1",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_IL-8.txt",
+        "sha256": "28901647982fecd7e3bb15d041628b3b79d9d6df0ff8632c217827520b0a95c6",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_MTT.txt",
+        "sha256": "a00d873f113d7116d6791bf6c465ed42c33f53d23e1d6b9735755213a0af9ad9",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_MTT.txt",
+        "sha256": "6d339f75e42ff54bce737626a3d9f4217fe2e0fa2a0b82391d29922335786477",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI21_TNF.txt",
+        "sha256": "893b99fdd34d4982f2557b8809071b64aef6dd92adb4e265a82115f9d6c97007",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/Tina-email-2023-08-31/TI26_TNF.txt",
+        "sha256": "218c35665bf99d1a455175944bb850a0bd8e74381638ad9e0fcce16a51d465f0",
+        "installed": false
+      },
+      {
+        "path": "results/2022-09-21-cell-based-assays/results-protect-pretty.csv",
+        "sha256": "52f5e79fe5d026e120d06e74197c0c8155453417896839efd77629ea02e0eed4",
+        "installed": true
+      }
+    ],
+    "exports": [
+      {
+        "path": "results/2023-09-26-cell-bayes-assays/data.nc",
+        "sha256": "d33813bd801ebd2ba94471c4dffd64e755d6e451400aa818ae413efdc364b3c1",
+        "installed": false,
+        "replaced_backup": null,
+        "verdict": "identical bytes"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/dunnett-bayes-comparison.tsv",
+        "sha256": "96a2a61d52043e00f55719ddc50562626530ccd6afefe4dc8adb48283b91e9f9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "no backup counterpart"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H1-prob-posterior-vs-prior.pdf",
+        "sha256": "a764ab6b2efb4f4c203ef3fb336503f87aea34ed0c7bf6b059642e37a9bb62d6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H1-prob-posterior-vs-prior.png",
+        "sha256": "4bcdbb2a4d6dd3b1518d5cabcd0ad54f6ecceb3733296584a5beb427ddcf75fc",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors-anonym_drugs.pdf",
+        "sha256": "cb3b244e8efa10fedf890f92725b6bb1541be664b30b7ee6a32dbac2d2750b92",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors-anonym_drugs.png",
+        "sha256": "cc0ce972ec69c48856aee4c454705d0400ac29f4b3d1fbb9273d089f86b91195",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors.pdf",
+        "sha256": "12cd369c65a25e660212c4e3b0064ce8535e165f528f8ecd7588779053c96171",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors.png",
+        "sha256": "ad75ca3b44fb8f6c6483d5a87964accec98a67c4e080eebfe7a56e4d1873bd36",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors2.pdf",
+        "sha256": "38d6a681af3fcb643224bb4d2c3b84c6310fa86639071afc4deb27824eeff0c3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H10-bayes-factors2.png",
+        "sha256": "a053ad65e19ea9b9c1e9ac6f31d147fc620c964cc4e55d9f30e4bb2c4180b5d0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart-e2l_textbox-avg.pdf",
+        "sha256": "841c9796a05e3693530bcfbc7106ce36dacb51761644c58f5361dcd6cf9357ff",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart-e2l_textbox-avg.png",
+        "sha256": "c9fc653ec46b4fca3d10e78e44819c48287c8a2eae9b8984abf4c6a9aee7fcf9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart-e2l_textbox.pdf",
+        "sha256": "75fa787841e4c84a98302a5fcb3489ea0f278b253b9ba0a49ebc412847d57608",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart-e2l_textbox.png",
+        "sha256": "0d854f0ae7efc3260bf1b7b4cb440f13937af8ac3d2551d72da7b58d7ce2cbf5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart.pdf",
+        "sha256": "6a12023c65aeac47ab6da052decf1d04886f86a3d915d8439b37cdac3967ee91",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-barchart.png",
+        "sha256": "684b2ea7aa729c8c739525b0336f8b3870e93802c30b5f1ea5e2c6c9089425ed",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-exper-mean-barchart-avg.pdf",
+        "sha256": "feda335db02a988a1da2bdaa28fefdb4b873eba8f5dbd886fdca1b58e7c9e711",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-exper-mean-barchart-avg.png",
+        "sha256": "8e53fbb4ff8d86aa8e2105bc9c4ba18fbd52b588e8b6e0aaed444813cb626d93",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-exper-mean-barchart.pdf",
+        "sha256": "f9486e6505172b57919425d50e9d185864c8b7f4a3fd71b0b6d439e4c9e16c40",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/H102_posteriors-exper-mean-barchart.png",
+        "sha256": "4b6f457f890bea9e4a6580eb8e7762e277ac4eea593b66ff905c068e1cc8b5be",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ38.pdf",
+        "sha256": "9758a8f5507e95fd51a3bf48985284ce0bba396aec4fdf92bca4118562836780",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ38.png",
+        "sha256": "c9a1559a0894e0deb2682e75307ebd3f73805678902d3643d8d555ac2db95662",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ40.pdf",
+        "sha256": "68bdd8c2e6419f1bfd81b4914d44fc14b89c6ea801b2cbcacbf76175d692b620",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ40.png",
+        "sha256": "8b5a328c8ee05bd750a5d9b843e7e5f2df413d9de4e058f2cb6ac140d3bc17e5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42-Ly.pdf",
+        "sha256": "9f547844fbd5da98284f4bd87003b0bc1242ec126285dca5ccabf039894d4dbe",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42-Ly.png",
+        "sha256": "30addab33739c7a64f130595f7b37f90230f7e5ef396af0752bfa13de0b2994b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42-SN.pdf",
+        "sha256": "b93644aff4400cda3320391a265d7361453076b4522636a6c3b602f1f15d624d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42-SN.png",
+        "sha256": "31b6547c5a8e59f9f52d6bfe658755ac5e64017d063accf32cfb35e4dfbaeff3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42.pdf",
+        "sha256": "09b3be6bd07dd33d22a4681e9bb0a99eae9c0df47888a72e7a2a60181e67543e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Aβ42.png",
+        "sha256": "984615fd7577490d3acb23aa12b974a4a201f91442d6ca851a821727967d10e9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IFN-γ.pdf",
+        "sha256": "779134556f18ce2bf162342acf441f0ad7f3514d7de9c9b3cd6e1c595b1f8210",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IFN-γ.png",
+        "sha256": "2adeb8dd68b4450cdc1b5a66e5d426473463a02fc456d784e4d61c89dcc324bf",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-10.pdf",
+        "sha256": "ee114c4a9bc01b9342eb519e05955bca71f82b31ba6abe197f197cc841c0e31f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-10.png",
+        "sha256": "29eeb9cece85df4c9157cc5780c9106511de427495ca2452b30059d3f1d12019",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-12p70.pdf",
+        "sha256": "3f939706379d78650f333ddf45306e4814a81708a7cc1ad338d00520055b6a71",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-12p70.png",
+        "sha256": "e2eea2bc60520ea29cefa09744d038afa7224b75d9e9b62f99a8256ebe2874a0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-1β.pdf",
+        "sha256": "c83578a3d3234a247eed555a4c9a6ef05b91977361af2850cac1e0bed45cd098",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-1β.png",
+        "sha256": "da5fd882e51e91573156808684aea8d1fe35932b45b122ae65c6d315b7b4b6ca",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-2.pdf",
+        "sha256": "a8d1928136cf80e1fc578446b372c085079d97b494f22f721dcb069e4b33b0d2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-2.png",
+        "sha256": "830870fed3913edeb90f21a993b6523651b37bb59da62bff92c1f9eb79819cd6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-4.pdf",
+        "sha256": "abab6f6d54049f71b39de81dae8c9862b4c53690c8a2dc3abbb823a03208c31a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-4.png",
+        "sha256": "9c422c55d53a5211a766e529d0563de9badfb0950da6c627938e6453ccb03747",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-5.pdf",
+        "sha256": "de178dd8a2366d24183fc2409c873f69115289691ea30056e458937d3c617ac0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-5.png",
+        "sha256": "61ebd8485ff5f0f8bdb6a00b46c2686b120fbb8ee792a73e42c15de4ebbd1ade",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-6.pdf",
+        "sha256": "979f2497289c745b84dd1d5cf4bb3096fde364a2de4ebab336a6ce06c0cb06db",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_IL-6.png",
+        "sha256": "e79ac9ef8f63ceeea02812f4a7dab7226af5372a0ac9f75b3abcd503f06fbfe7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_KC-GRO.pdf",
+        "sha256": "a6718a5018b62707892cb8838e358d6ff9e0ea1f75bea8e76a64e955235390ee",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_KC-GRO.png",
+        "sha256": "46ec412ece6ab6e54c47dce0050e8634c6080ec00a1dfba02919db04e50bf985",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_LDH.pdf",
+        "sha256": "6c1ee615d2654dc221b95f5882fcda95b329e47d7bffe17eae807b6ecd9d6dcc",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_LDH.png",
+        "sha256": "91760aedf71f941a4b5f0d414bcb4ed2964a5ef071e92fb75dd71a1a30929032",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_MTT.pdf",
+        "sha256": "36619697b373fba832076ecbfaf5c7a93b97305de463b2641ccd449752e867d4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_MTT.png",
+        "sha256": "f9b07051fe5866815368d94388aaec391e21adda779483904cf199a5a57ccf85",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Neurogenesis.pdf",
+        "sha256": "4d87749761ebd7990c31f0830b77f830298f239e93536f909d8f0a616129f8fc",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Neurogenesis.png",
+        "sha256": "e8d6760a8a48972d7884edf160fd1028438a3b099cbdbb54ee9a21c1e3684045",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Number-of-branch-points.pdf",
+        "sha256": "e9e1bde92d2ac6a6efc4031d29ef41d82fa7486b58b60cfb1aba8d0c5a987654",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Number-of-branch-points.png",
+        "sha256": "cb0de23aa4346d37f21ab7069add705277ad66445567d1b7594dcb090c41861b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_PI.pdf",
+        "sha256": "3bef2bd35c745ff64d070ac36deeae58d469120921979cbcf674b8f3b5a6d31a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_PI.png",
+        "sha256": "5e1d633ab5d9131e35e681244909dfbe56f2081d818a0eec8604c805b0a3594c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_TNF-α.pdf",
+        "sha256": "ce361d6d948459f3ac9a0dfd6548eea82f5600ff94aa58cf46c6141ef54dc47b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_TNF-α.png",
+        "sha256": "6a8b1b38894c11c4f3aa4f637d29dd999d250b6726a78eccf2bb3fd7e82a8817",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Tau [pg-µg prot].pdf",
+        "sha256": "aeb6fa213712c4d96c090298a74d2345170b5f9e82db81adeab9f907f88f08a4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Tau [pg-µg prot].png",
+        "sha256": "7d42221ef4d979cfe63a6aeab8d8e28d96fec189fecac80d93667bb2ee885385",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Viability-[%-VC].pdf",
+        "sha256": "9375ee8f6a17c994fdc8214b757d1ef1452d9dd0daeda55c98bd1d61d78173aa",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_Viability-[%-VC].png",
+        "sha256": "029cc6b42c5b5b4dccb9e191484a71559dd9fbd763f402e9f65514381a941bca",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_YOPRO.pdf",
+        "sha256": "127dfc594b37c240ee1d67b1ba8c5b453956a1b0da684bca88d9963861c2b456",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_YOPRO.png",
+        "sha256": "da7b3ca61e4d8108cdd5bac3f1fbe6935a7f5c735f375e0480a65d4bf2a7009b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_average-neurite-length.pdf",
+        "sha256": "e212ae84470ab6db57d8ad748b8eeedb0d8af0ea86e5fb99de608b0b05ba9a52",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_average-neurite-length.png",
+        "sha256": "2efdfb395bac6408f2440291c56a4fa292ac0d1852462cfe58b0db95dccb9711",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_pTau (T231).pdf",
+        "sha256": "8e984d942dbbccd84fdbfca0cc1b4f4b4f37199aad599fb3fa0ee76bda3372a9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_pTau (T231).png",
+        "sha256": "1f3e5e8c0257372cafbbbf94e53a1677dca11881e00d3ad97a9e103ecf1f8e4e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_ratio.pdf",
+        "sha256": "7b0ff4a4152b5236658b47680ddd71ae7460c1c379ac7f2a7aadbdb6123217d6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_ratio.png",
+        "sha256": "d142433a4b21cfe46a17bf641cf441f03fe2fac5af49707e36dcbbafee84ae4d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_total-neurite-length.pdf",
+        "sha256": "6eeeff390654318795b080fe8b7efec2cfddbd35cbb4c9549a6b630af3f2f3f0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/data_plot_total-neurite-length.png",
+        "sha256": "e843426fea7b57889d142890e4b39b4dd4a3b5459d4f29ec83a91bb83f0b7de2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H0-Bayes-true.pdf",
+        "sha256": "61e5587ae879545c920a1725a49670a377c00ed054b61927d86ea1b64b098260",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H0-Bayes-true.png",
+        "sha256": "6dec32706fa0ae310e21d94b5346ce5209a38b150e2ccd0bdef7241f2e329472",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H0-Dunnett-true.pdf",
+        "sha256": "03aa531b73b38952be53e041d94343cb3f4a6b84ddb28c2f4aa3a87dc1b0ed00",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H0-Dunnett-true.png",
+        "sha256": "fe71d4d9b16d29789f7cb141a448e26e37bb200b5c360afe5a40a3f48ee8aad0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H1-Bayes-true.pdf",
+        "sha256": "e66fe431bec4968a9e699efc96b0ab235e4f3d6ee13b2fd739514569eb7c3807",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H1-Bayes-true.png",
+        "sha256": "6263a92f8de7172ce1894cfae4ba40bf84fac20cd950e1d268f7befa4b7e68b7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H1-Dunnett-true.pdf",
+        "sha256": "f8ae12a0c42b8abc48b1a53ecda4af4b1ad6b31f7aab8d086d9eda98e779672a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H1-Dunnett-true.png",
+        "sha256": "970b29845ab62a35558f0b2b97859eb9353f0b5001d50ba85fa3156b21be6481",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H2-Bayes-true.pdf",
+        "sha256": "8f61a53f282a98d939fe13268c4ec8ea46a5271b19dad2f3342213d44b503cb7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H2-Bayes-true.png",
+        "sha256": "78509028f859dc67d72c3c329d22d0ab9460ac8419658c535ac810cceb626dae",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H2-Dunnett-true.pdf",
+        "sha256": "863380ec0927899fb585f3217123cfdae0ddcb96b727ed1911dd7da577f2c2e9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-curves-H2-Dunnett-true.png",
+        "sha256": "039f132605937de9edb5902d2bd207acee6c40b50804120b4a9e88384024ae72",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H0.pdf",
+        "sha256": "b8b4659992da306080096da2d290efe5eaaf0a1c44f1870fffac84dfa7a1041b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H0.png",
+        "sha256": "49a6b78806cdae95b81286e655a9de37250521dc1a48d8c8e2f1ef9cb0b1f120",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H1.pdf",
+        "sha256": "1ee5f0d3387dbb5f9d968957b65f73c7ebf917b01a30432eea0fdbc2585a768b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H1.png",
+        "sha256": "d2e22fcb003f77d6656cb6224ea84b06ea22f006e044d7f2e924887fd3b604b1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H2.pdf",
+        "sha256": "80914ff0fee036b18e05ae2f4b2255157adc68728e8b0449ed16bfa15ccf5ef1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color-H2.png",
+        "sha256": "ebe27702fa2dd5129153f2c835d8221ef3a3f81dccdcecf070c53c2ca28c7960",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color.pdf",
+        "sha256": "d1c915651b0d930588722468ab2c61b641556804188b94a2db2a3a29ab12207f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered-color.png",
+        "sha256": "e32bd27ae64f4414d613583ed462f18dd385f9eadaa44b381b345a13f4ccb693",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered.pdf",
+        "sha256": "d5cb70b9b83c9f94c6f84f3168950690faefd12a0982f58763168e3bce85512a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter-numbered.png",
+        "sha256": "b637feeeaac32d1f074b1c6a7d625e2c88efc1e9aff0193f4368a6eab4fe0da9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter.pdf",
+        "sha256": "c0b3b52c277d989e68f89de8bd1a028951e5ced4164968e958985bc28c1d57ff",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/dunnett-bayes-scatter.png",
+        "sha256": "0f5df79e09318038f2a48aa4fbede600361a458842f72bb4f9ad6f27d7acbc68",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/mcmc-autocorr-sigmoid-2.pdf",
+        "sha256": "9a554060f0bf8fc23551cf436bc4919894e9e29b6194bd8b07babb7f40f18d3b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/mcmc-autocorr-sigmoid-2.png",
+        "sha256": "9fb39627d5df5cf29f1493cfbee655be52a3f6e377b1b283e1d54f7668e2d5fd",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/mcmc-trace-sigmoid-2.pdf",
+        "sha256": "bfa8f9ff772458232b77431db0c3c514b61163da3edb052994a79bde28b128a2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/mcmc-trace-sigmoid-2.png",
+        "sha256": "1168971d390c5abde15334167aabfe3379be84e01e8638aeed42122a3989b28b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(BV2-cells)-Aβ42-Ly.pdf",
+        "sha256": "4dc958fe068d5274aada8eae716f128325a9bde4985ea16c98146c35efef1330",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(BV2-cells)-Aβ42-Ly.png",
+        "sha256": "7a820d548399630e1635ba89895dcea6bea01649b68a4a797a944cf5ec79f959",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(BV2-cells)-Aβ42-SN.pdf",
+        "sha256": "cf287b9836d3463d3caa750ead7e59fc63cffe31d204fd8ac904a66c9e00e324",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(BV2-cells)-Aβ42-SN.png",
+        "sha256": "3db5c711a1b2539e11acfc1863aaef23650dcbc8593bdf2f614ad96fb5392696",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(iPSC)-pHrodo-4h.pdf",
+        "sha256": "a1a42ca7969806637dcc8fb62d45d7545ad5486aa5b6aa6469f137fe209d175f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(iPSC)-pHrodo-4h.png",
+        "sha256": "90739b15e1d23d3e8193cf7e79b1094e23bdc065335842342a4a30c703aa047f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(iPSC)-supernatant.pdf",
+        "sha256": "165fc9db36b9fdb8cf125d206273d4c18ee9424e67d75372bd86f49bc300061a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-clearance-(iPSC)-supernatant.png",
+        "sha256": "da39d91ce695226375037216c48b770724c5233b63cfdb6979ffbea8d5997a95",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ38.pdf",
+        "sha256": "72c088de415ecaaf544737dfd6c495b81c3eebfb2d46a0923f8d526d76d640db",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ38.png",
+        "sha256": "10ca513347cb33933e1f96e75a7a044bdbaf02196d8d9f32b3d1687a8aef6f74",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ40.pdf",
+        "sha256": "777c773c857e8acfb1a6fa20d13f1dd533e7f471b28e32a63c530a451e46f135",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ40.png",
+        "sha256": "e5f7c7c3be36958d8d733ea0e57b8e0ea07785659d38d3722a6958c104b94f25",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ42.pdf",
+        "sha256": "291e41932625d40164192aa5deb96f80228367b31d707a32656f75e592bb649d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-release-(H4-cells)-Aβ42.png",
+        "sha256": "805fc5ab573ae229147c508639a37d4436be82a37e50ff4881120e2c0bc38e0c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-toxicity-(primary-neurons)-MTT.pdf",
+        "sha256": "88a528822d2df7be3e7488fa4b6ce74c8b2f4f867cbc910c3c247ecc22a70a57",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Aβ-toxicity-(primary-neurons)-MTT.png",
+        "sha256": "305995c12f00b90bc6f50e6b3fcff7551fe198226376b8a1f597996f622b3c0e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IFN-γ.pdf",
+        "sha256": "47c93fa88dd5855aaec956cfeed6b3e05d4bacc82664971a38046f87b3d39cfd",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IFN-γ.png",
+        "sha256": "9c79d4bd868bf9358c4b543c3ada1cdaeffe8607b1162b9df94a19f35fcda928",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-10.pdf",
+        "sha256": "2122a885700e41644b4766f58bcf681435eeda583e892be8140e0f24c5acc64f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-10.png",
+        "sha256": "92f7464b7fbbb78025b0f5465931c279c7d071edf1b07c6cb6349b7ab3c589b1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-12p70.pdf",
+        "sha256": "29b3d840564824ecf9a49b59def2df2fd951342da5332f97942df6e8035ce15d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-12p70.png",
+        "sha256": "f28aa42bb9bc7fda05914a2c476e5b3ea4e6867159da763d35b2338e65e5098f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-1β.pdf",
+        "sha256": "17e0cddf3873803b6b65ab8faaaadc691c2216aed056fa61a53319857d328408",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-1β.png",
+        "sha256": "ded2e6d5631567366dee818b7763bedce0c7804077331af112e251ce2951015c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-2.pdf",
+        "sha256": "9f7600905ca05b80010c395e88d8ebf93ac761393b657981340e4faa92f71a64",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-2.png",
+        "sha256": "d0570ee8e1b3f0ce0eadb2c1c919842caa5aae1fc6dd441cb1c7602b3e799b14",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-4.pdf",
+        "sha256": "bec702a70e93e54adeb1b89f0204eaf0d7cd8033da6c706e1b475b5fababdcf4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-4.png",
+        "sha256": "d12e3d49c3bf96d3667da59cfbb3cd063ea4ad708eda596466d4bcaad25622c4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-5.pdf",
+        "sha256": "985185d054415d680998b21856f4cdb80c579f334523ec5706e1846bc34bb6c5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-5.png",
+        "sha256": "bcd928f49d988f9069e1055352ed868c00c1e338508f5d3f9f24577f02394853",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-6.pdf",
+        "sha256": "015e66f711f17cd48e47564a03d494280de0499100119bf1eae51a25f6d07477",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-IL-6.png",
+        "sha256": "c1732ed474ca89ac32e2d442a696140a58688565d165dab0b9c2782d87d938d3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-KC-GRO.pdf",
+        "sha256": "856c920109d475d74fef7415cf4a4255e3607583e9ac1fc7a83922d1373cce66",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-KC-GRO.png",
+        "sha256": "401d70de66573736735a132d3ac1112f015f22edf18a9c915deeeb72e438ad75",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-TNF-α.pdf",
+        "sha256": "1e4ce056187f4880022739346659b6ef4f519b95bd0bd06d179ae8bd69495190",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(BV2-cells)-TNF-α.png",
+        "sha256": "5bdcd32a0cc4e673088ab1412db45d1829d480a714e3b2f462609212cb4c5d54",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-1β.pdf",
+        "sha256": "8ab5db7d35f3ba975b4e84bedbe8d6f86f539c789f208f7633dd8d75ec10a347",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-1β.png",
+        "sha256": "4c456c0775b0450744e892b854a2de2e1f7bf66548c9ab42d2cad9643da41a8d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-6.pdf",
+        "sha256": "fbf686e5d4b01c6751c54cc01a39bf0a635d4bdbb0301f63a10d1fd0f08b9fa4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-6.png",
+        "sha256": "b638cd0d2a669758783c801c9c162babfb2599d68ea21fa054b93d7d4c45cc09",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-8.pdf",
+        "sha256": "a24b36c90b9df0b4272487b57bc116c133783243c0c3d9ae9978a8f034ab6077",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-IL-8.png",
+        "sha256": "9e0f0f0e6afddd897ebdf6a50aad6c14a0e8833158284c596249e329e33be162",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-MTT.pdf",
+        "sha256": "ad5740ec624542db6d03625b44ca0a5ba2d68e91897aacce9602481052bc419a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-MTT.png",
+        "sha256": "9d1bf33a1e58d03e696436db507bef9a03edf607285614c93fba2cb74219a216",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-TNF-α.pdf",
+        "sha256": "13683fa98830ac0a5f160826e6b046a34b719f79c0c2216878a974b8ca1a4730",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-LPS-neuroinflammation-(iPSC)-TNF-α.png",
+        "sha256": "ce2e042006cfa296da15cf9dc2333d9d98f6da791ff1c516d616cfa0bccdd2f3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-branch-points.pdf",
+        "sha256": "2e23a8cb2d6da369d7368b980b603ce2e31a435b3a8f4a64c191d17be59500b6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-branch-points.png",
+        "sha256": "74ee0c892d1b925a72608faab91bcf576ae0ffcaddf61e9b9736bce736a45e51",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-longest-neurite.pdf",
+        "sha256": "7c4abc70985c0a9fe71b637d7b3952467859a65ab01b00f2da466887c2663cc6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-longest-neurite.png",
+        "sha256": "6e8d5f4ca7baf21d032338b2afc73d0cc2b7d2fa430bf7c957c04b4906a21740",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-neurogenesis.pdf",
+        "sha256": "894f50edd1703b4ea3f5e16c44e2c9ffe56300471221c94fb08eeb9000c3b96b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-neurogenesis.png",
+        "sha256": "94d6834672b10873d6943f081b761dd429fd05c429ee1c8ad5981f0969e6ddc4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-Σ-neurite-area.pdf",
+        "sha256": "9ea63e0a5e6c4000ad46fb18dbd394c0dad0e019de94cb001d9c1460606b9354",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Neurite-outgrowth-(primary-neurons)-Σ-neurite-area.png",
+        "sha256": "285ef253887f12b819be6295e3c8604cd86f855fffb6031fcdbf6801abdd21bc",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-Tau.pdf",
+        "sha256": "de11c6c5b0786a74d234b366c8da1c423453914acbf42708c2c63b300926568d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-Tau.png",
+        "sha256": "6eab271d18cf37d2a594f0c283587dcc047d997c7c8012b5ceec7e68e3824dcf",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-pT-T-ratio.pdf",
+        "sha256": "8638d6babb3e504b84241e48ae86d20404daa05086bd2ef525cf03073e2c385a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-pT-T-ratio.png",
+        "sha256": "9126ac0004f709ed2421199b9e8396732248b35895a381ad302e4b695fce0ecf",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-pTau-(T231).pdf",
+        "sha256": "e342c847a4b58a044f85896f1fda13009444b9f29234f4c238e5c64d316ee492",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Tau-phosphorylation-pTau-(T231).png",
+        "sha256": "f71933906769d741d3a28e581555687cf8613ed56c2e3c325160c1dd9b2dc671",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-LDH.pdf",
+        "sha256": "ea1c76cc487da406a93c7fdf75b0efbbac7cdb509f91b9201967fec97cd5070a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-LDH.png",
+        "sha256": "50fdf3acc76c86628f50efcf22b406d134aee2f8f6e83ffff6d9d4592ef17964",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-MTT.pdf",
+        "sha256": "7c96876970ceb0eb1bbeb662180bd3672e88eb48a343d7755cdcd5381b4bc060",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-MTT.png",
+        "sha256": "a7523744783e6ee1fbcd1231b91b0e81f07954477a74ef659e2460cb66f87418",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-PI.pdf",
+        "sha256": "386a9b7b57b313c8637449871dd22aa2f0d2ba25775c552af88a5dd88411d01c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-PI.png",
+        "sha256": "dcf673cfea46aeeeebac25f652473aa93296605dfb9d2fb76260ce72abf394f4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-YOPRO.pdf",
+        "sha256": "3a9e490f6d4a0fe6be25c8dbcea4b50adee394a0f575728e385ad895f348b7c2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-curves-Trophic-factor-withdrawal-(primary-neurons)-YOPRO.png",
+        "sha256": "d9a73aaf5b3236361b049cc08d3d01cc574d1c7c287c62c6f2cd2b33637677b4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-sampled-curves-dose-response.pdf",
+        "sha256": "5376c900ae53c9eefde0df5525f7e8ed42b7ad3bf52bf52e9ecd87abf5d87148",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/posterior-sampled-curves-dose-response.png",
+        "sha256": "71bbeebce2cb5ec9f89ac1bf0a3318982efbbe7450041ec336db0ae5d0407dad",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-2.pdf",
+        "sha256": "3d240e0f9e9d11140fea17d7aa165a1d6c6820bb0718db4367fae1dd32662806",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-2.png",
+        "sha256": "a47709164f77fe05e752ed12009b8d9234949085b9620d3de7d6efd36fa7f341",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-4.pdf",
+        "sha256": "97b9be656bee97cef575af0bde45888559b2483812dcae65a01b558ddf163e93",
+        "installed": true,
+        "replaced_backup": "/home/attila/projects/CTNS/results/ctns-final-four-displaced/20261126T030841702291Z/notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-4.pdf",
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-4.png",
+        "sha256": "a13556bb23bfba95e03d9522a56abe0ca088519df4a8e91eed06c1bb02f17adc",
+        "installed": true,
+        "replaced_backup": "/home/attila/projects/CTNS/results/ctns-final-four-displaced/20261126T030841702291Z/notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-curves-sigmoid-4.png",
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-complex-sigmoid-2.pdf",
+        "sha256": "e82ca9d155819536506999775910ea98ee7fd1ef5ffd3a1d3a17995791c5a1a2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-complex-sigmoid-2.png",
+        "sha256": "1a817b3e36b696726c6cff534d640fa92d83fd958017baa0ff7cdacbb3a6f2f7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-complex-sigmoid-4.pdf",
+        "sha256": "2be90a0c67447c85e0bfca2e551955d08b670c151def5d3218856bfd921ff3d8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-complex-sigmoid-4.png",
+        "sha256": "b1915692002c2851479fcc3a341da1ab71e7f880a99b69d970ed7271832b7733",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-violin-vertical.pdf",
+        "sha256": "c74f96a7f28b6a608e222cd09336966884bbc52a3a3cc66c20e99936ff34cc35",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/prior-posterior-density-violin-vertical.png",
+        "sha256": "2af4b3b2ba4783227729aec64ab778c548c26b4d6b8da496d47641b120edc877",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-color-bg-ideal-decrease.pdf",
+        "sha256": "6c0e54b241b624d7140efd42704eb83707974025cb74f44522f4abf58953ef05",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-color-bg-ideal-decrease.png",
+        "sha256": "fb13389d32a6936e676ed7784c3154e01f039ab4ea548178d5d9170a0062d76c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-color-bg-ideal-increase.pdf",
+        "sha256": "53f24da14c112dcead18ef2d7ca5a71cdf77b597f9fc54e8964944ad53e7784d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-color-bg-ideal-increase.png",
+        "sha256": "ffdbbca372e0fdb8f4a0385095762f2d4c5cbc2c648a440fd0ceadcb3d85f927",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-avg.pdf",
+        "sha256": "916a4a22b56b31ac3616ae3f106f42f20492727e57e941f8e87b456515cd4514",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-avg.png",
+        "sha256": "5d560a01e7bdb98de16906a1f89f769420c8b8357e596cc983ca433fdce1ebcc",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-legend-avg.pdf",
+        "sha256": "c1c399e0df8670b1bcccae2fcb4b928aa6235cbdb7fc9722ad0255db767e88e3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-legend-avg.png",
+        "sha256": "a51e7bba6e45daddd1274a799bc30aa2bb5ccd58a2258db3408a231ff4b10506",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-legend.pdf",
+        "sha256": "77b68a859f21d9190d8e380e68b81ccccf3da77c132c74d09a7750d0642dec26",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf-legend.png",
+        "sha256": "19b1673bdefac7e5bd7c784c27b17c5634f5040c10eacf130a7e2ea66a5d7691",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf.pdf",
+        "sha256": "889a5bd64f83c542a1a690108e22e8a49304c620f2bab88a4dc65e259b7e77e7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2023-09-26-cell-bayes-assays/named-figure/violin-posterior-pdf.png",
+        "sha256": "c1d41c465001df0f5b65b531cdc4866eba9b7bbd2cbc1cb4ef3bbf861afe106b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      }
+    ],
+    "fresh_fit_files": [],
+    "executed_sha256": "bbecd13fb19643a9ee04e99ff441ccc120120444775583d4981fe82978c0a05c",
+    "manifest_sha256": "fb3075d7c203588217bdeff08f77daac0501c69d15308d64dfaf569a2089ea1b",
+    "promoted_sha256": "f7f93216f3ec88a32ab1210411dd5890ca52ee42df94653edc24173b010446f6",
+    "connection_cells_cleared": [
+      "678bf565"
+    ],
+    "review_warning": "Reviewed historical replay. This notebook loads archived posterior fits. The fit archive contains divergences in 62 of 94 fits, with up to 3,290 divergent draws in a fit. The archived BV2 MTT fit is absent, so its posterior curve is skipped and reported.",
+    "canonical_fresh_run": {
+      "run_directory": "recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206/2023-09-26-cell-bayes-assays",
+      "execution": "completed",
+      "started_utc": "2026-12-07T02:32:52.274861+00:00",
+      "elapsed_seconds": 201.1,
+      "environment": "bayes (per the reproduction manifest; target-artifacts.md has no exact section for this notebook)",
+      "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+      "package_versions": {
+        "python": "3.12.13",
+        "pymc": "5.16.1",
+        "pytensor": "2.23.0",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.12.0",
+        "arviz": "0.17.1",
+        "matplotlib": "3.9.2",
+        "seaborn": "0.12.2",
+        "nbclient": "0.11.0"
+      },
+      "compatibility": "Seaborn 0.12.2 compatibility files prepended to PYTHONPATH, per the reviewed reproduction manifest.",
+      "source_sha256": "f7f93216f3ec88a32ab1210411dd5890ca52ee42df94653edc24173b010446f6",
+      "source_matches_promoted_notebook": true,
+      "helper_sha256": {
+        "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "845cc184b5dcfd0c157bccb215951b10fd08019af89fd2346f96542c52e991d2",
+        "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "c1a05830e6fdbb8dcc8a921c3e11303aac2e0af1942d72ade68907e560c557d9"
+      },
+      "input_hashes": {
+        "checked": 21,
+        "mismatches": []
+      },
+      "comparisons": {
+        "inline": {
+          "count": 152,
+          "differences": 0,
+          "verdict_counts": {
+            "table values match": 24,
+            "identical pixels": 97,
+            "identical display": 31
+          }
+        },
+        "exports": {
+          "count": 194,
+          "differences": 0,
+          "verdict_counts": {
+            "identical bytes": 98,
+            "identical rendered PDF": 96
+          },
+          "not_regenerated": []
+        }
+      },
+      "posterior_cache": "Reviewed archived fit set reused; absent BV2 MTT fit remains explicitly skipped and reported."
+    }
+  },
+  {
+    "notebook": "2024-04-21-cell-bayes",
+    "run": "20261126T024146340799Z",
+    "inputs": [
+      {
+        "path": "resources/cell-based-assays/data-format-specification_NIA_all-CO28151_CO28153-cleaned.xlsx",
+        "sha256": "ac79928ea0786aceaf50216f99772099b8461a9bd4df2b08a83e7ad6da027d18",
+        "installed": true
+      },
+      {
+        "path": "resources/cell-based-assays/test-items2.csv",
+        "sha256": "4e60aff7c94e9d8736bf69ea746e4ea0666203a2ca4636a3c0a67a8eca29c7a1",
+        "installed": true
+      },
+      {
+        "path": "resources/cell-based-assays/experiment-controls2.csv",
+        "sha256": "0bf70363bc2391493e1a51ab06bd2b5fbfed4a88e77f3c0e0d3449614a6bfb6c",
+        "installed": false
+      },
+      {
+        "path": "results/2024-04-21-cell-bayes/idatas/fpaths.csv",
+        "sha256": "cb841c03333f0629cb1d207bc95badcd8fb15f687766162bc3e99d01ed4e3d26",
+        "installed": true
+      },
+      {
+        "path": "results/2024-04-21-cell-bayes/H102_posteriors.csv",
+        "sha256": "19d093cf291a3dbfe201fecc20cc5a0d33cc56ddd6e315df24e7138e07c2cb20",
+        "installed": true
+      }
+    ],
+    "exports": [
+      {
+        "path": "results/2024-04-21-cell-bayes/BF10.csv",
+        "sha256": "f3d48a1acd4812453b89c83bdd87a6c4c5000286766ecfbe903b0b624d83d9e1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "table values match"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/ess.pdf",
+        "sha256": "75ebbc96f03fa997e28b5984c5bfe596415c5864fa918e2205633c4a545bb910",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/ess.png",
+        "sha256": "ccd9c49d11dc80552fa36396bbe2de92d843c625a8cbc9d342a0df849a985328",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/mcse.pdf",
+        "sha256": "e1febeb9e73d917b3855594e3423f113dba172446e7040a95d889058be682e21",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/mcse.png",
+        "sha256": "96e30bdab2886a08e4bf4a4c1d7ac42ac2c7445d261c4aaed58f52e2b66f3dd8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/rhat.pdf",
+        "sha256": "14346f5018d5a49a14ef28c0abba5d32220acbf36530047891091595f13b427d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-21-cell-bayes/named-figure/rhat.png",
+        "sha256": "082199c9ed18f490f555189a9f90eab4cac0e6158a92fb0b7bc47aef8e4b73d9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      }
+    ],
+    "fresh_fit_files": [],
+    "executed_sha256": "a18863de079f9a76801287f0582e6ded94d6d84e228efd33de7f9a2d162c9b4e",
+    "manifest_sha256": "fb3723b3917da8a0fa7f7c62cadc4a32834bd2ac8a3bcd340ca2ab50a0cefe88",
+    "promoted_sha256": "2b9223a451ab9f1a251cb58eb5ab2ac6fac6c65d1b2907dfad1b6e3e4de5ee83",
+    "connection_cells_cleared": [
+      "aa8509b0-275f-4399-9fff-7b56dcb4b5b1"
+    ],
+    "review_warning": "Reviewed historical replay. This notebook loads archived posterior fits. The archive contains divergences in 276 of 335 fits, with up to 599 divergent draws in a fit. Interpret the posterior summaries with that sampling warning.",
+    "canonical_fresh_run": {
+      "run_directory": "recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206/2024-04-21-cell-bayes",
+      "execution": "completed",
+      "started_utc": "2026-12-07T02:36:13.431710+00:00",
+      "elapsed_seconds": 31.9,
+      "environment": "bayes (per the reproduction manifest; target-artifacts.md has no exact section for this notebook)",
+      "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+      "package_versions": {
+        "python": "3.12.13",
+        "pymc": "5.16.1",
+        "pytensor": "2.23.0",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.12.0",
+        "arviz": "0.17.1",
+        "matplotlib": "3.9.2",
+        "seaborn": "0.13.2",
+        "nbclient": "0.11.0"
+      },
+      "compatibility": "Installed bayes environment packages.",
+      "source_sha256": "2b9223a451ab9f1a251cb58eb5ab2ac6fac6c65d1b2907dfad1b6e3e4de5ee83",
+      "source_matches_promoted_notebook": true,
+      "helper_sha256": {
+        "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "845cc184b5dcfd0c157bccb215951b10fd08019af89fd2346f96542c52e991d2",
+        "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "c1a05830e6fdbb8dcc8a921c3e11303aac2e0af1942d72ade68907e560c557d9"
+      },
+      "input_hashes": {
+        "checked": 5,
+        "mismatches": []
+      },
+      "comparisons": {
+        "inline": {
+          "count": 18,
+          "differences": 0,
+          "verdict_counts": {
+            "table values match": 8,
+            "identical pixels": 6,
+            "identical display": 4
+          }
+        },
+        "exports": {
+          "count": 7,
+          "differences": 0,
+          "verdict_counts": {
+            "identical bytes": 4,
+            "identical rendered PDF": 3
+          },
+          "not_regenerated": []
+        }
+      },
+      "posterior_cache": "Reviewed archived fit set reused; existing 276/335 divergent-fit warning (maximum 599) remains."
+    }
+  },
+  {
+    "notebook": "2024-04-09-qps-results-summary",
+    "run": "20261126T024136964097Z",
+    "inputs": [
+      {
+        "path": "resources/cell-based-assays/study-TI-to-name.xlsx",
+        "sha256": "d8670425cb969cf6ed3f31d9de846f8e44bbd9a4e13059d84561087e2814342c",
+        "installed": true
+      },
+      {
+        "path": "results/2023-09-26-cell-bayes-assays/idatadf/fpaths.csv",
+        "sha256": "1ce613db6ac8fe4b4520dc0378ab0eb4e6dc50cf424f44c545798c3b9f06a259",
+        "installed": false
+      },
+      {
+        "path": "results/2024-02-14-cell-bayes/idatas/fpaths.csv",
+        "sha256": "ff0e2b038631c8d523ee5ee8800b6e88b950f4a78a7bf21a7b8c2346d9f9266d",
+        "installed": false
+      },
+      {
+        "path": "results/2024-04-21-cell-bayes/idatas/fpaths.csv",
+        "sha256": "cb841c03333f0629cb1d207bc95badcd8fb15f687766162bc3e99d01ed4e3d26",
+        "installed": false
+      },
+      {
+        "path": "results/2024-04-29-cell-bayes/idatas/fpaths.csv",
+        "sha256": "c3605a73991081204438f41875547cf64df6171347b181dd42bcfe1fe1daf9bf",
+        "installed": false
+      },
+      {
+        "path": "results/2024-05-09-cell-bayes/idatas/fpaths.csv",
+        "sha256": "b0d531242325efc68c7630f1eeef895a41e495520e45242f414d6632088ec95c",
+        "installed": false
+      },
+      {
+        "path": "results/2024-05-14-cell-bayes/idatas/fpaths.csv",
+        "sha256": "1ee98d8fd749b24759e7d3f7093d4ec4ea1c1ea9ad6783ee1690d8cb4cab8323",
+        "installed": false
+      },
+      {
+        "path": "results/2023-09-26-cell-bayes-assays/H102_posteriors.csv",
+        "sha256": "502922d72722f4f2bef241fcf349d43601f7df5d53b6120810bc04df79df81af",
+        "installed": false
+      },
+      {
+        "path": "results/2024-02-14-cell-bayes/H102_posteriors.csv",
+        "sha256": "1bd7b2e01ae8b6ddf10c6d0b47bb6c49c0b0ca9225bf91ac848cfa704f1d8e51",
+        "installed": false
+      },
+      {
+        "path": "results/2024-04-21-cell-bayes/H102_posteriors.csv",
+        "sha256": "19d093cf291a3dbfe201fecc20cc5a0d33cc56ddd6e315df24e7138e07c2cb20",
+        "installed": false
+      },
+      {
+        "path": "results/2024-04-29-cell-bayes/H102_posteriors.csv",
+        "sha256": "93dcd46603daf270a75cfd204b41614a1504793c72a9368e8436a1d3ae157e18",
+        "installed": false
+      },
+      {
+        "path": "results/2024-05-09-cell-bayes/H102_posteriors.csv",
+        "sha256": "353a01468530ef48ef7ef728790242829be467e733170d34026704e98496d4d8",
+        "installed": false
+      },
+      {
+        "path": "results/2024-05-14-cell-bayes/H102_posteriors.csv",
+        "sha256": "a51bb8d84633ebdd62d8f279d8ed1488cde420282b9dbda00e588804dabd60ff",
+        "installed": false
+      },
+      {
+        "path": "resources/cell-based-assays/data-format-specification_NIA_all-CO28151_CO28153.xlsx",
+        "sha256": "648701c7605f9e06ce85a44dfd58287490b2520b193afc14272363b655a9b427",
+        "installed": true
+      }
+    ],
+    "exports": [
+      {
+        "path": "results/2024-04-09-qps-results-summary/cell-based-assays-Bayes-factors.xlsx",
+        "sha256": "75e7027c4fbdca8653a5fc3f81de0e5043a42430a74658a66ca6a44af4d78fba",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "workbook values match"
+      },
+      {
+        "path": "results/2024-04-09-qps-results-summary/presence-in-old-new-datasets.xlsx",
+        "sha256": "2206d345afb11942aba1187356afb45d4b4f4d5c42607dcf0654303593d7c53d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "workbook values match"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary-all-agg.pdf",
+        "sha256": "82a31d6e657dd1378a4a8bde842be664ab70dda84e6f5c79be29dc9a3dc454a2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary-all-agg.png",
+        "sha256": "7aa75a4d3f12c81227eec4f1e076892500b1549440a59b793697b9317260798c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary-all.pdf",
+        "sha256": "3bc3ff34caf6446f31fa0eea08cd88cf254e1021764175638af7a1ac67c35bd8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary-all.png",
+        "sha256": "4d2a0ebd2cb72c32be2f63466976c06b04e5c003caa823a300394d82f4bf408c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary.pdf",
+        "sha256": "1892af569ce742e525a3842a4a145fe3ad34bb502c0590495a82b077e3086ed0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/cell-based-assays-summary.png",
+        "sha256": "4d2a0ebd2cb72c32be2f63466976c06b04e5c003caa823a300394d82f4bf408c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-Ethyl-N-isopropyl-amiloride.pdf",
+        "sha256": "3adfcbb3f1519bbb76e9c7547f40acde7dd322d8eb4451b4d675b3da581cab2a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-Ethyl-N-isopropyl-amiloride.png",
+        "sha256": "fa9255e3168e290559c33dafc22bb23683210ce33b2632f22d45ed48002bf8a5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-Methyl-N-isobutyl-amiloride.pdf",
+        "sha256": "d94f5c88f8667d44cca3cb1291a4efb5a3d89488ec2f1554eb3275dee1d851d2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-Methyl-N-isobutyl-amiloride.png",
+        "sha256": "a52736a0539b4ec127a6d508c694684b160fb454e0b12aa158c26b5534edc42e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-N-Dimethyl-amiloride-hydrochloride.pdf",
+        "sha256": "22695250583e4fca1de22dfd2e9bd631f00bc1c450208c9e66bb57bcdb7819c9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-N-Dimethyl-amiloride-hydrochloride.png",
+        "sha256": "e7d81046a2e533c7d4434dd8faca447ebfe3e14c5f7199a0b0ea25b7b9ee5063",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-N-Hexamethylene-amiloride.pdf",
+        "sha256": "012c9d5c1895c2816c7a3a2d0d847f9078c3dbb7fbc3587580889f1e4d5e4d57",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-5-N-N-Hexamethylene-amiloride.png",
+        "sha256": "9d3b6bc1110ec0a4f74f938541ed184b83d95c1dfb5fc6bceecde7c79d6bf99d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-A-317567.pdf",
+        "sha256": "c75c3a21da65098496eb7fc97063bd5be2012cb16201df22248fbf3790099e9b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-A-317567.png",
+        "sha256": "6fd14cc4cf41f07d1721ff06ee73c0fbee0893802d4fc5dd6a5d688619c7c50c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Acitretin.pdf",
+        "sha256": "1bfc0368f8460b431da600cb073d3528eaa2cca0462e119e37f2d0cc55775ba3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Acitretin.png",
+        "sha256": "70479b9994f2bbd486760dd968ddebe565a3356ae93c63f1a1b691c583d1cc47",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Amiloride.pdf",
+        "sha256": "975422ba5ff89a465ad0e46bc06f047d5c5e32ec62dd2fcd797c48496afd5fb7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Amiloride.png",
+        "sha256": "cdcfe812727088eaebca7f4755f2c09f5e61cd896e64c731d20a7e07e00b72d3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Arundine.pdf",
+        "sha256": "4c8346a141d1f75445111dc3a11a03c48df65187596cd3a9c393f66abbc5dbd6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Arundine.png",
+        "sha256": "ac5f28956c6c91bdcf6c55313bcf89ef873fd7ff1adc52485178b401a47493a5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Belumosudil.pdf",
+        "sha256": "6ee6a8f9bd2d0cdff440cb19a5ad0f586d511331d2e2d0c89992b0e1d9aa90c8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Belumosudil.png",
+        "sha256": "34d3aed8236ce44a594ca6c7d775f9f5f23b764aa074c83c7b26c218af30f675",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Benzamil-hydrochloride-hydrate.pdf",
+        "sha256": "f893000b5025835cb8096f1c754aa666a41514999d97dc66fcf2bec74d1016d5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Benzamil-hydrochloride-hydrate.png",
+        "sha256": "f5d9ce41f195c5d26f6b1219743721950f631bf5d9e85747edafc4830504a5d0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C-DIM12.pdf",
+        "sha256": "522294dd8b694619373b16a76bc16ece7ec8aad13d2a6d719b9959ed6df2d703",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C-DIM12.png",
+        "sha256": "6864581593e3500d583b1297255a1eaebfedc66c818f3ceb8ed01b61b8cae3c4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C-DIM5.pdf",
+        "sha256": "ffbfe3e956cd24a735fcdf1c65008e7e21070b0d0ee22a13cdc4fe3b5a942d31",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C-DIM5.png",
+        "sha256": "6733874a01bcdef9d777ca194881827bce8115ba1824024868f599744e79652d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C188-9.pdf",
+        "sha256": "2aadafdb7c78960859165de0eda132880ca7f8b0e6c84a08533ae571bcaa10de",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-C188-9.png",
+        "sha256": "47491750a25d1dba9451180a16c45da7661f715677a8ed23da54bbe145bc3684",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Cilostazol.pdf",
+        "sha256": "e310a8b97eb137f857ca5ddc874d9de2a12c988f9367a423998d68bdff6347d0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Cilostazol.png",
+        "sha256": "d7549d4557ca16e4cc5c91dbf6806d2959ff49371a41af52a6090441b7110dd7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Crizotinib.pdf",
+        "sha256": "cb148f0a1dd1eaf4bd80cae10c638a2265252fa9cb230b74a3186ae1811c6509",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Crizotinib.png",
+        "sha256": "0d2fa4621ad437bfad7b72f03d1506351c3f95dfa9b4bddea5b444ee3250915c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Cysteamine.pdf",
+        "sha256": "6c8abebb796c1dd6715297b9c28d13a1cb2968842a0cb48122f53fb85055ae54",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Cysteamine.png",
+        "sha256": "770b60d69cb0e9f8acbed072dfadea340818b9f55e7eba65588e723532d94f95",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Dasatinib.pdf",
+        "sha256": "8efcaca1b541af0b9ba7ff9e0dc72c50bc71fee1e6b3c7bde114ebd218e6998d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Dasatinib.png",
+        "sha256": "dd474ed9c52d74d84e7f9fee8be2fabd39f5e664a202918aa743c98e01300ae4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Fasudil-HCl.pdf",
+        "sha256": "34661d1fdec4985792fe04955431b97892c66cd95db910eaea9bf9009acbe3d0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Fasudil-HCl.png",
+        "sha256": "5f7b24223033e2d6d47934e4ddc963f09acdd699f6f032624adca16946768fd3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Felodipine.pdf",
+        "sha256": "b3d12abfefa6f4cf53641ac2c28b8ab73baecf4fee51a7a7124dc3a9d684a259",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Felodipine.png",
+        "sha256": "4ec752749cbc8e6a89f39afe7e4ef74406f37d1ac46841380a941ab0f29b698e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Fluticasone.pdf",
+        "sha256": "e05f7bbc971a933571eb95389676a870e1f5731f6b4155f953e4cd95a2372770",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Fluticasone.png",
+        "sha256": "c2866ee8aaf537ccfecaf2234dd8943180fd933c4e3fcbc1f9cef049223be7ca",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-Arundine.pdf",
+        "sha256": "1ab50104dd4467b73e4b65eb66fb5e75110e6147e89e0e0f7f8838d4269f8d60",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-Arundine.png",
+        "sha256": "ebb43d16330c6399b9fc5b146a459dd7e54e30a05e57fb8fdbb825c46380b0a6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-fixed-TUDCA.pdf",
+        "sha256": "e6e5d5018b55f8ce3d68f39bd1a5c443bc686d74618a4d13f37c4bcbe7f31ab1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-fixed-TUDCA.png",
+        "sha256": "e9e87dbe40fc980b1761fd162f8e72a9a04f0a3fcc9de65469e048f40e708f43",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-racemic.pdf",
+        "sha256": "e83017033ca718daaa3f2253606ab260ab43946ec87367dd27e9a508bce6b8ca",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ-racemic.png",
+        "sha256": "ac795a6ce6cd586f5d508a6222378ea9437cfab0b095dfa2d5fa92b77205b698",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ.pdf",
+        "sha256": "fa265a3bbdf39835fa94a31f18fb6e3e1ec566263e1100435f68c8d1f3cdc70c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-HCQ.png",
+        "sha256": "fd8bdcd5af0f91226107b7ef54423a2c4ea3626b7449b6c5bc9c3082c8e213f2",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Levetiracetam.pdf",
+        "sha256": "76495d9cc1a0aebe681b62ec1b1b0307735de7ab341b0e4c48ccbaba9058cc48",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Levetiracetam.png",
+        "sha256": "6a734acb9096ebbd027fe5df47c62055f2b5407c705f9d2f02db5b62567d37b6",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Liraglutide.pdf",
+        "sha256": "7c434b87340a436e4a9e1e3d453b71380351cb068daa0db1e8aae4ea891f15bb",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Liraglutide.png",
+        "sha256": "b0a9c58b9592f7b438da0b9af75ab61486822776ff7e2aaa87028bdff4622786",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-MTS-III-25.pdf",
+        "sha256": "bfdf873ee5320f582dbe96463279ab45702079f7b20ac5f23538f47ab71dd664",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-MTS-III-25.png",
+        "sha256": "c1bcb10b330cdd6bcf4a4c9af061fa9d88312f99f551d5e4f5b87f21186f1505",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-MTS-V-50.pdf",
+        "sha256": "d548bc04fba54f4d72112b1e38a188b6277470ccd73adb0f24ecce1c6ddd468f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-MTS-V-50.png",
+        "sha256": "89b0122043335f33faba2dfbee939c2021164d839d5f2cf171a31ddd3fba3da5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Mebendazole.pdf",
+        "sha256": "ef8ea936e660a8f92d01757d67690ceb5a899ae6728f32c93fea34e21eee5efb",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Mebendazole.png",
+        "sha256": "060a7b49436db833181a833253ea487dcca429ee6a7f162c24082f77c26b6dfb",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Methotrexate.pdf",
+        "sha256": "3779dd7a7fc4c9185e9639ebb1b7e9ca1118f6e7bbeeb34ff831c564f2e91364",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Methotrexate.png",
+        "sha256": "af21eb4cfc773120b71a15fb5af56822be096237b61f08ca227ba7e96809a2e0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Montelukast.pdf",
+        "sha256": "c882056399ef4b1c3e16002f18b75ad7d9f3c1f57b87f9621cae75ef3b5cc434",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Montelukast.png",
+        "sha256": "65f900f04721bb2624d48dbbb823c49c7cbb464610217e780d9ee3b312689759",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-NAP.pdf",
+        "sha256": "6f5db90c90801b55868b4b8b2feaf922729fc2734f0aedecf0a12848ada4f358",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-NAP.png",
+        "sha256": "7245bca9730e1523aa97a2c43c025acdfba606e860984e79153660dcf2792ed0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-NS-383.pdf",
+        "sha256": "7478d37cace5476de520cbb5b74714ecd5c0a1d4c74a5285839c36487543d29c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-NS-383.png",
+        "sha256": "ac48c59ac97341c813748f5719b2a23ceea0877ed73a69d36de3b020692c31c9",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Napabucasin.pdf",
+        "sha256": "6edba463af26b978569ce83ea9fc29bb691d0923796f930831abc842e016c2a1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Napabucasin.png",
+        "sha256": "60bac93b741df934ef18905f7d6fc8294e779be511074644fda2d340771ed963",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Nifedipine.pdf",
+        "sha256": "a400268303ee528238cac850fd3aab7eb173dd267eadfd9778d2238b85d65882",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Nifedipine.png",
+        "sha256": "381edebb6a621432eb696633f23f973c3132307cee47a54ed0997bf51ca2c5da",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Phenamil-methanesulfonate-salt.pdf",
+        "sha256": "52878dcf5ba96a154657816260b8b88d1e5970540ba98a9dc32b990dd1d33449",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Phenamil-methanesulfonate-salt.png",
+        "sha256": "a05a78ab80a9fb10f4ae6e829eda90696c073a7e4d6c1adbe154d0b96253c5f1",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Probenecid.pdf",
+        "sha256": "137c6cb4cdaeef9b01bf78e290634ce27252e33a95b5940c548e71a190d80a26",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Probenecid.png",
+        "sha256": "b22480be7713e386b91d9325a71df20eb4a2b9cc086cb62ba59c1222ec54480f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Pyrimethamine.pdf",
+        "sha256": "3cecf058448abb7d301ccb175f301997ffdca73ed990f3945e974e0f385f8131",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Pyrimethamine.png",
+        "sha256": "aab8ff43ba1a324edc2b0aa46a5987d3257bb008b62ed09fbed65a3f9e5119fd",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-R-HCQ-racemic-free-base.pdf",
+        "sha256": "933002d516abb75f357e7f534786ee1e46b12b9744577d475e8110a657df11d8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-R-HCQ-racemic-free-base.png",
+        "sha256": "445bc55edebc28bb78a01097415a733b4e5bb488f2edc3976417f4e4f70c6cf8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Rifampicin.pdf",
+        "sha256": "d52db11ae79e35df1bb554c28383517faef967a06b6133a06bec2bfe34464172",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Rifampicin.png",
+        "sha256": "9c4740d648c293b6ac60ea6b534d9dcb622355ae0712b0be17570e4bb2860c42",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Roflumilast.pdf",
+        "sha256": "7fb16d0a6237d36bbdcdf9f478440dc9e7fa4b4cf5245f64b1304b729ac6fc2c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Roflumilast.png",
+        "sha256": "6fde5520ff24df1ca8018347050e2a0f1d847910fdcaa6c93a52211cf5175630",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-S-HCQ-racemic-free-base.pdf",
+        "sha256": "c59c648d24f4d868b7fb899af881dcc111351bb4febe74f44f05da0eb54d2486",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-S-HCQ-racemic-free-base.png",
+        "sha256": "4c2834126ec1fe02d4ff7c024de562db6a0eac0ae6b3cb7d32db875b7809a058",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Salbutamol.pdf",
+        "sha256": "de631b523ccf662c92ee0df7947fb1b6c2586353bb9d0243a6ddfcfffa180825",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Salbutamol.png",
+        "sha256": "3d4b0cd6a699759610b76c92048825311354d71fcfe200ee01b3a4ea47189f83",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Semaglutide.pdf",
+        "sha256": "b4073e415b4e17e404faff96b2740d447b5424af9c510d40120cfc5a7815a3cd",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Semaglutide.png",
+        "sha256": "fa739baa05b47eca0c9216cf87f8ea2d503b2f9c66a6c9d62ab60f3e43e104da",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Sildenafil.pdf",
+        "sha256": "7f8e93f585b8865b20ed943ddbe7eacfd1f1cbcd51778eefc031cddb8bac3a20",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Sildenafil.png",
+        "sha256": "866d1bcd64eb17eef0872b46efccbea79708c17f2d2c8e716f6a9ecf3efc8d8b",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-TUDCA-fixed-HCQ.pdf",
+        "sha256": "5a90255fc527ca8a22958cf99f0bed3d795b2a2218357366936b52bab1964e4c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-TUDCA-fixed-HCQ.png",
+        "sha256": "d0ae510b4c5d90573d638f572b90394153d2d55937ba0cd3f2b747672795d553",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-TUDCA.pdf",
+        "sha256": "104e8c9045637c513c3affb1064acf099d8f1a1e3c4d8aef1ddd147f75d09fcf",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-TUDCA.png",
+        "sha256": "c58254c9796a1b103f605d9fca3f86b1db1c002553905acecc0b08eec5f43e2a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Valproic-acid.pdf",
+        "sha256": "db10449dbba0e3cd4ade6d7ee4e3b8880100824d69958aa9e30607a4e334b6a7",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/drug-barplot-Valproic-acid.png",
+        "sha256": "cb16ad8b7701cbab1eea231b0627e8247d739a6559af1958158cc82c10197a91",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Arundine.pdf",
+        "sha256": "44f9af94ec750a2d68b4cb377ac1cea7c188b5b07c99686afcd4bf25e74ce197",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Arundine.png",
+        "sha256": "ac5f28956c6c91bdcf6c55313bcf89ef873fd7ff1adc52485178b401a47493a5",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-BV2-cells-TI.pdf",
+        "sha256": "ab3d50214647982babc16f0c137ad66baf2877da88a90f76d274ecc117c1ed5d",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-BV2-cells-TI.png",
+        "sha256": "8101af29783abf53c604fec7fa45847b2f1b79929a6e66ab0e2401b0d31b8e9c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-BV2-cells.pdf",
+        "sha256": "35f81c3a9266a745b90d39ccf2df704afb5572fa020c8e078c2f79be0e1e0c3c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-BV2-cells.png",
+        "sha256": "06418050e4e6f6102b2bb40d8b3154c7376692fb7e4e9f7c5d3e5348e6ea19a3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-iPSC.pdf",
+        "sha256": "9747f7569f0bbcf734e0c1eb58f4de4fd57ce095c9a38a4213487f32a3a601f0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-clearance-iPSC.png",
+        "sha256": "51467b80994884b96702d43e8db3f4f2011226b34534df11a18371f56a24333e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-release-H4-cells-TI.pdf",
+        "sha256": "766e1c67afae80a6ee8758ea0dbba3cef65491c69680fceb820475437453cf1a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-release-H4-cells-TI.png",
+        "sha256": "7d27f796d3c9ad8ce1e7e6ab507f1e6f8e79699e44eca77ff193e8021ecc479e",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-release-H4-cells.pdf",
+        "sha256": "00384b57e5a58617e680faa60b3b0ce507d73be1d57b30575e835d31cb93bcdd",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-release-H4-cells.png",
+        "sha256": "85bb44c9d0d75d25c14831ea0b2cfdf2cbf9a2eaf2b2c7fca752b1d334e60022",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-toxicity-primary-neurons.pdf",
+        "sha256": "37c17bd98b9cb61c06abfdf1047c0d7f7bdecbf595a93e4aea7ee4fab412a90c",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Aβ-toxicity-primary-neurons.png",
+        "sha256": "0153fa0ff841f60f0f5b67c5a877574c5f6cddf3af6997b00ba37230afd9e1f0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Cysteamine.pdf",
+        "sha256": "91278568907a181eec3603ce81d50e776a396372ee89bd877e7214a9b9056325",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Cysteamine.png",
+        "sha256": "770b60d69cb0e9f8acbed072dfadea340818b9f55e7eba65588e723532d94f95",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-BV2-cells-TI.pdf",
+        "sha256": "f78ad348a7d9bb76d865a01bc9101822db787937daebe7907bbcbb5ce8073734",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-BV2-cells-TI.png",
+        "sha256": "36702bee3a7c983b4d63d34e6455bf444f9b4f95ddd3a645da1ae92690170143",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-BV2-cells.pdf",
+        "sha256": "edf29bf6b44910d3786de71e44c4c1c96a626cb431147e89ab72f3e5b39dba96",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-BV2-cells.png",
+        "sha256": "e9a617276f84f2d0ca68a3a511c49660262774b11fccd2a8fabbe5fc98e7f478",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-iPSC.pdf",
+        "sha256": "dfd6f4dbfb4047f36f628c688e36984cf8e015d7f9d49043701afdee7fbc2d04",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-LPS-neuroinflammation-iPSC.png",
+        "sha256": "9dec0292a6881a91e133e85aac4726447e9a1b406cbd268a4e2dd09e0c0b3eec",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-TUDCA.pdf",
+        "sha256": "a4cbd280e8c8dedb77d2585b674d1658c922da23f09372e4961a0663accef622",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-TUDCA.png",
+        "sha256": "c58254c9796a1b103f605d9fca3f86b1db1c002553905acecc0b08eec5f43e2a",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Trophic-factor-withdrawal-primary-neurons.pdf",
+        "sha256": "e75694869e83b14a3b2d594cb148835fe429693ed102fdee1cf43ead001b1b68",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "PDF render differs"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-Trophic-factor-withdrawal-primary-neurons.png",
+        "sha256": "5b8977490b1f21367290d1031808d72a2ac57b2aba2ac44a22b0182b9faaef24",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "visual differences"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-A.pdf",
+        "sha256": "8a1a247fb5a410fb50abb47737bdad72f2df4d675f414bf7234354a6f246dbf3",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-A.png",
+        "sha256": "d95e004b2b3691fd5afd715a7361a58318f1a9d4864a8af50ead952985e81de8",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-B.pdf",
+        "sha256": "215f5de3279a895d9ef4173fdf5e6d57c9f5cdaaafb9882c4f5e1639705f7ebb",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-B.png",
+        "sha256": "0d843c76ca490f596f0e3e6dc1dc1c422d22a158d23746a0df0c68b335283b4f",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-C.pdf",
+        "sha256": "0c77753cb25999a403643bd9e56d9b46b4bea45cee1e1db549c7e2044159d6c0",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/exper-barplot-drug-C.png",
+        "sha256": "de1de54509f7d712925bc7f6dccb5a1c3e2d07bd33cd8bdc1d802c5eb498ebaa",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/presence-in-old-new-datasets.pdf",
+        "sha256": "686b94806a413b8f4258dffdf8b652707ff91897574ba51ecf04482043296995",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical rendered PDF"
+      },
+      {
+        "path": "notebooks/2024-04-09-qps-results-summary/named-figure/presence-in-old-new-datasets.png",
+        "sha256": "fb48c7d42213f2d2caff9d093e7ec21293506e1f1ea9fe0e8daa80a86cedb5d4",
+        "installed": true,
+        "replaced_backup": null,
+        "verdict": "identical pixels"
+      }
+    ],
+    "fresh_fit_files": [],
+    "executed_sha256": "ae684e197cd1f7e85370241668aa0bd94229ed5b59844a6995cce2c89f3db873",
+    "manifest_sha256": "743fbb28fbc41f423d7cf544cde4c57bf3f6e4485ad40ccf06bf653a814b43df",
+    "promoted_sha256": "e06b5b55d372171871d7598caa858b92c4efd9f90d1e6af524c119e30f928146",
+    "connection_cells_cleared": [
+      "776a4c43-e7eb-4ee2-9870-8ccdace91f72"
+    ],
+    "review_warning": "Reviewed summary of archived Bayesian fits. It aggregates several historical fit archives, including the September 26 and April 21 fit sets with the divergence warnings documented in the promotion report.",
+    "canonical_fresh_run": {
+      "run_directory": "recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206/2024-04-09-qps-results-summary",
+      "execution": "completed",
+      "started_utc": "2026-12-07T02:36:45.336902+00:00",
+      "elapsed_seconds": 61.9,
+      "environment": "bayes (per the reproduction manifest; target-artifacts.md has no exact section for this notebook)",
+      "interpreter": "/home/attila/miniconda3/envs/bayes/bin/python",
+      "package_versions": {
+        "python": "3.12.13",
+        "pymc": "5.16.1",
+        "pytensor": "2.23.0",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.12.0",
+        "arviz": "0.17.1",
+        "matplotlib": "3.9.2",
+        "seaborn": "0.13.2",
+        "nbclient": "0.11.0"
+      },
+      "compatibility": "Installed bayes environment packages.",
+      "source_sha256": "e06b5b55d372171871d7598caa858b92c4efd9f90d1e6af524c119e30f928146",
+      "source_matches_promoted_notebook": true,
+      "helper_sha256": {
+        "/home/attila/projects/CTNS/notebooks/src/cellbayesassay.py": "845cc184b5dcfd0c157bccb215951b10fd08019af89fd2346f96542c52e991d2",
+        "/home/attila/projects/CTNS/notebooks/src/repos_tools.py": "c1a05830e6fdbb8dcc8a921c3e11303aac2e0af1942d72ade68907e560c557d9"
+      },
+      "input_hashes": {
+        "checked": 14,
+        "mismatches": []
+      },
+      "comparisons": {
+        "inline": {
+          "count": 99,
+          "differences": 1,
+          "verdict_counts": {
+            "table values match": 9,
+            "identical display": 23,
+            "identical pixels": 66,
+            "table values differ": 1
+          }
+        },
+        "exports": {
+          "count": 138,
+          "differences": 0,
+          "verdict_counts": {
+            "workbook values match": 2,
+            "identical rendered PDF": 68,
+            "identical bytes": 68
+          },
+          "not_regenerated": []
+        }
+      },
+      "qps_table_data_equal_ignoring_pandas_index": true,
+      "comparison_note": "The sole inline difference is the table index labels for all_exper_assay; the experiment/assay rows match exactly in sorted order after dropping those index labels. The labels originate from set-union iteration order."
+    }
+  }
+]

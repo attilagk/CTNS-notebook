@@ -67,7 +67,8 @@ def sample_sigmoid_2(y_obs, x_obs, return_model=False):
         y_1 = pm.Deterministic('y_1', FC_y * y_0)
         k = pm.HalfStudentT("k", nu=1, sigma=1)
         μ = pm.Deterministic("μ", abs(y_1 + (y_0 - y_1) / (1 + np.exp(k * (x_obs - EC_50)))))
-        σ = pm.HalfStudentT("σ", 10, 20)
+        # Keep the scale as a float: PyMC otherwise evaluates this prior as NaN.
+        σ = pm.HalfStudentT("σ", nu=10, sigma=20.0)
         σ_y = pm.Deterministic("σ_y", σ * μ)
         y = pm.Normal("y", mu=μ, sigma=σ_y, observed=y_obs)
         if return_model:

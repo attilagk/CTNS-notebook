@@ -1,0 +1,100 @@
+			i	Dunnett	H1	H0	H2
+Aβ clearance (BV2 cells)	Aβ42 Ly	TUDCA	0	0.6666666666666666	0.99275	0.0072499999999999	0.0
+Aβ clearance (BV2 cells)	Aβ42 Ly	Cysteamine	1	-0.6666666666666666	0.0	0.0	1.0
+Aβ clearance (BV2 cells)	Aβ42 Ly	Arundine	2	0.3333333333333333	0.879	0.12	0.001
+Aβ clearance (BV2 cells)	Aβ42 SN	TUDCA	3	0.0	0.09825	0.86375	0.038
+Aβ clearance (BV2 cells)	Aβ42 SN	Cysteamine	4	-0.3333333333333333	0.002	0.1817499999999999	0.81625
+Aβ clearance (BV2 cells)	Aβ42 SN	Arundine	5	0.3333333333333333	0.373	0.6255	0.0015
+Aβ clearance (BV2 cells)	ratio	TUDCA	6	0.0			
+Aβ clearance (BV2 cells)	ratio	Cysteamine	7	-0.3333333333333333			
+Aβ clearance (BV2 cells)	ratio	Arundine	8	0.3333333333333333			
+Aβ clearance (iPSC)	pHrodo-4h	Arundine	9	-1.0	0.0	0.003	0.997
+Aβ clearance (iPSC)	supernatant	Arundine	10	0.0	0.0055	0.96175	0.03275
+Aβ release (H4 cells)	Aβ40	TUDCA	11	1.0	0.907	0.0929999999999999	0.0
+Aβ release (H4 cells)	Aβ40	Cysteamine	12	0.0	0.2335	0.76475	0.00175
+Aβ release (H4 cells)	Aβ40	Arundine	13	1.3333333333333333	0.06975	0.93025	0.0
+Aβ release (H4 cells)	Aβ42	TUDCA	14	1.0	0.7975	0.2025	0.0
+Aβ release (H4 cells)	Aβ42	Cysteamine	15	1.0	0.18425	0.81575	0.0
+Aβ release (H4 cells)	Aβ42	Arundine	16	0.6666666666666666	0.07475	0.92525	0.0
+Aβ toxicity (primary neurons)	MTT	TUDCA	17	0.0	0.1785	0.8215	0.0
+Aβ toxicity (primary neurons)	MTT	Cysteamine	18	0.0	0.159	0.841	0.0
+Aβ toxicity (primary neurons)	MTT	Arundine	19	0.0	0.00025	0.98325	0.0165
+LPS neuroinflammation (BV2 cells)	IL-10	TUDCA	20	0.0	0.00025	0.9465	0.05325
+LPS neuroinflammation (BV2 cells)	IL-10	Cysteamine	21	0.0	0.0625	0.88925	0.04825
+LPS neuroinflammation (BV2 cells)	IL-10	Arundine	22	0.0	0.12625	0.86725	0.0065
+LPS neuroinflammation (BV2 cells)	IL-1β	TUDCA	23	0.0	0.07425	0.87625	0.0495
+LPS neuroinflammation (BV2 cells)	IL-1β	Cysteamine	24	0.0	0.0005	0.04	0.9595
+LPS neuroinflammation (BV2 cells)	IL-1β	Arundine	25	0.0	0.001	0.2225	0.7765
+LPS neuroinflammation (BV2 cells)	IL-6	TUDCA	26	-0.3333333333333333	0.005	0.7052499999999999	0.28975
+LPS neuroinflammation (BV2 cells)	IL-6	Cysteamine	27	0.0	0.04125	0.8875	0.07125
+LPS neuroinflammation (BV2 cells)	IL-6	Arundine	28	0.0	0.064	0.884	0.052
+LPS neuroinflammation (BV2 cells)	KC/GRO	TUDCA	29	0.0	0.00275	0.957	0.04025
+LPS neuroinflammation (BV2 cells)	KC/GRO	Cysteamine	30	0.0	0.00075	0.77925	0.22
+LPS neuroinflammation (BV2 cells)	KC/GRO	Arundine	31	0.0	0.367	0.6325000000000001	0.0005
+LPS neuroinflammation (BV2 cells)	MTT	TUDCA	32	0.6666666666666666			
+LPS neuroinflammation (BV2 cells)	MTT	Cysteamine	33	-0.6666666666666666			
+LPS neuroinflammation (BV2 cells)	MTT	Arundine	34	0.0			
+LPS neuroinflammation (BV2 cells)	TNF-α	TUDCA	35	0.0	0.0015	0.934	0.0645
+LPS neuroinflammation (BV2 cells)	TNF-α	Cysteamine	36	0.0	0.0175	0.96675	0.01575
+LPS neuroinflammation (BV2 cells)	TNF-α	Arundine	37	0.3333333333333333	0.08625	0.91125	0.0025
+LPS neuroinflammation (iPSC)	IL-1β	Arundine	38	0.3333333333333333	0.99425	0.00525	0.0005
+LPS neuroinflammation (iPSC)	IL-6	Arundine	39	0.0	0.9985	0.0014999999999999	0.0
+LPS neuroinflammation (iPSC)	IL-8	Arundine	40	0.0	0.9875	0.012	0.0005
+LPS neuroinflammation (iPSC)	MTT	Arundine	41	0.0	0.002	0.771	0.227
+LPS neuroinflammation (iPSC)	TNF-α	Arundine	42	0.0	0.98275	0.01675	0.0005
+Neurite outgrowth (primary neurons)	branch points	TUDCA	43	0.0	0.0	0.99525	0.00475
+Neurite outgrowth (primary neurons)	branch points	Cysteamine	44	0.0	0.00425	0.99375	0.002
+Neurite outgrowth (primary neurons)	branch points	Arundine	45	0.0	0.0	0.9725	0.0275
+Neurite outgrowth (primary neurons)	longest neurite	TUDCA	46	0.0	0.01	0.98925	0.00075
+Neurite outgrowth (primary neurons)	longest neurite	Cysteamine	47	0.0	0.01125	0.98875	0.0
+Neurite outgrowth (primary neurons)	longest neurite	Arundine	48	0.0	0.001	0.97575	0.02325
+Neurite outgrowth (primary neurons)	neurogenesis	TUDCA	49	0.0	0.1315	0.86725	0.00125
+Neurite outgrowth (primary neurons)	neurogenesis	Cysteamine	50	0.0			
+Neurite outgrowth (primary neurons)	neurogenesis	Arundine	51	0.0	0.0005	0.97375	0.02575
+Neurite outgrowth (primary neurons)	Σ neurite area	TUDCA	52	0.0	0.0	0.99625	0.00375
+Neurite outgrowth (primary neurons)	Σ neurite area	Cysteamine	53	0.0	0.00075	0.996	0.00325
+Neurite outgrowth (primary neurons)	Σ neurite area	Arundine	54	0.0	0.0	0.9855	0.0145
+Tau phosphorylation	pT/T ratio	TUDCA	55	0.0	0.015	0.96525	0.01975
+Tau phosphorylation	pT/T ratio	Cysteamine	56	0.0	0.00825	0.97925	0.0125
+Tau phosphorylation	pT/T ratio	Arundine	57	-1.3333333333333333			
+Tau phosphorylation	pTau (T231)	TUDCA	58	0.0	0.0295	0.948	0.0225
+Tau phosphorylation	pTau (T231)	Cysteamine	59	0.0	0.00025	0.6040000000000001	0.39575
+Tau phosphorylation	pTau (T231)	Arundine	60	0.0	0.0335	0.911	0.0555
+Trophic factor withdrawal (primary neurons)	LDH	TUDCA	61	-1.0	0.0	0.904	0.096
+Trophic factor withdrawal (primary neurons)	LDH	Cysteamine	62	0.0	0.0	0.992	0.008
+Trophic factor withdrawal (primary neurons)	LDH	Arundine	63	0.0	0.0	0.9825	0.0175
+Trophic factor withdrawal (primary neurons)	MTT	TUDCA	64	0.0	0.0135	0.98475	0.00175
+Trophic factor withdrawal (primary neurons)	MTT	Cysteamine	65	-2.0	0.0	0.95575	0.04425
+Trophic factor withdrawal (primary neurons)	MTT	Arundine	66	0.0	0.0	0.96725	0.03275
+Trophic factor withdrawal (primary neurons)	PI	TUDCA	67	0.0	0.00025	0.93475	0.065
+Trophic factor withdrawal (primary neurons)	PI	Cysteamine	68	0.0	0.00075	0.98275	0.0165
+Trophic factor withdrawal (primary neurons)	PI	Arundine	69	0.6666666666666666	0.051	0.949	0.0
+Trophic factor withdrawal (primary neurons)	YOPRO	TUDCA	70	0.0	0.00875	0.97275	0.0185
+Trophic factor withdrawal (primary neurons)	YOPRO	Cysteamine	71	-0.3333333333333333	0.0	0.95175	0.04825
+Trophic factor withdrawal (primary neurons)	YOPRO	Arundine	72	0.0	0.0005	0.977	0.0225
+Aβ clearance (iPSC)	pHrodo-4h	TUDCA	73		0.0	0.1254999999999999	0.8745
+Aβ clearance (iPSC)	supernatant	TUDCA	74		0.001	0.941	0.058
+Aβ release (H4 cells)	Aβ38	TUDCA	75		0.7265	0.2734999999999999	0.0
+Aβ release (H4 cells)	Aβ38	Cysteamine	76		0.11825	0.87975	0.002
+Aβ release (H4 cells)	Aβ38	Arundine	77		0.06725	0.9325	0.00025
+LPS neuroinflammation (BV2 cells)	IFN-γ	TUDCA	78		0.008	0.2172499999999999	0.77475
+LPS neuroinflammation (BV2 cells)	IFN-γ	Cysteamine	79		0.0	0.0004999999999999	0.9995
+LPS neuroinflammation (BV2 cells)	IL-12p70	TUDCA	80		0.00825	0.4075	0.58425
+LPS neuroinflammation (BV2 cells)	IL-12p70	Cysteamine	81		0.0425	0.5845	0.373
+LPS neuroinflammation (BV2 cells)	IL-12p70	Arundine	82		0.7295	0.2677499999999999	0.00275
+LPS neuroinflammation (BV2 cells)	IL-2	TUDCA	83		0.0055	0.19825	0.79625
+LPS neuroinflammation (BV2 cells)	IL-2	Cysteamine	84		0.0	0.008	0.992
+LPS neuroinflammation (BV2 cells)	IL-2	Arundine	85		0.021	0.44325	0.53575
+LPS neuroinflammation (BV2 cells)	IL-4	TUDCA	86		1.0	0.0	0.0
+LPS neuroinflammation (BV2 cells)	IL-4	Arundine	87		1.0	0.0	0.0
+LPS neuroinflammation (BV2 cells)	IL-5	TUDCA	88		0.04	0.361	0.599
+LPS neuroinflammation (BV2 cells)	IL-5	Cysteamine	89		0.01	0.2375	0.7525
+LPS neuroinflammation (BV2 cells)	IL-5	Arundine	90		0.836	0.1635000000000001	0.0005
+LPS neuroinflammation (iPSC)	IL-1β	TUDCA	91		0.98525	0.01475	0.0
+LPS neuroinflammation (iPSC)	IL-6	TUDCA	92		0.9975	0.0024999999999999	0.0
+LPS neuroinflammation (iPSC)	IL-8	TUDCA	93		0.9995	0.0004999999999999	0.0
+LPS neuroinflammation (iPSC)	MTT	TUDCA	94		0.00275	0.94775	0.0495
+LPS neuroinflammation (iPSC)	TNF-α	TUDCA	95		0.99975	0.0002499999999999	0.0
+Tau phosphorylation	Tau	TUDCA	96		0.053	0.918	0.029
+Tau phosphorylation	Tau	Cysteamine	97		0.41825	0.5815	0.00025
+Tau phosphorylation	Tau	Arundine	98		0.27375	0.71625	0.01
