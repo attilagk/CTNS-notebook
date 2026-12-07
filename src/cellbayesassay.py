@@ -359,7 +359,7 @@ def prior_posterior_density_plot_complex(idata, prior_shape=gamma_shape, H1_prio
     return((fig, ax))
 
 def nice_assay_names(data, index_cols=['experiment', 'assay'], nice_cols=['experiment (nice)', 'assay (nice)']):
-    fpath = '/Users/jonesa7/CTNS/resources/cell-based-assays/ideal-effects.csv'
+    fpath = '../../resources/cell-based-assays/ideal-effects.csv'
     mapper = pd.read_csv(fpath, index_col=index_cols)
     df = data.copy()
     k_experiment, k_assay = [mapper.index.get_level_values(i) for i in [0, 1]]
@@ -490,7 +490,8 @@ def get_diagnostics(idatadf, fun=az.ess, var_names=['EC_50', 'y_0', 'FC_y', 'k',
             df = idatadf.apply(lambda x: helper(x, var))
         return(df)
     df = pd.concat([my_applymap(var, idatadf) for var in var_names], axis=1)
-    df.columns = var_names
+    if isinstance(idatadf, pd.Series):
+        df.columns = var_names
     if isinstance(idatadf, pd.DataFrame):
         df = df.sort_index(axis=1, level=0)
     if nice_assay_names:
@@ -752,7 +753,7 @@ def violin_posterior_pdf(idatadf, poor_fits, text_box=True, H_legend=True, plot_
     return((fig, ax))
 
 
-def get_TI_conc(fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/test-items.csv'):
+def get_TI_conc(fpath='../../resources/cell-based-assays/test-items.csv'):
     df = pd.read_csv(fpath, index_col=['Study', 'TI']).drop(['TI ID', 'Name'], axis=1)
     df = df * 1e-6 # from microM to M
     df = df.stack()
@@ -760,12 +761,12 @@ def get_TI_conc(fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/test-item
     return(df)
 
 
-def get_TI_name(fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/test-items.csv'):
+def get_TI_name(fpath='../../resources/cell-based-assays/test-items.csv'):
     df = pd.read_csv(fpath, usecols=['Study', 'TI', 'Name'], index_col=['Study', 'TI'])
     return(df)
 
 
-def get_control_conc(data, controls_fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/experiment-controls2.csv'):
+def get_control_conc(data, controls_fpath='../../resources/cell-based-assays/experiment-controls2.csv'):
     controls = pd.read_csv(controls_fpath, index_col='Experiment')
     def helper(r):
         control_conc = controls.loc[r.loc['Experiment'], 'concentration']
@@ -777,8 +778,8 @@ def get_control_conc(data, controls_fpath='/Users/jonesa7/CTNS/resources/cell-ba
     return(concentration)
 
 
-def get_data(data_fpath, sheet_name='Data', TI_fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/test-items.csv',
-             controls_fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/experiment-controls2.csv'):
+def get_data(data_fpath, sheet_name='Data', TI_fpath='../../resources/cell-based-assays/test-items.csv',
+             controls_fpath='../../resources/cell-based-assays/experiment-controls2.csv'):
     data = pd.read_excel(data_fpath, sheet_name=sheet_name)
     TI2name = get_TI_name(TI_fpath)
     data_name = data.apply(lambda r: TI2name.loc[*r.loc[['Study', 'TI']]]
@@ -799,7 +800,7 @@ def get_data(data_fpath, sheet_name='Data', TI_fpath='/Users/jonesa7/CTNS/resour
 
 def extract_regr_data(study, exper, assay, TI, data, batchvars=['Batch', 'Plate'],
                       return_data_reshaped=False, batch_corr=True,
-                      controls_fpath='/Users/jonesa7/CTNS/resources/cell-based-assays/experiment-controls2.csv',
+                      controls_fpath='../../resources/cell-based-assays/experiment-controls2.csv',
                       accept_multi_batches=False):
     b1 = (data.Study == study) & (data.Experiment == exper) & (data.Assay == assay)
     TI_data = data.loc[b1 & (data.TI == TI)]
@@ -904,7 +905,7 @@ def plot_single_unit(ax, study, exper, assay, TI, data, idatas,
 def plot_multiple_units(unit_list, data, idatas, plot_sampled_curves=True,
                         draw_y0_y1=True, compound_name_title=True, nrows=None,
                         ncols=None, figsize=None, linewidth=0.1,
-                        fpath_ideal_H1_increase='/Users/jonesa7/CTNS/resources/cell-based-assays/ideal-effects.csv'):
+                        fpath_ideal_H1_increase='../../resources/cell-based-assays/ideal-effects.csv'):
     n_units = len(unit_list)
     # read ideal H1 increase info
     if draw_y0_y1:
