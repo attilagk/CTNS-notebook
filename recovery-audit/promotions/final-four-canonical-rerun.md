@@ -1,5 +1,7 @@
 # Final four Bayesian notebook promotion and canonical rerun
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Run All completed for each promoted notebook in a fresh `bayes` kernel, with its canonical directory as the working directory. `target-artifacts.md` has no sections for these exact notebooks; the reviewed reproduction manifests declare `bayes`. September 26 used the repository’s recorded Seaborn 0.12.2 compatibility files for its historical stacked bar API. The other runs used installed Seaborn 0.13.2.
 
 Run evidence is in the local audit directory `recovery-audit/reproductions/backup-ctns-20261125/runs/final-four-canonical-verified-20261206`. Executed copies, logs, and NetCDF draws remain outside Git. Compact run provenance and fresh-fit hashes are in `final-four-promotion.json`. All previously recorded input hashes match the files used in these runs.

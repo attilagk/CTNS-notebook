@@ -1,5 +1,7 @@
 # Fresh Run All after the approved promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 12 of 12 notebooks completed in fresh kernels from their installed canonical notebook paths, with their own directories as working directories. Writes went to private overlays. All 12 installed notebook hashes and all 211 promoted export hashes were verified after the runs.
 
 Compared 211 export targets and 261 inline outputs with the promoted copies. 70 regenerated exports and 47 inline outputs differed under the comparison rules. 0 export targets were not regenerated. 0 difference locations were absent from the earlier approved review. Counts by location do not establish that the differences have the same magnitude or cause.

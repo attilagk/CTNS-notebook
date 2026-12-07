@@ -1,5 +1,7 @@
 # 2024-01-05-5xfad-nfl-frequentist: execution-only rerun and promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 Both isolated reproduction and promoted-source fresh-kernel verification passed in `/home/attila/miniconda3/bin/python` (base), with 20 executable cells each. Reference artifacts were not compared, as explicitly requested. No scientific reproduction claim is made. No MCMC or persistent posterior cache applies.
 
 The only notebook source change removes `%connect_info`; all scientific cells, selections, formulas, and units are preserved. Executed outputs replace old outputs. Retained warnings: two existing regex strings use non-raw `\W` escape syntax, generating Python SyntaxWarnings. No execution errors occurred.

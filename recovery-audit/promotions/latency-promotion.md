@@ -1,5 +1,7 @@
 # Latency notebook promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The canonical November latency notebook now loads compatible local fits through src/mcmc_cache.py. Its ten fitted models were adopted from the completed latency-20261107T031926Z reproduction. No original notebook archive was created; Git history preserves previous versions.
 
 Cache location (relative to the notebook directory): ../../results/2023-11-07-5xfad-maze-latency/fit-cache/. Entries are addressed by identity hashes, with NetCDF checksums and JSON manifests. Adoption records name the original fit and its SHA-256. Source reproduction fits remain unchanged. These local files are outside this Git repository and need separate backup.

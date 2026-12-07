@@ -1,5 +1,7 @@
 # Promotion: 2024-08-08-biochemistry
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 ## Result
 
 The notebook completed in a fresh `base` environment kernel after two compatibility changes. Both requested targets pass: all 66 cells in `results_params[('CO28154', 'TUDCA and HCQ')]` agree with the target table at its displayed rounding, and the TUDCA + HCQ boxplot matches the reference visually. The promoted notebook was run again from its canonical path in a fresh kernel; all 26 canonical cells completed, all seven inline plot outputs were retained, and the target checks passed again.

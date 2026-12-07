@@ -1,5 +1,7 @@
 # CO28152 cleaning rules: independent and human comparison
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](README.md) for the final review status and exceptions.
+
 All four rules in behavioral-data-cleaning.md agree with the independently inferred transformations. No conflicting cleaning rule was found.
 
 The independent report and its cell-level evidence were saved before the human notes were opened. Neither workbook nor the human notes were changed.

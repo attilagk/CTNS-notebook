@@ -1,5 +1,7 @@
 # Reviewed CTNS batch promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. Later promotions supersede the holds in this table. The closeout lists the three retained canonical versions and the scope of the partial replays. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Installed 17 complete and 3 partial notebooks after fresh-kernel checks.
 The partial notebooks document the covered stage and omitted work in their first cell.
 The source runs and review CSV remain the evidence for the reviewed outputs. Exact copies of those outputs were installed.

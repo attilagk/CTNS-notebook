@@ -1,5 +1,7 @@
 # CO28154 behavioral notebook reproduction
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 ## Execution
 
 Fresh bayes kernel, with isolated working directory and figures. Existing external outputs were not loaded or overwritten. See manifest.json and conda-packages.json for inputs, code hashes and runtime. Saved posterior fits are local, ignored NetCDF files.

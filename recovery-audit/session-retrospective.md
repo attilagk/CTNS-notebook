@@ -1,5 +1,7 @@
 # Retrospective of this recovery session
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](README.md) for the final review status and exceptions.
+
 ## What this can and cannot establish
 
 This is a review of observable decisions, tool actions, saved artifacts and communication. It is not an audit of private internal reasoning or a measurement of how much reasoning capacity was consumed. Medium effort is taken as the user's reported setting; per-request model/effort metadata, reasoning-token counts, exact model latency and a controlled low/high-effort comparison were not independently verified.

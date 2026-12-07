@@ -1,5 +1,7 @@
 # Promotion of the twelve approved repeatability runs
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The fresh saved outputs reviewed in the artifact reviewer are installed at the canonical notebook paths. All twelve isolated executions completed. The review approved the recorded output differences. The [earlier repeatability report](canonical-repeatability.md) and the per-notebook comparisons preserve those differences and their context.
 
 The installer checked the saved notebook and export hashes, validated notebook structure, and checked installed copies against their sources. The installed copies have a review note and, where needed, versioned input paths. All twelve subsequently completed a [fresh Run All from their final canonical paths](approved-repeatability-fresh-run.md).

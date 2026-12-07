@@ -1,5 +1,7 @@
 # Canonical notebook repeatability
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The twelve approved repeatability promotions and the final four reruns supersede the remaining holds described here. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The twelve notebooks subsequently approved after side-by-side review are documented in the [approved promotion report](approved-repeatability-promotion.md). This page records their status at the end of the earlier verification pass.
 
 This pass starts from the 32 notebooks still held after the reviewed batch and the four Bayesian historical replays. The existing review decisions and reference artifacts are preserved. The four earlier Bayesian replays and the three earlier partial promotions retain their documented scope.

@@ -1,5 +1,7 @@
 # Deferred biochemistry recovery
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The biochemistry promotion report records the later disposition of the work described here. See the [project closeout](README.md) for the final review status and exceptions.
+
 Recorded 2026-11-06 from the user's identification of recovery sources.
 
 Recover these data after running the notebooks that analyze the behavioral experiments.

@@ -1,5 +1,7 @@
 # Reviewed Bayesian historical replays
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The four canonical notebooks replay the archived PyMC draws and preserve the user-reviewed notebook outputs. Their first cells describe the sampling warning. The original branches that automatically sampled and wrote fits on a missing archive index were replaced with direct archive loads. If an index or draw file is missing, the replay fails with the missing path. Git history retains the original fitting entry points.
 
 | Notebook | Selected run | Fits with divergences | Worst divergent draws out of 4,000 |

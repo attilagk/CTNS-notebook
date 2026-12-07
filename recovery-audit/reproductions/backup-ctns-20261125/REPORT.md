@@ -1,5 +1,7 @@
 # CTNS backup reproduction
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. These counts describe the original backup batch. The owner later reviewed all inventory notebooks. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 Updated 2026-11-26T03:19:19+00:00. Backup is `/home/attila/CTNS~`.
 
 The batch includes **69 remaining notebooks**. The **12 prior study reproductions** were excluded. The previous focused sigmoid-4 run was preserved and a full cell-assay run was attempted independently.

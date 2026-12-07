@@ -1,5 +1,7 @@
 # NFL source input reconstruction
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Reconstructed the two animal-list CSVs and the longitudinal NF-L worksheet required
 by `2024-05-20-nfl-modeling`, using the Dropbox workbooks provided by the user.
 This is input reconstruction and reader validation, not full notebook reproduction.

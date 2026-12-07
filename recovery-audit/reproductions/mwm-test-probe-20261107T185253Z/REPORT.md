@@ -1,5 +1,7 @@
 # Reproduction: 2024-06-26-mwm-test-probe-CO28154
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 - Execution completed in a fresh kernel using the target section's `base` conda environment. All notebook cells completed.
 - Inputs: the cleaned CO26990, CO28152, and CO28154 behavioral workbooks. Their hashes are recorded in `manifest.json`.
 - Artifact 1: the `fractions` table was regenerated from the three studies, for both sexes and male-only subsets. The displayed values align with the target artifact values, including the CO26990, CO28152, and CO28154 entries.

@@ -1,5 +1,7 @@
 # Latency notebook reproduction
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 Execution: **completed**. Elapsed: 102.8 seconds.
 
 Fresh bayes kernel; original notebook cells executed unchanged. Figure writes were redirected to this run directory. Each completed fit was immediately saved as NetCDF. No original figures or notebook outputs were overwritten.

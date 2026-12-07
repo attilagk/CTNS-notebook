@@ -1,5 +1,7 @@
 # Initial reconciliation — 25 November 2026
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The journal's 7–8 November statement that **all notebooks and artifacts were reproduced** is broader than the recorded validation supports. The original static audit excluded images. Five later notebook promotions explicitly tested execution only; the CO28154 behavior promotion retained a material CO26990/Amiloride target discrepancy. Successful execution, agreement with reference figures, survival of exports, and off-machine backup are separate questions.
 
 Scope: the 12 notebook sections in `recovery-audit/target-artifacts/target-artifacts.md`, plus the specifically requested sigmoid-4 figure from `2023-09-26-cell-bayes-assays`. Other cell-assay exports and extra legacy filenames are retained as candidates, not added to the 12-notebook claim.

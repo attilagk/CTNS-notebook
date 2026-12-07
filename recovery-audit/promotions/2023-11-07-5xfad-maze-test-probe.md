@@ -1,5 +1,7 @@
 # Promotion: 2023-11-07-5xfad-maze-test-probe
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 - Branch: `promote-2023-11-07-5xfad-maze-test-probe-20261108`
 - Source reproduction: `recovery-audit/reproductions/test-probe-20261107T161820Z/`
 - Canonical source hash before promotion matched the reproduction source hash.

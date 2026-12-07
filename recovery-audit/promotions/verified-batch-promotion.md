@@ -1,5 +1,7 @@
 # CTNS backup batch promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 The pre-promotion checkpoint is `09b65de` on `origin/promote-ctns-verified-batch`. The promotion replaced eight canonical notebooks and installed 82 matching batch exports at their original relative paths. The notebook repository contains 50 figures. The other 32 exports live in the sibling project results and resources trees. The source runs remain available.
 
 Each promoted notebook completed in a fresh `old-base` kernel in an isolated project layout, using the environment recorded for it in the batch scope. These notebooks have no entries in the study-specific target document. Validation used the batch export inventory and the recorded historical comparisons. Each regenerated export matched the selected batch export by checksum, decoded pixels, or rendered PDF. The rat study matched both displayed tables and declares no exported files. The installed notebook and export hashes were then checked at their permanent paths.

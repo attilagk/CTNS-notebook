@@ -1,5 +1,7 @@
 # Manuscript input restoration
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](README.md) for the final review status and exceptions.
+
 Five exact-name Dropbox backups were downloaded and checked against Dropbox content hashes and notebook sheet/header expectations. No notebooks were executed; data values were not changed. Passing these checks does not yet establish reproduced scientific results.
 
 | File | Action | Required sheets/headers | SHA-256 |

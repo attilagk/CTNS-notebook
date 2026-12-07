@@ -1,5 +1,7 @@
 # Behavioral analysis units
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](README.md) for the final review status and exceptions.
+
 Training imports now expose Distance in cm and Velocity in cm/s under the existing generic column names. The shared mwm.read_data_train reader uses unit-bearing Excel headers to convert meters by 100, leaves centimeters unchanged, and rejects missing or ambiguous headers. Source workbooks remain unchanged.
 
 The October maze notebook uses the shared reader, and its two data_train-CO26990/CO28152 CSV exports in results/2023-10-13-5xfad-maze were regenerated. CSV readers must interpret these columns as cm and cm/s. The November latency and June behavior notebooks document this convention. Training and probe plots label physical units; probe source distances were already centimeters and were not converted.

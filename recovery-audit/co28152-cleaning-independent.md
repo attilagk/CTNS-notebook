@@ -1,5 +1,7 @@
 # Independent CO28152 behavioral cleaning rules
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](README.md) for the final review status and exceptions.
+
 This assessment was written before opening the human comparison in behavioral-data-cleaning.md. The comparison script reads only the raw and cleaned workbooks. Neither workbook was modified.
 
 ## Result

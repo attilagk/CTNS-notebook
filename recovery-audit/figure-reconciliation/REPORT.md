@@ -1,5 +1,7 @@
 # Figure recovery reconciliation — 25 November 2026
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 **The files are now recovered for the enumerated active exports; complete scientific reproduction of every figure is not established.** The journal overstated the evidence when it said all notebooks and artifacts were reproduced. See `INITIAL-REPORT.md` for the original claim, scope, and sigmoid dependency trace.
 
 Current scope: 12 TUDCA + HCQ notebooks, plus the specifically requested sigmoid-4 figure. The inventory contains **313 export files**: 158 PNGs and 155 PDFs (158 figure basenames; PNG/PDF pairs count twice). **150 files were freshly regenerated in this task; 163 were preserved from surviving earlier runs.** No active enumerated export remains without a selected copy. Three disabled `if False` probe exports are excluded, not silently re-enabled. Other cell-assay figures are outside this requested scope.

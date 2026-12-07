@@ -1,5 +1,7 @@
 # Baseline and recovery progress
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The findings below describe the stage recorded by this report. See the [project closeout](README.md) for the final review status and exceptions.
+
 Run `python3 recovery-audit/refresh_inventory.py` (the old update_recovery_status.py command delegates to it). This performs static analysis and local availability/hash checks, not notebook execution or a fresh Dropbox search.
 
 ## Historical evidence

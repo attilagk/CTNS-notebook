@@ -1,5 +1,7 @@
 # Review the remaining output differences
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The owner reviewed and approved these twelve notebook pairs. The approved promotion and fresh-run reports record what landed on main. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Each row links to the fresh run and the reviewed notebook. The comparison file gives the exact artifacts and inline cells that differ.
 
 | Notebook | Export differences | Inline differences | Evidence |

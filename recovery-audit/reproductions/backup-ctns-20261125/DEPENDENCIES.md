@@ -1,5 +1,7 @@
 # Reproduction dependencies
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 The original notebooks span Python 3.8–3.12 and R 3.6. The runs record the interpreter actually used in each manifest, the import probe, and, for later runs, the installed package versions. The compatibility environment uses Python 3.11, pandas 1.5.3, NumPy 1.23.5, Matplotlib 3.6.3 and Seaborn 0.12.2. The R environment uses R 4.4 and IRkernel. Compatibility changes apply in the run workspace.
 
 - Network proximity runs use a Python 3 compatibility copy of Guney's toolbox at commit `b662ce66f5e0825eadca02aeed8844a39de43b16`. The conversion and local compatibility changes are preserved under `dependencies/converted/`. The 2021-09-25 CLI run uses the CTNS helper from commit `25d268a` to match the archived configuration. [Guney toolbox source](https://github.com/emreg00/toolbox)

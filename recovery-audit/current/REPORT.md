@@ -1,5 +1,7 @@
 # Notebook input recovery audit
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The counts describe the static scan that generated this report. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Static audit of all 84 notebooks. No notebooks were executed; no source data or Dropbox files were changed or downloaded. Includes two checkpoint notebooks. Cell numbers are one-based positions including Markdown cells; the cell column identifies the calling cell and source #cell identifies a notebook helper definition.
 
 ## Findings

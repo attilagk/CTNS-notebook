@@ -1,5 +1,7 @@
 # Amyloid input reconstruction
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The findings below describe the stage recorded by this report. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Restored CO28152-biochemistry-cleaned-Abeta.xlsx and
 CO28154-biochemistry-cleaned-Abeta.xlsx under resources/QPS/5xFAD-mouse.
 Each contains one Abeta sheet, 60 animal rows, five identifying columns, and

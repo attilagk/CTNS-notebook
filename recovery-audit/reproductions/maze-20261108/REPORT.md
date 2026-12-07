@@ -1,5 +1,7 @@
 # 2023-10-13-5xfad-maze: execution-only rerun and promotion
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 Environment: bayes (`/home/attila/miniconda3/envs/bayes/bin/python`). Base commit: 074997a2c545473ae8232d66d385f276df0d4d60. Dedicated worktree: /tmp/ctns-rerun-20261108/maze. Promotion branch: promote-2023-10-13-5xfad-maze-20261108.
 
 Fresh Run All passed, followed by a fresh final-source run and a 29-second cache-only verification. Both Bambi `Model.fit` and PyMC `sample` were guarded by RuntimeError during verification; no guard failure was swallowed as a SamplingError. Diagnostics were unchanged between final-source execution and cache-only verification. Reference artifacts were not compared, by explicit user instruction. This is an execution pass, not scientific reproduction or evidence of reliable inference.

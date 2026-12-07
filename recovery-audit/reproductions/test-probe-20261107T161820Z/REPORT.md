@@ -1,5 +1,7 @@
 # Reproduction: 2023-11-07-5xfad-maze-test-probe
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../../README.md) for the final review status and exceptions.
+
 - Execution: completed in a fresh kernel using the notebook target section's `base` environment.
 - Reference comparison: the two Dirichlet uniformity tests match the target text exactly at its displayed precision.
   - WT: likelihood-ratio statistic 14.3535; p = 0.00246142; null and alternative MLE parameters match.

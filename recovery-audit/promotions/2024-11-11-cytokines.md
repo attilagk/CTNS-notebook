@@ -1,5 +1,7 @@
 # Promotion: 2024-11-11-cytokines
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. This document describes the stage it recorded. See the [project closeout](../README.md) for the final review status and exceptions.
+
 Promoted the fresh-kernel reproduction to the canonical
 `2024-11-11-cytokines/2024-11-11-cytokines.ipynb` on branch
 `promote-2024-11-11-cytokines`. The analysis cells, treatment selections,

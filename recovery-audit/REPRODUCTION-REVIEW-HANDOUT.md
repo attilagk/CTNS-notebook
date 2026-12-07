@@ -1,5 +1,7 @@
 # CTNS recovery and reproduction review
 
+**Project closeout (2026-12-07).** The recovery and reproduction project is complete with documented limitations. The owner confirmed review of all 81 inventory notebooks. The procedure and status counts below describe the earlier review stage. See the [project closeout](README.md) for the final review status and exceptions.
+
 Review the recovery independently using the files on disk. Establish which notebooks ran, which figures and tables were regenerated, which agree with historical references, and where the verified copies live. Flag any claims you cannot substantiate. Start with a read-only review. Preserve the backup, canonical notebooks, baseline audit, and existing run directories.
 
 ## Where to start
